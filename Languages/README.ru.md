@@ -6,7 +6,9 @@
 
 **Лучшая и самая функциональная альтернативная прошивка для Leica M9 на сегодня.**
 
-## [↓ Скачать прошивку v3.22](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Firmware/Darkroom-9-v3.22-Firmware.zip)
+## [↓ Скачать прошивку v3.22](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.22/Darkroom-9-v3.22-Firmware.zip)
+
+![v3.22 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.22/Darkroom-9-v3.22-Firmware.zip?label=v3.22%20downloads)
 
 Для девяти плёнок под лампы накаливания, включая 800T и 5219, T-AUTO днём включает автоматический баланс белого в зависимости от условий съёмки, а ночью сохраняет 3200 K. Установите местное время на камере.
 
