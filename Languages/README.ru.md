@@ -6,9 +6,11 @@
 
 **Лучшая и самая функциональная альтернативная прошивка для Leica M9 на сегодня.**
 
-## [↓ Скачать прошивку v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
+## [↓ Скачать прошивку v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
 
-### [Руководства](#руководства) · [О версии](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2)
+Меню и описания всех 60 плёнок отображаются на выбранном языке камеры. Названия плёнок сохранены в оригинале.
+
+### [Руководства](#руководства) · [О версии](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
 
 ## 60 профилей плёнки прямо в Leica M9
 
@@ -54,7 +56,7 @@
 | Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.2-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.2-Feature-Comparison-it.pdf) |
 | Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
 
-[↓ Скачать все 18 руководств (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
+[v3.2 · ↓ Скачать все 18 руководств (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
 
 ## Обновления и предложения
 

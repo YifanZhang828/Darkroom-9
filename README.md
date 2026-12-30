@@ -11,9 +11,11 @@ Darkroom 9 is a free custom firmware for the Leica M9, featuring 60 individually
 
 **Free for personal, non-commercial use.**
 
-## [↓ Download Firmware v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
+## [↓ Download Firmware v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
 
-### [User Manuals · 9 Languages](#manuals)　·　[Release Notes](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2)
+Menus and descriptions for all 60 films now follow the camera language. Film names retain their original spelling.
+
+### [User Manuals · 9 Languages](#manuals)　·　[Release Notes](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
 
 ## 60 film simulations, straight out of the Leica M9
 
@@ -59,7 +61,7 @@ Designed for the **original Leica M9 (colour)** running official firmware 1.216.
 
 ## Installation
 
-1. Download the [firmware package](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip).
+1. Download the [firmware package](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip).
 2. Extract the ZIP file.
 3. Read the installation guide in your preferred language below.
 4. Fully charge your camera battery before updating.
@@ -82,7 +84,7 @@ Choose your language below. If you are new to Darkroom 9, start with the feature
 | Español | [Instalación y uso](Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
 | Русский | [Установка и использование](Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
 
-[↓ Download all 18 manuals in one ZIP](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
+[v3.2 · ↓ Download all 18 manuals in one ZIP](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
 
 ## Updates and feedback
 

@@ -7,9 +7,11 @@
 
 **这就是目前全网最好、功能最全面的徕卡 M9 第三方固件。**
 
-## [↓ 下载固件 v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
+## [↓ 下载固件 v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
 
-### [使用手册 · 9 种语言](#使用手册)　·　[版本说明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2)
+菜单和全部 60 款胶片的说明随相机语言切换，胶片型号保留原文。
+
+### [使用手册 · 9 种语言](#使用手册)　·　[版本说明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
 
 ## 徕卡 M9，60 款胶片直出
 
@@ -55,7 +57,7 @@ Portra 400 柔和的肤色，Tri-X 400 浓重的黑与粗颗粒，还有 CineSti
 
 ## 如何安装
 
-1. 下载 [Darkroom 9 固件包](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)。
+1. 下载 [Darkroom 9 固件包](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)。
 2. 解压下载的 ZIP 文件。
 3. 阅读下方对应语言的安装与使用手册。
 4. 将相机电池充满，按照手册中的步骤完成升级。
@@ -78,7 +80,7 @@ Portra 400 柔和的肤色，Tri-X 400 浓重的黑与粗颗粒，还有 CineSti
 | Español | [Instalación y uso](Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
 | Русский | [Установка и использование](Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
 
-[↓ 一次下载全部 18 份 PDF 手册](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
+[v3.2 · ↓ 一次下载全部 18 份 PDF 手册](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
 
 ## 更新与反馈
 

@@ -6,9 +6,11 @@
 
 **Die beste und umfangreichste alternative Firmware, die es derzeit für die Leica M9 gibt.**
 
-## [↓ Firmware herunterladen v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
+## [↓ Firmware herunterladen v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
 
-### [Handbücher](#handbücher) · [Versionshinweise](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2)
+Menüs und Beschreibungen aller 60 Filme folgen der Kamerasprache. Die Filmnamen bleiben im Original.
+
+### [Handbücher](#handbücher) · [Versionshinweise](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
 
 ## 60 Filmsimulationen direkt aus der Leica M9
 
@@ -54,7 +56,7 @@ Zuerst den Funktionsvergleich lesen, die ZIP-Datei entpacken, Fotos sichern und 
 | Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
 | Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
 
-[↓ Alle 18 Handbücher herunterladen (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
+[v3.2 · ↓ Alle 18 Handbücher herunterladen (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
 
 ## Updates und Feedback
 

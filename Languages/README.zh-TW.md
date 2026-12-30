@@ -6,9 +6,11 @@
 
 **這就是目前最出色、功能最完整的 Leica M9 第三方韌體。**
 
-## [↓ 下載韌體 v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
+## [↓ 下載韌體 v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
 
-### [使用手冊](#使用手冊) · [版本說明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2)
+選單與全部 60 款底片的說明會隨相機語言切換，底片型號保留原文。
+
+### [使用手冊](#使用手冊) · [版本說明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
 
 ## Leica M9，60 款底片機內直出
 
@@ -54,7 +56,7 @@ Portra 400 柔和的膚色、Tri-X 400 濃黑的影調與粗顆粒，還有 Cine
 | Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
 | Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
 
-[↓ 下載全部 18 份手冊 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
+[v3.2 · ↓ 下載全部 18 份手冊 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
 
 ## 更新與回饋
 

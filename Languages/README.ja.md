@@ -6,9 +6,11 @@
 
 **ライカ M9 用カスタムファームウェアの最高峰。機能の豊富さも随一です。**
 
-## [↓ ファームウェアをダウンロード v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
+## [↓ ファームウェアをダウンロード v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
 
-### [マニュアル](#マニュアル) · [リリースノート](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2)
+カメラの言語設定に合わせて、メニューと全60種類のフィルムの特徴を表示します。フィルム名は英字表記のままです。
+
+### [マニュアル](#マニュアル) · [リリースノート](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
 
 ## ライカM9で楽しむ、60種類のフィルムシミュレーション
 
@@ -54,7 +56,7 @@ CineStill 800TとKodak VISION3 500Tはどちらも3200 K。街灯の周りに赤
 | Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
 | Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
 
-[↓ 全18冊をダウンロード (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
+[v3.2 · ↓ 全18冊をダウンロード (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
 
 ## アップデートとご意見
 
