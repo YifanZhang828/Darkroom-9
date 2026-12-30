@@ -15,6 +15,8 @@ Darkroom 9 is a free custom firmware for the Leica M9, featuring 60 individually
 
 T-AUTO uses camera AWB in likely daylight for nine tungsten films, including 800T and 5219. At night it keeps 3200 K. Set the camera clock to local time.
 
+On my original colour Leica M9, I installed Darkroom 9 v3.22 directly from Leica firmware 1.216 and then restored 1.216. Both updates completed without issues. I found no new bugs during these tests.
+
 Menus and descriptions for all 60 films now follow the camera language. Film names retain their original spelling.
 
 ### [User Manuals · 9 Languages](#manuals)　·　[Release Notes](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22)

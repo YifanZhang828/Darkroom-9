@@ -10,6 +10,8 @@
 
 T-AUTO schaltet bei neun Kunstlichtfilmen wie 800T und 5219 je nach Aufnahmebedingungen tagsüber auf automatischen Weißabgleich um. Nachts bleiben 3200 K erhalten. Bitte die Kamerauhr auf Ortszeit stellen.
 
+Auf meiner originalen Leica M9 mit Farbsensor habe ich direkt von Leica 1.216 auf Darkroom 9 v3.22 aktualisiert und danach Leica 1.216 wiederhergestellt. Beides lief problemlos. Bei diesen Tests fand ich keine neuen Fehler.
+
 Menüs und Beschreibungen aller 60 Filme folgen der Kamerasprache. Die Filmnamen bleiben im Original.
 
 ### [Handbücher](#handbücher) · [Versionshinweise](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22)

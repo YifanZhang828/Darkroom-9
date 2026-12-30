@@ -10,6 +10,8 @@
 
 Pour neuf films tungstène, dont les 800T et 5219, T-AUTO active la balance des blancs automatique en journée selon les conditions de prise de vue et conserve 3 200 K la nuit. Réglez l’horloge sur l’heure locale.
 
+Sur mon Leica M9 couleur d’origine, je suis passé directement du micrologiciel Leica 1.216 à Darkroom 9 v3.22, puis j’ai réinstallé la version 1.216. Les deux opérations se sont déroulées sans problème. Je n’ai relevé aucun nouveau bug lors de ces essais.
+
 Les menus et les descriptions des 60 films suivent la langue de l’appareil. Les noms des films restent inchangés.
 
 ### [Guides](#guides) · [Notes de version](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22)

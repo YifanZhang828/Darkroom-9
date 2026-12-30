@@ -10,6 +10,8 @@
 
 Per nove pellicole al tungsteno, tra cui 800T e 5219, T-AUTO attiva il bilanciamento automatico del bianco di giorno in base alle condizioni di scatto e mantiene 3200 K di notte. Imposta l’ora locale sulla fotocamera.
 
+Sulla mia Leica M9 originale a colori ho installato Darkroom 9 v3.22 direttamente dal firmware Leica 1.216 e poi ho ripristinato la versione 1.216. Entrambe le operazioni sono riuscite senza problemi. Durante le prove non ho riscontrato nuovi bug.
+
 I menu e le descrizioni di tutte le 60 pellicole seguono la lingua della fotocamera. I nomi delle pellicole restano invariati.
 
 ### [Manuali](#manuali) · [Note di rilascio](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22)
