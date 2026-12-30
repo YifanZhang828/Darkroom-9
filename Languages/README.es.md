@@ -1,0 +1,71 @@
+# Darkroom 9
+
+**Firmware personalizado para la Leica M9** · Y.Zhang
+
+[English](../README.md) · [简体中文](../README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Русский](README.ru.md)
+
+**El mejor firmware alternativo para la Leica M9 y el más completo hasta la fecha.**
+
+## [↓ Descargar firmware v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
+
+### [Manuales](#manuales) · [Notas de la versión](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2)
+
+## 60 simulaciones de película directamente en la Leica M9
+
+Los tonos de piel suaves de Portra 400, los negros profundos y el grano grueso de Tri-X 400, el inconfundible halo rojo de CineStill 800T. La M9 captura cada uno de estos estilos directamente en JPEG.
+
+**Cada película tiene su propia receta.** Desde el color de las sombras hasta la transición a las altas luces, cada perfil cuenta con ajustes específicos de color, contraste, balance de blancos y ganancia HDR. El tamaño y la intensidad del grano se calibran por separado.
+
+A 3200 K, la misma farola aparece rodeada de un halo rojo con CineStill 800T y conserva un contorno nítido con Kodak VISION3 500T. La ganancia HDR es de +1,5 EV y +1,0 EV respectivamente.
+
+**Modo carrete.** Una misma receta para 24 o 36 fotos en JPEG. La reproducción se activa al terminar el carrete, tras el rebobinado automático. Puedes pasar a 21:9 en cualquier toma.
+
+**Respaldo fechador.** Imprime la fecha y, si quieres, la hora y los minutos. Elige entre 15 formatos y 25 ciudades. Actívalo incluso a mitad del carrete. La etiqueta de zona horaria no cambia el reloj.
+
+**Nuevos menús.** La navegación por los menús se ha rediseñado por completo para que la M9 sea más fácil de usar.
+
+## Funciones
+
+- 60 simulaciones con color, contraste, balance de blancos y grano propios. Cuatro favoritas y nombre de la película al revisar las fotos.
+- Cambia de película en cada foto o espera a terminar un carrete de 24 o 36 exposiciones para verlas.
+- JPEG HDR en la cámara, difusión de luces altas, viñeteado y halos rojos de la 800T.
+- Color del CCD y monocromo, filtros para blanco y negro y revelado de −1 a +2 pasos.
+- Cinco formatos, respaldo fechador con sigla de zona horaria a elegir y nuevas pantallas SET e INFO.
+
+**3:2 · 4:3 · 1:1 · 16:9 · 21:9**
+
+## Compatibilidad e instalación
+
+Para la M9 original en color con firmware Leica 1.216. M9-P y M-E sin verificar. M Monochrom no compatible.
+
+Lee la comparativa, descomprime el ZIP, guarda una copia de tus fotos y carga la batería por completo. Sigue el manual para instalar el firmware o restaurar el de Leica.
+
+## Manuales
+
+| Idioma | Instalación | Comparativa |
+|---|---|---|
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.2-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.2-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/简体中文/Darkroom-9-v3.2-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/简体中文/Darkroom-9-v3.2-Feature-Comparison-zh-CN.pdf) |
+| 繁體中文 | [安裝與使用手冊](../Manuals/繁體中文/Darkroom-9-v3.2-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/繁體中文/Darkroom-9-v3.2-Feature-Comparison-zh-TW.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/日本語/Darkroom-9-v3.2-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/日本語/Darkroom-9-v3.2-Feature-Comparison-ja.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.2-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.2-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.2-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.2-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.2-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.2-Feature-Comparison-it.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
+
+[↓ Descargar los 18 manuales (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
+
+## Actualizaciones y sugerencias
+
+El desarrollo de Darkroom 9 continúa. Las actualizaciones se publican en cuanto están listas. ¿Qué película te gustaría añadir? ¿Cómo mejorarías los controles? Comparte tus ideas cuando quieras en [GitHub Issues](https://github.com/YifanZhang828/Darkroom-9/issues).
+
+---
+
+Gracias a [ROIKIMI (LiJianle)](../Legal/CREDITS.md) por Pro Max v1.3, la base de Darkroom 9.
+
+He probado la instalación y la restauración en mi M9. No puedo garantizar el mismo resultado en todas las cámaras. La instalación corre por tu cuenta y riesgo. Proyecto independiente sin vínculo oficial con Leica.
+
+**Gratis para uso personal no comercial** · [Condiciones de uso](../Legal/TERMS.md) · [LICENSE](../LICENSE)
+
+© Y.Zhang

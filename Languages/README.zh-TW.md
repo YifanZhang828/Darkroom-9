@@ -1,0 +1,71 @@
+# Darkroom 9
+
+**為 Leica M9 設計的第三方韌體** · Y.Zhang
+
+[English](../README.md) · [简体中文](../README.zh-CN.md) · **繁體中文** · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Русский](README.ru.md)
+
+**這就是目前最出色、功能最完整的 Leica M9 第三方韌體。**
+
+## [↓ 下載韌體 v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
+
+### [使用手冊](#使用手冊) · [版本說明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2)
+
+## Leica M9，60 款底片機內直出
+
+Portra 400 柔和的膚色、Tri-X 400 濃黑的影調與粗顆粒，還有 CineStill 800T 招牌的紅色光暈。按下快門，M9 直接將效果寫入 JPEG。
+
+**每款底片都有專屬配方。** 從暗部色彩到亮部層次，60 款底片逐一調校色彩、反差、白平衡與 HDR 增益，顆粒大小和強度也分開設定。
+
+**同一盞街燈，兩種夜色。** CineStill 800T 與 Kodak VISION3 500T 都採用 3200 K 白平衡。800T 在燈光周圍泛起紅暈，VISION3 則保留清晰輪廓。HDR 增益分別為 +1.5 EV 和 +1.0 EV。
+
+**底片機模式。** 裝入一卷 24 或 36 張的底片，整卷沿用同一配方，只存 JPEG。拍攝期間暫停自動回放與 PLAY，隨時可切換 21:9 全景。拍滿後自動退片，再一次看完整卷。
+
+**復古日期機背。** 經典底片機印字，提供 15 種格式與 25 個城市的時區標記，可加印時分。單張或整卷都能隨時開關，切換標記不影響機身時間。
+
+**選單與操作。** 全面重新設計選單的操作邏輯，使用起來更直覺、更方便。
+
+## 拍攝功能
+
+- 60 款底片模擬，各有專屬色調、反差、白平衡與顆粒。可收藏四款，回放時可查看片名。
+- 單張拍攝可隨時換片。裝卷後拍滿 24 或 36 張才開放回放。
+- 機內直出 HDR JPEG，支援高光擴散、暗角與 800T 紅色光暈。
+- CCD 原色與黑白模式、黑白濾鏡、減感與增感沖洗（−1 至 +2）。
+- 五種畫幅、可選時區標記的日期機背，以及全新的 SET 與 INFO 畫面。
+
+**3:2 · 4:3 · 1:1 · 16:9 · 21:9**
+
+## 相容性與安裝
+
+僅適用於原廠韌體 1.216 的初代彩色 M9。M9-P 和 M-E 尚未驗證，M Monochrom 不支援。
+
+請先閱讀功能對照，再解壓縮韌體、備份照片並充飽電池。請依安裝手冊操作，手冊也說明如何還原原廠韌體。
+
+## 使用手冊
+
+| 語言 | 安裝與使用 | 功能對照 |
+|---|---|---|
+| 繁體中文 | [安裝與使用手冊](../Manuals/繁體中文/Darkroom-9-v3.2-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/繁體中文/Darkroom-9-v3.2-Feature-Comparison-zh-TW.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.2-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.2-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/简体中文/Darkroom-9-v3.2-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/简体中文/Darkroom-9-v3.2-Feature-Comparison-zh-CN.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/日本語/Darkroom-9-v3.2-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/日本語/Darkroom-9-v3.2-Feature-Comparison-ja.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.2-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.2-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.2-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.2-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.2-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.2-Feature-Comparison-it.pdf) |
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
+
+[↓ 下載全部 18 份手冊 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
+
+## 更新與回饋
+
+Darkroom 9 會持續開發，不定期推出新版本。想新增哪款底片，或是拍攝時覺得哪裡不夠順手？歡迎隨時到 [GitHub Issues](https://github.com/YifanZhang828/Darkroom-9/issues) 分享建議。
+
+---
+
+感謝 [ROIKIMI (LiJianle)](../Legal/CREDITS.md) 提供 Pro Max v1.3，奠定了 Darkroom 9 的基礎。
+
+我已在自己的 M9 測試安裝與還原，無法保證每台機身的結果相同。升級風險由使用者承擔。本專案獨立開發，未獲 Leica 官方認證。
+
+**免費供個人非商業使用** · [使用條款](../Legal/TERMS.md) · [LICENSE](../LICENSE)
+
+© Y.Zhang

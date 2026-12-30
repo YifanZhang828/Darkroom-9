@@ -1,23 +1,29 @@
 # Darkroom 9
 
 **Custom firmware for the Leica M9**  
-By Y.Zhang · [简体中文](README.zh-CN.md)
+By Y.Zhang
 
-**Darkroom 9 is the best and most comprehensive custom firmware available for the Leica M9 today.**
+**English** · [简体中文](README.zh-CN.md) · [繁體中文](Languages/README.zh-TW.md) · [日本語](Languages/README.ja.md) · [Deutsch](Languages/README.de.md) · [Français](Languages/README.fr.md) · [Italiano](Languages/README.it.md) · [Español](Languages/README.es.md) · [Русский](Languages/README.ru.md)
+
+**The best and most comprehensive custom firmware available for the Leica M9 today.**
 
 ## [↓ Download Firmware v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
 
 ### [User Manuals · 9 Languages](#manuals)　·　[Release Notes](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2)
 
-## The pleasure of shooting film on a Leica M9
+## 60 film simulations, straight out of the Leica M9
 
-I built Darkroom 9 for my own Leica M9. I love the colours of its Kodak CCD, but I missed the experience of choosing a roll of film, committing to it and waiting to see the photographs.
+The soft skin tones of Portra 400. The deep blacks and coarse grain of Tri-X 400. The unmistakable red halo of CineStill 800T. Darkroom 9 brings all three to the M9’s JPEGs, right out of the camera.
 
-Darkroom 9 brings that experience to the M9, with everything processed in camera.
+**Each film has its own recipe.** Colour, contrast, white balance and HDR gain are tuned for each of the 60 profiles, from the colour in the shadows to the way highlights roll off. Grain size and intensity are calibrated separately.
 
-Load a roll of Portra 400 for portraits, take Gold 200 out on a summer afternoon, or walk the streets at night with CineStill 800T.
+**One streetlight, two very different negatives.** CineStill 800T and Kodak VISION3 500T both use a 3200 K white balance. With 800T, a red halo spills beyond the lamp. VISION3 keeps the outline crisp. Their HDR gains differ too, at +1.5 EV and +1.0 EV respectively.
 
-Choose a different film for every photograph, or commit to a roll of 24 or 36 exposures and rediscover the anticipation of seeing your pictures for the first time.
+**Film roll mode.** Load 24 or 36 exposures. One recipe stays with the whole roll, with JPEG capture and no playback until the roll ends. Switch to 21:9 for a panorama mid-roll. After the last frame, the M9 unloads the roll automatically and you can see the full set.
+
+**Vintage date back.** Stamp the date and optional time in 15 formats with a choice of 25 city labels. Switch it on or off for any shot, even mid-roll. Changing the label leaves the clock alone.
+
+**Redesigned menus.** Menu navigation has been redesigned from the ground up to make the M9 easier to use.
 
 ## Features
 
@@ -67,18 +73,21 @@ Choose your language below. If you are new to Darkroom 9, start with the feature
 | 繁體中文 | [安裝與使用手冊](Manuals/繁體中文/Darkroom-9-v3.2-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](Manuals/繁體中文/Darkroom-9-v3.2-Feature-Comparison-zh-TW.pdf) |
 | 日本語 | [インストールと使い方](Manuals/日本語/Darkroom-9-v3.2-Installation-and-Use-ja.pdf) | [機能比較](Manuals/日本語/Darkroom-9-v3.2-Feature-Comparison-ja.pdf) |
 | Deutsch | [Installation und Bedienung](Manuals/Deutsch/Darkroom-9-v3.2-Installation-and-Use-de.pdf) | [Funktionsvergleich](Manuals/Deutsch/Darkroom-9-v3.2-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](Manuals/Français/Darkroom-9-v3.2-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](Manuals/Français/Darkroom-9-v3.2-Feature-Comparison-fr.pdf) |
+| Français | [Installation et utilisation](Manuals/Franc%CC%A7ais/Darkroom-9-v3.2-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](Manuals/Franc%CC%A7ais/Darkroom-9-v3.2-Feature-Comparison-fr.pdf) |
 | Italiano | [Installazione e uso](Manuals/Italiano/Darkroom-9-v3.2-Installation-and-Use-it.pdf) | [Confronto delle funzioni](Manuals/Italiano/Darkroom-9-v3.2-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](Manuals/Español/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](Manuals/Español/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
-| Русский | [Установка и использование](Manuals/Русский/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](Manuals/Русский/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
+| Español | [Instalación y uso](Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
 
 [↓ Download all 18 manuals in one ZIP](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
+
+## Updates and feedback
+
+Darkroom 9 is in active development. Updates come out as they’re ready. Have a film stock in mind or an idea that would make shooting easier? Share it anytime on [GitHub Issues](https://github.com/YifanZhang828/Darkroom-9/issues).
 
 ## Acknowledgements
 
 Special thanks to [LiJianle](https://github.com/LiJianle) for Leica M9 Pro Max v1.3, which laid the foundation for Darkroom 9.
 
-His work inspired me to explore what more the Leica M9 could become. Darkroom 9 grew out of countless hours of development, testing and a shared passion for this camera.
 
 [Full credits and acknowledgements](Legal/CREDITS.md)
 

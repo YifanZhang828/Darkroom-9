@@ -1,27 +1,29 @@
 # Darkroom 9
 
 **为徕卡 M9 开发的第三方固件**  
-作者 Y.Zhang · [English](README.md)
+作者 Y.Zhang
 
-**这是目前全网最好、功能最全面的徕卡 M9 第三方固件。**
+[English](README.md) · **简体中文** · [繁體中文](Languages/README.zh-TW.md) · [日本語](Languages/README.ja.md) · [Deutsch](Languages/README.de.md) · [Français](Languages/README.fr.md) · [Italiano](Languages/README.it.md) · [Español](Languages/README.es.md) · [Русский](Languages/README.ru.md)
+
+**这就是目前全网最好、功能最全面的徕卡 M9 第三方固件。**
 
 ## [↓ 下载固件 v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
 
 ### [使用手册 · 9 种语言](#使用手册)　·　[版本说明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2)
 
-## 在徕卡 M9 上，重新体验拍摄胶片的乐趣
+## 徕卡 M9，60 款胶片直出
 
-Darkroom 9 最初是我为自己手中的徕卡 M9 开发的固件。
+Portra 400 柔和的肤色，Tri-X 400 浓重的黑与粗颗粒，还有 CineStill 800T 标志性的红色光晕。现在，按下快门，M9 就能把这些效果直接写进 JPG。
 
-我一直很喜欢 M9 那块柯达 CCD 的色彩，也很怀念拍摄胶片时的感觉。出门前挑选一卷胶片，认真拍完每一张，然后带着期待，等待看到照片的那一刻。
+**每款胶片都有独立配方。** 从暗部的颜色到高光的过渡，Darkroom 9 为 60 款胶片逐一调校了色彩、反差、白平衡和 HDR 增益。颗粒大小和强度分开调整。比如 Portra 400 用的是中等粒径、5 级强度，Tri-X 400 则用粗颗粒、9 级强度。
 
-于是便有了 Darkroom 9。
+**同一盏灯，两种夜色。** CineStill 800T 和 Kodak VISION3 500T 都采用 3200 K 白平衡。800T 在亮处泛起红晕，VISION3 则保留利落的灯光轮廓。两款的 HDR 增益也分别设为 +1.5 EV 和 +1.0 EV。
 
-拍人像时装上一卷 Kodak Portra 400，夏日的午后带着 Kodak Gold 200 出门，夜幕降临后换上 CineStill 800T，记录街道上的霓虹与灯火。
+**胶片机模式，装一卷拍到底。** 选好胶片，装上 24 张或 36 张的胶卷。整卷沿用同一套配方，只存 JPG。拍完不会自动回放，按 PLAY 也看不到照片。途中遇到适合拍宽幅的场景，随时切到 21:9。拍满后自动退卷，一次看完整卷。
 
-你可以为每一张照片选择不同的胶片，也可以装入一卷 24 张或 36 张的胶片，暂时忘记回放，专注于取景、测光和按下快门。
+**复古日期后背。** 把老式胶片机的日期印字带回 M9。15 种格式、25 个城市的时区标记，日期之外还能印上时分。单张和整卷都能随时开关，切换时区标记不改变机身时间。
 
-所有成像处理均在机内完成。
+**菜单与操作。** 重新设计了菜单交互逻辑，更方便易用。
 
 ## 主要功能
 
@@ -71,20 +73,22 @@ Darkroom 9 最初是我为自己手中的徕卡 M9 开发的固件。
 | English | [Installation and Use](Manuals/English/Darkroom-9-v3.2-Installation-and-Use-en.pdf) | [Feature Comparison](Manuals/English/Darkroom-9-v3.2-Feature-Comparison-en.pdf) |
 | 日本語 | [インストールと使い方](Manuals/日本語/Darkroom-9-v3.2-Installation-and-Use-ja.pdf) | [機能比較](Manuals/日本語/Darkroom-9-v3.2-Feature-Comparison-ja.pdf) |
 | Deutsch | [Installation und Bedienung](Manuals/Deutsch/Darkroom-9-v3.2-Installation-and-Use-de.pdf) | [Funktionsvergleich](Manuals/Deutsch/Darkroom-9-v3.2-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](Manuals/Français/Darkroom-9-v3.2-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](Manuals/Français/Darkroom-9-v3.2-Feature-Comparison-fr.pdf) |
+| Français | [Installation et utilisation](Manuals/Franc%CC%A7ais/Darkroom-9-v3.2-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](Manuals/Franc%CC%A7ais/Darkroom-9-v3.2-Feature-Comparison-fr.pdf) |
 | Italiano | [Installazione e uso](Manuals/Italiano/Darkroom-9-v3.2-Installation-and-Use-it.pdf) | [Confronto delle funzioni](Manuals/Italiano/Darkroom-9-v3.2-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](Manuals/Español/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](Manuals/Español/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
-| Русский | [Установка и использование](Manuals/Русский/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](Manuals/Русский/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
+| Español | [Instalación y uso](Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Installation-and-Use-es.pdf) | [Comparativa de funciones](Manuals/Espan%CC%83ol/Darkroom-9-v3.2-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Installation-and-Use-ru.pdf) | [Сравнение функций](Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.2-Feature-Comparison-ru.pdf) |
 
 [↓ 一次下载全部 18 份 PDF 手册](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Manuals.zip)
+
+## 更新与反馈
+
+Darkroom 9 会持续开发，不定期发布新版本。想增加哪款胶片，或是拍摄时觉得哪里还不够顺手？欢迎随时在 [GitHub Issues](https://github.com/YifanZhang828/Darkroom-9/issues) 提出建议。
 
 ## 特别鸣谢
 
 特别感谢 [LiJianle](https://github.com/LiJianle) 开发的 Leica M9 Pro Max v1.3，为 Darkroom 9 奠定了基础。
 
-他的工作让我看到了这台相机更多的可能性。经过无数次修改、测试与尝试，最终有了今天的 Darkroom 9。
 
-也希望这份作品能让更多喜欢 M9 的摄影爱好者，重新拿起手中的相机，享受拍照本身的乐趣。
 
 [完整致谢名单](Legal/CREDITS.md)
 
