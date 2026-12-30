@@ -3,7 +3,7 @@
 **Custom firmware for the Leica M9**  
 By Y.Zhang · [简体中文](README.zh-CN.md)
 
-**I believe Darkroom 9 is the best and most comprehensive custom firmware available for the Leica M9 today.**
+**Darkroom 9 is the best and most comprehensive custom firmware available for the Leica M9 today.**
 
 ## [↓ Download Firmware v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
 
