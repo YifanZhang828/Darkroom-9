@@ -6,11 +6,13 @@
 
 **Le meilleur firmware alternatif pour le Leica M9 et le plus complet à ce jour.**
 
-## [↓ Télécharger le firmware v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
+## [↓ Télécharger le firmware v3.22](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Firmware/Darkroom-9-v3.22-Firmware.zip)
+
+Pour neuf films tungstène, dont les 800T et 5219, T-AUTO active la balance des blancs automatique en journée selon les conditions de prise de vue et conserve 3 200 K la nuit. Réglez l’horloge sur l’heure locale.
 
 Les menus et les descriptions des 60 films suivent la langue de l’appareil. Les noms des films restent inchangés.
 
-### [Guides](#guides) · [Notes de version](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
+### [Guides](#guides) · [Notes de version](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22)
 
 ## 60 simulations de films directement dans le Leica M9
 

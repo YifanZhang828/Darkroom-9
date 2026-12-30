@@ -6,11 +6,13 @@
 
 **這就是目前最出色、功能最完整的 Leica M9 第三方韌體。**
 
-## [↓ 下載韌體 v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
+## [↓ 下載韌體 v3.22](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Firmware/Darkroom-9-v3.22-Firmware.zip)
+
+800T、5219 等 9 款鎢絲燈底片新增 T-AUTO，白天依時間、快門和 ISO 切換至自動白平衡，夜間保留 3200 K。請先校準相機時間。
 
 選單與全部 60 款底片的說明會隨相機語言切換，底片型號保留原文。
 
-### [使用手冊](#使用手冊) · [版本說明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
+### [使用手冊](#使用手冊) · [版本說明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22)
 
 ## Leica M9，60 款底片機內直出
 
@@ -18,7 +20,7 @@ Portra 400 柔和的膚色、Tri-X 400 濃黑的影調與粗顆粒，還有 Cine
 
 **每款底片都有專屬配方。** 從暗部色彩到亮部層次，60 款底片逐一調校色彩、反差、白平衡與 HDR 增益，顆粒大小和強度也分開設定。
 
-**同一盞街燈，兩種夜色。** CineStill 800T 與 Kodak VISION3 500T 都採用 3200 K 白平衡。800T 在燈光周圍泛起紅暈，VISION3 則保留清晰輪廓。HDR 增益分別為 +1.5 EV 和 +1.0 EV。
+**同一盞街燈，兩種夜色。** CineStill 800T 與 Kodak VISION3 500T 夜間都採用 3200 K 白平衡。800T 在燈光周圍泛起紅暈，VISION3 則保留清晰輪廓。HDR 增益分別為 +1.5 EV 和 +1.0 EV。
 
 **底片機模式。** 裝入一卷 24 或 36 張的底片，整卷沿用同一配方，只存 JPEG。拍攝期間暫停自動回放與 PLAY，隨時可切換 21:9 全景。拍滿後自動退片，再一次看完整卷。
 

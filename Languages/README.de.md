@@ -6,11 +6,13 @@
 
 **Die beste und umfangreichste alternative Firmware, die es derzeit für die Leica M9 gibt.**
 
-## [↓ Firmware herunterladen v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
+## [↓ Firmware herunterladen v3.22](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Firmware/Darkroom-9-v3.22-Firmware.zip)
+
+T-AUTO schaltet bei neun Kunstlichtfilmen wie 800T und 5219 je nach Aufnahmebedingungen tagsüber auf automatischen Weißabgleich um. Nachts bleiben 3200 K erhalten. Bitte die Kamerauhr auf Ortszeit stellen.
 
 Menüs und Beschreibungen aller 60 Filme folgen der Kamerasprache. Die Filmnamen bleiben im Original.
 
-### [Handbücher](#handbücher) · [Versionshinweise](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
+### [Handbücher](#handbücher) · [Versionshinweise](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22)
 
 ## 60 Filmsimulationen direkt aus der Leica M9
 
@@ -18,7 +20,7 @@ Sanfte Hauttöne mit Portra 400, tiefes Schwarz und grobes Korn mit Tri-X 400 od
 
 **Jeder Film hat seine eigene Abstimmung.** Farbe, Kontrast, Weißabgleich und HDR-Verstärkung sind für alle 60 Profile einzeln abgestimmt, bis hin zum Farbton der Schatten und zum Übergang in die Spitzlichter. Korngröße und Kornstärke sind getrennt kalibriert.
 
-CineStill 800T und Kodak VISION3 500T arbeiten beide mit 3200 K. Dieselbe Straßenlaterne zeigt beim 800T einen roten Lichtsaum, bei VISION3 klare Konturen. Die HDR-Verstärkung beträgt +1,5 EV bzw. +1,0 EV.
+CineStill 800T und Kodak VISION3 500T arbeiten nachts beide mit 3200 K. Dieselbe Straßenlaterne zeigt beim 800T einen roten Lichtsaum, bei VISION3 klare Konturen. Die HDR-Verstärkung beträgt +1,5 EV bzw. +1,0 EV.
 
 **Filmmodus.** 24 oder 36 Aufnahmen mit derselben Abstimmung, direkt als JPEG. Die Wiedergabe bleibt bis zum Filmende gesperrt. Für Panoramen lässt sich jederzeit auf 21:9 wechseln. Nach dem letzten Bild wird der Film automatisch entladen.
 

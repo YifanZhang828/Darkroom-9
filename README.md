@@ -11,11 +11,13 @@ Darkroom 9 is a free custom firmware for the Leica M9, featuring 60 individually
 
 **Free for personal, non-commercial use.**
 
-## [↓ Download Firmware v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
+## [↓ Download Firmware v3.22](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Firmware/Darkroom-9-v3.22-Firmware.zip)
+
+T-AUTO uses camera AWB in likely daylight for nine tungsten films, including 800T and 5219. At night it keeps 3200 K. Set the camera clock to local time.
 
 Menus and descriptions for all 60 films now follow the camera language. Film names retain their original spelling.
 
-### [User Manuals · 9 Languages](#manuals)　·　[Release Notes](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
+### [User Manuals · 9 Languages](#manuals)　·　[Release Notes](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22)
 
 ## 60 film simulations, straight out of the Leica M9
 
@@ -23,7 +25,7 @@ The soft skin tones of Portra 400. The deep blacks and coarse grain of Tri-X 400
 
 **Each film has its own recipe.** Colour, contrast, white balance and HDR gain are tuned for each of the 60 profiles, from the colour in the shadows to the way highlights roll off. Grain size and intensity are calibrated separately.
 
-**One streetlight, two very different negatives.** CineStill 800T and Kodak VISION3 500T both use a 3200 K white balance. With 800T, a red halo spills beyond the lamp. VISION3 keeps the outline crisp. Their HDR gains differ too, at +1.5 EV and +1.0 EV respectively.
+**One streetlight, two very different negatives.** CineStill 800T and Kodak VISION3 500T both retain 3200 K at night. With 800T, a red halo spills beyond the lamp. VISION3 keeps the outline crisp. Their HDR gains differ too, at +1.5 EV and +1.0 EV respectively.
 
 **Film roll mode.** Load 24 or 36 exposures. One recipe stays with the whole roll, with JPEG capture and no playback until the roll ends. Switch to 21:9 for a panorama mid-roll. After the last frame, the M9 unloads the roll automatically and you can see the full set.
 
@@ -61,7 +63,7 @@ Designed for the **original Leica M9 (colour)** running official firmware 1.216.
 
 ## Installation
 
-1. Download the [firmware package](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip).
+1. Download the [firmware package](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Firmware/Darkroom-9-v3.22-Firmware.zip).
 2. Extract the ZIP file.
 3. Read the installation guide in your preferred language below.
 4. Fully charge your camera battery before updating.

@@ -7,11 +7,13 @@
 
 **这就是目前全网最好、功能最全面的徕卡 M9 第三方固件。**
 
-## [↓ 下载固件 v3.21](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)
+## [↓ 下载固件 v3.22](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Firmware/Darkroom-9-v3.22-Firmware.zip)
+
+800T、5219 等 9 款钨丝灯胶片新增 T-AUTO，日间根据时间、快门和 ISO 自动切换至机内自动白平衡，夜间保留 3200 K。请先校准机身时间。
 
 菜单和全部 60 款胶片的说明随相机语言切换，胶片型号保留原文。
 
-### [使用手册 · 9 种语言](#使用手册)　·　[版本说明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21)
+### [使用手册 · 9 种语言](#使用手册)　·　[版本说明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22)
 
 ## 徕卡 M9，60 款胶片直出
 
@@ -19,7 +21,7 @@ Portra 400 柔和的肤色，Tri-X 400 浓重的黑与粗颗粒，还有 CineSti
 
 **每款胶片都有独立配方。** 从暗部的颜色到高光的过渡，Darkroom 9 为 60 款胶片逐一调校了色彩、反差、白平衡和 HDR 增益。颗粒大小和强度分开调整。比如 Portra 400 用的是中等粒径、5 级强度，Tri-X 400 则用粗颗粒、9 级强度。
 
-**同一盏灯，两种夜色。** CineStill 800T 和 Kodak VISION3 500T 都采用 3200 K 白平衡。800T 在亮处泛起红晕，VISION3 则保留利落的灯光轮廓。两款的 HDR 增益也分别设为 +1.5 EV 和 +1.0 EV。
+**同一盏灯，两种夜色。** CineStill 800T 和 Kodak VISION3 500T 夜间都采用 3200 K 白平衡。800T 在亮处泛起红晕，VISION3 则保留利落的灯光轮廓。两款的 HDR 增益也分别设为 +1.5 EV 和 +1.0 EV。
 
 **胶片机模式，装一卷拍到底。** 选好胶片，装上 24 张或 36 张的胶卷。整卷沿用同一套配方，只存 JPG。拍完不会自动回放，按 PLAY 也看不到照片。途中遇到适合拍宽幅的场景，随时切到 21:9。拍满后自动退卷，一次看完整卷。
 
@@ -57,7 +59,7 @@ Portra 400 柔和的肤色，Tri-X 400 浓重的黑与粗颗粒，还有 CineSti
 
 ## 如何安装
 
-1. 下载 [Darkroom 9 固件包](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.21/Darkroom-9-v3.21-Firmware.zip)。
+1. 下载 [Darkroom 9 固件包](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Firmware/Darkroom-9-v3.22-Firmware.zip)。
 2. 解压下载的 ZIP 文件。
 3. 阅读下方对应语言的安装与使用手册。
 4. 将相机电池充满，按照手册中的步骤完成升级。
