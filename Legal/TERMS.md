@@ -1,9 +1,9 @@
-# Darkroom 9 · Y.Zhang
+# Darkroom 9 · Terms of use
 
-Darkroom 9 由 Y.Zhang 免费向公众提供，供个人非商业使用。可以在自己的相机上安装并保留备份。商用、转售、收费代刷或再分发原版及修改版，须事先取得 Y.Zhang 的书面许可。
+Y.Zhang offers Darkroom 9 free of charge for personal, noncommercial use. You may install the original firmware on your own camera and keep personal backup copies. Commercial use, resale, paid installation and distribution of the firmware or modified versions require prior written permission from Y.Zhang.
 
-经授权的修改版须注明改动与修改者，并在机内固件信息页保留「基于 Darkroom 9 开发」和「原作者 Y.Zhang」或对应语言的表述。
+Any authorized modified version must clearly identify its changes and its maintainer. Its camera firmware information page must visibly retain “Based on Darkroom 9” and “Original author: Y.Zhang” in the selected language. Keep applicable notices. Do not present a modified build as an official Darkroom 9 release.
 
-以上条款仅适用于 Y.Zhang 的原创部分。原厂程序和资源归 Leica Camera AG 等权利人所有，其他第三方材料沿用各自许可。
+These terms apply only to Y.Zhang’s original contributions. Third-party materials remain subject to their own terms. See Legal/CREDITS.md and Legal/Third-Party-Licenses/. All other rights are reserved, subject to applicable law. No warranty is provided to the extent allowed by law.
 
-Y.Zhang offers Darkroom 9 free of charge for personal, noncommercial use. See [Terms of use](../LICENSE) and [Brand](BRAND.md). Leica Camera AG retains its rights in the camera firmware and resources. Third-party terms are listed in [Credits](CREDITS.md).
+See [License](../LICENSE), [Brand](BRAND.md) and [Credits](CREDITS.md).

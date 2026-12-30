@@ -1,6 +1,6 @@
 # Credits
 
-**Darkroom 9 v3.2 by Y.Zhang** · [Terms of use](../LICENSE)
+**Darkroom 9 v3.22 by Y.Zhang** · [Terms of use](../LICENSE)
 
 Thanks to ROIKIMI (LiJianle) for Pro Max v1.3, the foundation of Darkroom 9.
 
