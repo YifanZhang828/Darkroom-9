@@ -44,7 +44,14 @@ CineStill 800T und Kodak VISION3 500T arbeiten nachts beide mit 3200 K. Dieselbe
 
 ## Kompatibilität und Installation
 
-Für die ursprüngliche Farb-M9 mit Leica-Firmware 1.216. M9-P und M-E sind ungeprüft. Die M Monochrom wird nicht unterstützt.
+| Kamera | Kompatibilität mit v3.22 | Praxistest an der Kamera |
+|---|---|---|
+| Leica M9 (ursprüngliches Farbmodell) | Unterstützt | Direktes Update und Wiederherstellung erfolgreich getestet |
+| Leica M9-P | Theoretisch kompatibel | Noch nicht getestet |
+| Leica M-E (Typ 220) | Theoretisch kompatibel | Noch nicht getestet |
+| Leica M Monochrom | Nicht unterstützt | — |
+
+Die M9-P und die M-E (Typ 220) verwenden dieselbe Leica-Firmwaredatei 1.216 wie die ursprüngliche M9. Daher könnte v3.22 auf beiden Modellen unverändert funktionieren. Installation, Aufnahme und Rückkehr zu 1.216 wurden an diesen beiden Kameramodellen noch nicht getestet. Unterstützt wird derzeit nur die ursprüngliche Farb-M9. Diese Einschätzung gilt nicht für die M-E (Typ 240).
 
 Zuerst den Funktionsvergleich lesen, die ZIP-Datei entpacken, Fotos sichern und den Akku voll aufladen. Das Handbuch beschreibt die Installation und die Rückkehr zur Leica-Firmware.
 

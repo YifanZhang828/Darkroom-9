@@ -44,7 +44,14 @@ A 3200 K, la misma farola aparece rodeada de un halo rojo con CineStill 800T y c
 
 ## Compatibilidad e instalación
 
-Para la M9 original en color con firmware Leica 1.216. M9-P y M-E sin verificar. M Monochrom no compatible.
+| Cámara | Compatibilidad con v3.22 | Pruebas en cámara |
+|---|---|---|
+| Leica M9 (modelo original en color) | Compatible | Actualización directa y restauración verificadas |
+| Leica M9-P | Compatible en teoría | Sin probar |
+| Leica M-E (Typ 220) | Compatible en teoría | Sin probar |
+| Leica M Monochrom | No compatible | — |
+
+La M9-P y la M-E (Typ 220) utilizan el mismo archivo de firmware Leica 1.216 que la M9 original. Por ello, la v3.22 podría funcionar sin cambios en ambas. Aún no se han probado la instalación, la toma de fotos ni la restauración de la versión 1.216 en ninguno de estos dos modelos. Actualmente solo se admite la M9 original en color. Esta evaluación no se aplica a la M-E (Typ 240).
 
 Lee la comparativa, descomprime el ZIP, guarda una copia de tus fotos y carga la batería por completo. Sigue el manual para instalar el firmware o restaurar el de Leica.
 

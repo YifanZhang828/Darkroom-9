@@ -44,7 +44,14 @@ Les tons chair délicats de la Portra 400, les noirs profonds et le grain marqu�
 
 ## Compatibilité et installation
 
-Pour le M9 couleur d’origine sous firmware Leica 1.216. M9-P et M-E non testés. M Monochrom incompatible.
+| Boîtier | Compatibilité avec la v3.22 | Essais sur boîtier |
+|---|---|---|
+| Leica M9 (modèle couleur d’origine) | Pris en charge | Mise à jour directe et restauration testées avec succès |
+| Leica M9-P | Compatibilité théorique | Aucun essai |
+| Leica M-E (Typ 220) | Compatibilité théorique | Aucun essai |
+| Leica M Monochrom | Non pris en charge | — |
+
+Le M9-P et le M-E (Typ 220) utilisent le même fichier de firmware Leica 1.216 que le M9 d’origine. La v3.22 pourrait donc fonctionner sans modification sur ces deux modèles. L’installation, la prise de vue et le retour à la version 1.216 restent à tester sur les deux boîtiers. Seul le M9 couleur d’origine est pris en charge. Cette évaluation ne concerne pas le M-E (Typ 240).
 
 Lisez le comparatif, décompressez le fichier ZIP, sauvegardez vos photos et chargez complètement la batterie. Suivez le guide pour installer le firmware ou revenir à la version Leica.
 
