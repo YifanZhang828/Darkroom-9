@@ -1,11 +1,15 @@
-# Darkroom 9
+# Darkroom 9 — Leica M9 Custom Firmware
 
-**Custom firmware for the Leica M9**  
-By Y.Zhang
+**60 Film Simulations · Film Camera Mode · HDR JPEG · Kodak CCD**  
+Developed by Y.Zhang
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](Languages/README.zh-TW.md) · [日本語](Languages/README.ja.md) · [Deutsch](Languages/README.de.md) · [Français](Languages/README.fr.md) · [Italiano](Languages/README.it.md) · [Español](Languages/README.es.md) · [Русский](Languages/README.ru.md)
 
-**The best and most comprehensive custom firmware available for the Leica M9 today.**
+**The best and most comprehensive third-party firmware for the Leica M9.**
+
+Darkroom 9 is a free custom firmware for the Leica M9, featuring 60 individually tuned film simulations, virtual film rolls, HDR JPEG, a vintage date back and completely redesigned menus. All image processing takes place directly in the camera.
+
+**Free for personal, non-commercial use.**
 
 ## [↓ Download Firmware v3.2](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.2/Darkroom-9-v3.2-Firmware.zip)
 
