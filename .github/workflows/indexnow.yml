@@ -1,0 +1,50 @@
+name: IndexNow
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['docs/*.html']
+permissions:
+  contents: read
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify published pages and notify IndexNow
+        shell: python
+        run: |
+          import json, time, urllib.request as http
+          from pathlib import Path
+          host = 'yifanzhang828.github.io'
+          base = 'https://' + host + '/Darkroom-9/'
+          key = '083a50528bd7f22eb29b05459afe2a7d'
+          location = base + key + '.txt'
+          files = ['index','zh-CN','zh-TW','ja','de','fr','it','es','ru']
+          pages = {base + ('' if f=='index' else f+'.html'): Path('docs',f+'.html').read_bytes() for f in files}
+          pending = {location:key.encode(), **pages}
+          for attempt in range(24):
+              for url in list(pending):
+                  try:
+                      with http.urlopen(url,timeout=10) as response:
+                          if response.read().strip()==pending[url].strip():
+                              del pending[url]
+                  except OSError as error:
+                      print(error)
+              if not pending:
+                  break
+              time.sleep(20)
+          if pending:
+              raise SystemExit('Check Pages deployment: '+str(list(pending)))
+          data = dict(host=host,key=key,keyLocation=location,urlList=list(pages))
+          req = http.Request('https://api.indexnow.org/indexnow',json.dumps(data).encode(),{'Content-Type':'application/json'})
+          with http.urlopen(req,timeout=30) as response:
+              print('IndexNow HTTP', response.status, 'URLs:', len(pages))
+              if response.status not in (200,202):
+                  raise SystemExit('Unexpected response')
