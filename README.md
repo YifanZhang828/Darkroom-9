@@ -61,9 +61,11 @@ Designed for the **original Leica M9 (colour)** running official firmware 1.216.
 | Camera | Compatibility |
 |---|---|
 | Leica M9 | Supported |
-| Leica M9-P | Not verified |
-| Leica M-E | Not verified |
+| Leica M9-P | Potentially compatible · No hardware testing yet |
+| Leica M-E (Typ 220) | Potentially compatible · No hardware testing yet |
 | Leica M Monochrom | Not supported |
+
+The M9-P and M-E (Typ 220) use the same Leica 1.216 firmware file as the original colour M9, so Darkroom 9 v3.22 may work on both without modification. **Neither model has been tested on hardware.** Installation, shooting and restoration to 1.216 remain unverified on both. Only the original colour M9 is currently supported. This assessment excludes the M-E (Typ 240).
 
 ## Installation
 
