@@ -11,6 +11,34 @@
 <p>렌즈 코드 변경이나 분리를 감지하거나 전원을 다시 켜면 수동 지정이 풀립니다. 코드가 같은 렌즈로 바꾼 경우 설정을 확인하세요. 인식되지 않는 렌즈는 이전 설정을 유지합니다. 렌즈 보정, 노출, Leica MakerNote는 그대로입니다.</p>
 <p>SET의 좌우 키는 같은 줄 안에서 순환하며 다이얼은 아홉 칸을 차례로 이동합니다. 즐겨찾기의 ‘끄기’ 아래에서 ‘전체 필름’을 선택하거나 ‘끄기’에서 오른쪽을 누르세요. 등록된 필름을 옮기면 두 위치가 바뀝니다. 같은 필름을 다시 골라도 WB가 유지됩니다.</p>
 <p>압축 및 비압축 DNG 저장, JPEG 입자와 필터, 800T 할레이션, 카드 기록 과정을 최적화했습니다. 화질 설정, SD 클록, 버퍼 크기는 그대로입니다. 연사 속도는 카드와 촬영 모드에 따라 달라집니다.</p>
+<section id="v331-speed" aria-label="Darkroom 최초 내부 버전 대비 처리 속도 향상률(시뮬레이션 추정치)">
+<table style="table-layout:fixed;text-wrap:balance;font-variant-numeric:tabular-nums;margin:1.3em 0"><thead><tr><th scope="col" style="width:57%">처리 항목</th><th scope="col" style="text-align:right">Darkroom 최초 내부 버전 대비 처리 속도 향상률(시뮬레이션 추정치)</th></tr></thead>
+<tbody>
+<tr><td>필름 모드 · 전체 필름 38종</td><td style="text-align:right">+26.4%</td></tr>
+<tr><td>필름 모드 · 컬러 필름 28종</td><td style="text-align:right">+24.4%</td></tr>
+<tr><td>필름 모드 · 흑백 필름 10종</td><td style="text-align:right">+33.3%</td></tr>
+<tr><td>압축 DNG만 저장(8비트)</td><td style="text-align:right">+71.0%</td></tr>
+<tr><td>비압축 DNG만 저장(16비트)</td><td style="text-align:right">+5.3%</td></tr>
+<tr><td>압축 DNG · 5장 연속 촬영</td><td style="text-align:right">+67.7%</td></tr>
+<tr><td>비압축 DNG · 5장 연속 촬영</td><td style="text-align:right">+4.8%</td></tr>
+<tr><td>압축 DNG + JPEG</td><td style="text-align:right">+12.7%</td></tr>
+<tr><td>비압축 DNG + JPEG</td><td style="text-align:right">+1.2%</td></tr>
+<tr><td>일반 JPEG</td><td style="text-align:right">+1.0%</td></tr>
+<tr><td>HDR JPEG(+1 EV)</td><td style="text-align:right">+1.9%</td></tr>
+</tbody></table>
+<table style="table-layout:fixed;text-wrap:balance;font-variant-numeric:tabular-nums;margin:1.3em 0"><thead><tr><th scope="col" style="width:57%">필름 모드(필름별)</th><th scope="col" style="text-align:right">Darkroom 최초 내부 버전 대비 처리 속도 향상률(시뮬레이션 추정치)</th></tr></thead>
+<tbody>
+<tr><td>CineStill 800T</td><td style="text-align:right">+20.8%</td></tr>
+<tr><td>Kodak VISION3 500T 5219</td><td style="text-align:right">+23.3%</td></tr>
+<tr><td>Kodak VISION3 250D 5207</td><td style="text-align:right">+21.9%</td></tr>
+<tr><td>Kodak Portra 400</td><td style="text-align:right">+22.9%</td></tr>
+<tr><td>Kodak Gold 200</td><td style="text-align:right">+25.8%</td></tr>
+<tr><td>Fujifilm Velvia 50</td><td style="text-align:right">+27.6%</td></tr>
+<tr><td>Kodak Ektachrome E100</td><td style="text-align:right">+28.7%</td></tr>
+<tr><td>Kodak Tri-X 400</td><td style="text-align:right">+35.9%</td></tr>
+<tr><td>RICOH GR Moriyama</td><td style="text-align:right">+36.6%</td></tr>
+</tbody></table>
+</section>
 <p>새 필름을 선택하거나 롤을 장전하면 필름 AWB(F-AWB)로 시작합니다. SET 화면 오른쪽 위에서 화이트 밸런스를 바꿀 수 있습니다. 필름을 끄면 M9의 기존 설정으로 돌아가며 기본값은 AWB입니다.</p>
 <p class="status">업데이트 화면에는 3.311, 카메라 정보에는 3.31으로 표시됩니다. 둘 다 v3.31을 뜻합니다. 재시작한 뒤 ‘촬영’에서 ‘렌즈 EXIF’를 확인하세요.</p>
 <div><figure><img src="menu-ko-lens-auto.png" alt="Darkroom 9 v3.31 · 렌즈 EXIF · Leica EXIF" width="320" height="240" loading="lazy"><figcaption>렌즈 EXIF · Leica EXIF</figcaption></figure><figure><img src="menu-ko-all-films.png" alt="Darkroom 9 v3.31 · 즐겨찾기 · 전체 필름" width="320" height="240" loading="lazy"><figcaption>즐겨찾기 · 전체 필름</figcaption></figure><figure><img src="menu-ko-root.png" alt="Darkroom 9 v3.31 · 메인 메뉴" width="320" height="240" loading="lazy"><figcaption>메인 메뉴</figcaption></figure><figure><img src="menu-ko-portra.png" alt="Darkroom 9 v3.31 · Kodak Portra 400 필름 설명" width="320" height="240" loading="lazy"><figcaption>Kodak Portra 400 필름 설명</figcaption></figure><figure><img src="menu-ko-wb-roll-grid.png" alt="Darkroom 9 v3.31 · CineStill 800T 장전 후 SET 화면" width="320" height="240" loading="lazy"><figcaption>CineStill 800T 장전 후 SET 화면</figcaption></figure><figure><img src="menu-ko-wb-shot.png" alt="Darkroom 9 v3.31 · 화이트 밸런스 4가지" width="320" height="240" loading="lazy"><figcaption>화이트 밸런스 4가지</figcaption></figure><figure><img src="menu-ko-lens-row.png" alt="촬영 메뉴의 렌즈 EXIF" width="320" height="240" loading="lazy"><figcaption>촬영 메뉴의 렌즈 EXIF</figcaption></figure><figure><img src="menu-ko-lens-code.png" alt="CONTAX G 45mm f/2와 편집할 수 있는 코드" width="320" height="240" loading="lazy"><figcaption>CONTAX G 45mm f/2와 편집할 수 있는 코드</figcaption></figure></div><h3 id="lens-exif">렌즈 정보 수동 등록</h3>

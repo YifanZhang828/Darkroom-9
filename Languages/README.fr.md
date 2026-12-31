@@ -32,6 +32,34 @@ Dans SET, les flèches gauche et droite bouclent sur la ligne. La molette parcou
 
 Les calculs ont été allégés pour les DNG compressés et non compressés, le grain et les filtres JPEG, le halo du 800T et les écritures sur carte. La qualité réglée, la fréquence SD et le tampon restent identiques. La cadence dépend de la carte et du mode de prise de vue.
 
+<a name="v331-speed"></a>
+
+| Traitement | Gain de vitesse par rapport à la première version interne de Darkroom (simulation) |
+| --- | ---: |
+| Mode pellicule · les 38 films | +26,4 % |
+| Mode pellicule · 28 films couleur | +24,4 % |
+| Mode pellicule · 10 films noir et blanc | +33,3 % |
+| DNG compressé seul (8 bits) | +71,0 % |
+| DNG non compressé seul (16 bits) | +5,3 % |
+| DNG compressé · rafale de 5 vues | +67,7 % |
+| DNG non compressé · rafale de 5 vues | +4,8 % |
+| DNG compressé + JPEG | +12,7 % |
+| DNG non compressé + JPEG | +1,2 % |
+| JPEG standard | +1,0 % |
+| JPEG HDR (+1 EV) | +1,9 % |
+
+| Simulation de film (mode pellicule) | Gain de vitesse par rapport à la première version interne de Darkroom (simulation) |
+| --- | ---: |
+| CineStill 800T | +20,8 % |
+| Kodak VISION3 500T 5219 | +23,3 % |
+| Kodak VISION3 250D 5207 | +21,9 % |
+| Kodak Portra 400 | +22,9 % |
+| Kodak Gold 200 | +25,8 % |
+| Fujifilm Velvia 50 | +27,6 % |
+| Kodak Ektachrome E100 | +28,7 % |
+| Kodak Tri-X 400 | +35,9 % |
+| RICOH GR Moriyama | +36,6 % |
+
 Chaque nouveau film ou rouleau démarre en AWB film (F-AWB). Appuyez sur SET, puis choisissez la balance des blancs en haut à droite. Sans film, le M9 reprend son réglage habituel, AWB par défaut.
 
 ### Saisie manuelle de l’objectif

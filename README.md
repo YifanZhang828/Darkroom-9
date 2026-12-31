@@ -37,6 +37,34 @@ Left and Right wrap within each SET row. The dial still visits all nine position
 
 Saving compressed and uncompressed DNGs, JPEG grain, filtering, 800T halation and card writes take fewer processing steps. Image settings, the SD clock and buffer size are unchanged. Burst timing still depends on the card and shooting mode.
 
+<a name="v331-speed"></a>
+
+| Processing task | Simulated speedup over the first internal Darkroom build |
+| --- | ---: |
+| Film roll mode · all 38 films | +26.4% |
+| Film roll mode · 28 colour films | +24.4% |
+| Film roll mode · 10 black-and-white films | +33.3% |
+| Compressed DNG only (8-bit) | +71.0% |
+| Uncompressed DNG only (16-bit) | +5.3% |
+| Compressed DNG · 5 consecutive shots | +67.7% |
+| Uncompressed DNG · 5 consecutive shots | +4.8% |
+| Compressed DNG + JPEG | +12.7% |
+| Uncompressed DNG + JPEG | +1.2% |
+| Standard JPEG | +1.0% |
+| JPEG with HDR (+1 EV) | +1.9% |
+
+| Film stock (roll mode) | Simulated speedup over the first internal Darkroom build |
+| --- | ---: |
+| CineStill 800T | +20.8% |
+| Kodak VISION3 500T 5219 | +23.3% |
+| Kodak VISION3 250D 5207 | +21.9% |
+| Kodak Portra 400 | +22.9% |
+| Kodak Gold 200 | +25.8% |
+| Fujifilm Velvia 50 | +27.6% |
+| Kodak Ektachrome E100 | +28.7% |
+| Kodak Tri-X 400 | +35.9% |
+| RICOH GR Moriyama | +36.6% |
+
 Select a film or load a roll to start with Film AWB (F-AWB). Press SET and open WB at the top right to change modes. With film off, the M9 returns to its own white balance setting, normally AWB.
 
 ### Manual lens registration

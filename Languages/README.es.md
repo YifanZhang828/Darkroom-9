@@ -32,6 +32,34 @@ En SET, izquierda y derecha vuelven al otro extremo de la fila. El dial recorre 
 
 Se ha optimizado el guardado de DNG con y sin compresión, el grano y los filtros JPEG, el halo de 800T y la escritura en la tarjeta. Se mantienen los ajustes de calidad, el reloj SD y el tamaño del búfer. La ráfaga depende de la tarjeta y del modo de disparo.
 
+<a name="v331-speed"></a>
+
+| Procesamiento | Aumento de velocidad respecto a la primera versión interna de Darkroom (simulación) |
+| --- | ---: |
+| Modo carrete · las 38 películas | +26,4 % |
+| Modo carrete · 28 películas en color | +24,4 % |
+| Modo carrete · 10 películas en blanco y negro | +33,3 % |
+| Solo DNG comprimido (8 bits) | +71,0 % |
+| Solo DNG sin comprimir (16 bits) | +5,3 % |
+| DNG comprimido · ráfaga de 5 fotos | +67,7 % |
+| DNG sin comprimir · ráfaga de 5 fotos | +4,8 % |
+| DNG comprimido + JPEG | +12,7 % |
+| DNG sin comprimir + JPEG | +1,2 % |
+| JPEG estándar | +1,0 % |
+| JPEG HDR (+1 EV) | +1,9 % |
+
+| Simulación de película (modo carrete) | Aumento de velocidad respecto a la primera versión interna de Darkroom (simulación) |
+| --- | ---: |
+| CineStill 800T | +20,8 % |
+| Kodak VISION3 500T 5219 | +23,3 % |
+| Kodak VISION3 250D 5207 | +21,9 % |
+| Kodak Portra 400 | +22,9 % |
+| Kodak Gold 200 | +25,8 % |
+| Fujifilm Velvia 50 | +27,6 % |
+| Kodak Ektachrome E100 | +28,7 % |
+| Kodak Tri-X 400 | +35,9 % |
+| RICOH GR Moriyama | +36,6 % |
+
 Cada película o carrete nuevo empieza en AWB película (F-AWB). Pulsa SET y elige el balance de blancos arriba a la derecha. Al desactivar la película se recupera el ajuste de la M9, normalmente AWB.
 
 ### Registro manual de objetivos

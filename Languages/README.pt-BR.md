@@ -34,6 +34,34 @@ Em SET, as setas laterais circulam na mesma linha. O seletor percorre as nove po
 
 A gravação de DNG com e sem compressão, a granulação e os filtros JPEG, o halo do 800T e a escrita no cartão exigem menos operações. Os ajustes de qualidade, o clock SD e o tamanho do buffer são os mesmos. A velocidade da sequência depende do cartão e do modo de captura.
 
+<a name="v331-speed"></a>
+
+| Processamento | Ganho de velocidade em relação à primeira versão interna do Darkroom (simulação) |
+| --- | ---: |
+| Modo filme · todos os 38 filmes | +26,4% |
+| Modo filme · 28 filmes coloridos | +24,4% |
+| Modo filme · 10 filmes em preto e branco | +33,3% |
+| Somente DNG comprimido (8 bits) | +71,0% |
+| Somente DNG sem compressão (16 bits) | +5,3% |
+| DNG comprimido · sequência de 5 fotos | +67,7% |
+| DNG sem compressão · sequência de 5 fotos | +4,8% |
+| DNG comprimido + JPEG | +12,7% |
+| DNG sem compressão + JPEG | +1,2% |
+| JPEG padrão | +1,0% |
+| JPEG HDR (+1 EV) | +1,9% |
+
+| Filme selecionado (modo filme) | Ganho de velocidade em relação à primeira versão interna do Darkroom (simulação) |
+| --- | ---: |
+| CineStill 800T | +20,8% |
+| Kodak VISION3 500T 5219 | +23,3% |
+| Kodak VISION3 250D 5207 | +21,9% |
+| Kodak Portra 400 | +22,9% |
+| Kodak Gold 200 | +25,8% |
+| Fujifilm Velvia 50 | +27,6% |
+| Kodak Ektachrome E100 | +28,7% |
+| Kodak Tri-X 400 | +35,9% |
+| RICOH GR Moriyama | +36,6% |
+
 Ao trocar de filme ou carregar um rolo, a câmera começa com AWB de filme (F-AWB). Pressione SET e escolha o balanço de branco no canto superior direito. Sem filme, vale o ajuste da M9, normalmente AWB.
 
 ### Cadastro manual de lente

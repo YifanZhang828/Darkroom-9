@@ -32,6 +32,34 @@ Links und rechts springen am Zeilenende der SET-Anzeige zum anderen Ende. Das Ra
 
 Optimiert wurden das Speichern beider DNG-Varianten, JPEG-Korn und Filter, Lichthöfe bei 800T sowie Kartenzugriffe. Bildqualitätseinstellungen, SD-Takt und Puffergröße bleiben gleich. Die Serienbildgeschwindigkeit hängt von Karte und Aufnahmemodus ab.
 
+<a name="v331-speed"></a>
+
+| Verarbeitung | Tempogewinn gegenüber der ersten internen Darkroom-Version (Simulation) |
+| --- | ---: |
+| Filmmodus · alle 38 Filme | +26,4 % |
+| Filmmodus · 28 Farbfilme | +24,4 % |
+| Filmmodus · 10 Schwarzweißfilme | +33,3 % |
+| Nur komprimiertes DNG (8 Bit) | +71,0 % |
+| Nur unkomprimiertes DNG (16 Bit) | +5,3 % |
+| Komprimiertes DNG · 5 Aufnahmen in Folge | +67,7 % |
+| Unkomprimiertes DNG · 5 Aufnahmen in Folge | +4,8 % |
+| Komprimiertes DNG + JPEG | +12,7 % |
+| Unkomprimiertes DNG + JPEG | +1,2 % |
+| Standard-JPEG | +1,0 % |
+| HDR-JPEG (+1 EV) | +1,9 % |
+
+| Filmsimulation (Filmmodus) | Tempogewinn gegenüber der ersten internen Darkroom-Version (Simulation) |
+| --- | ---: |
+| CineStill 800T | +20,8 % |
+| Kodak VISION3 500T 5219 | +23,3 % |
+| Kodak VISION3 250D 5207 | +21,9 % |
+| Kodak Portra 400 | +22,9 % |
+| Kodak Gold 200 | +25,8 % |
+| Fujifilm Velvia 50 | +27,6 % |
+| Kodak Ektachrome E100 | +28,7 % |
+| Kodak Tri-X 400 | +35,9 % |
+| RICOH GR Moriyama | +36,6 % |
+
 Jeder neue Film und jede neue Rolle beginnen mit Film-AWB (F-AWB). Drücken Sie SET und wählen Sie oben rechts den Weißabgleich. Ohne Film gilt die bisherige Einstellung der M9, standardmäßig AWB.
 
 ### Objektivdaten manuell eintragen

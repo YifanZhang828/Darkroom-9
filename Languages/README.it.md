@@ -32,6 +32,34 @@ In SET, destra e sinistra passano da un’estremità all’altra della riga. La 
 
 Ottimizzati il salvataggio dei DNG compressi e non compressi, la grana e i filtri JPEG, l’alone della 800T e la scrittura su scheda. Le impostazioni di qualità, il clock SD e il buffer restano invariati. La raffica dipende dalla scheda e dalla modalità di scatto.
 
+<a name="v331-speed"></a>
+
+| Elaborazione | Aumento di velocità rispetto alla prima versione interna di Darkroom (simulazione) |
+| --- | ---: |
+| Modalità rullino · tutte le 38 pellicole | +26,4% |
+| Modalità rullino · 28 pellicole a colori | +24,4% |
+| Modalità rullino · 10 pellicole in bianco e nero | +33,3% |
+| Solo DNG compresso (8 bit) | +71,0% |
+| Solo DNG non compresso (16 bit) | +5,3% |
+| DNG compresso · raffica di 5 scatti | +67,7% |
+| DNG non compresso · raffica di 5 scatti | +4,8% |
+| DNG compresso + JPEG | +12,7% |
+| DNG non compresso + JPEG | +1,2% |
+| JPEG standard | +1,0% |
+| JPEG HDR (+1 EV) | +1,9% |
+
+| Simulazione pellicola (modalità rullino) | Aumento di velocità rispetto alla prima versione interna di Darkroom (simulazione) |
+| --- | ---: |
+| CineStill 800T | +20,8% |
+| Kodak VISION3 500T 5219 | +23,3% |
+| Kodak VISION3 250D 5207 | +21,9% |
+| Kodak Portra 400 | +22,9% |
+| Kodak Gold 200 | +25,8% |
+| Fujifilm Velvia 50 | +27,6% |
+| Kodak Ektachrome E100 | +28,7% |
+| Kodak Tri-X 400 | +35,9% |
+| RICOH GR Moriyama | +36,6% |
+
 Ogni nuova pellicola o nuovo rullino parte con AWB pellicola (F-AWB). Premi SET e scegli il bilanciamento del bianco in alto a destra. Disattivando la pellicola, la M9 torna alla sua impostazione, di norma AWB.
 
 ### Registrare un obiettivo a mano
