@@ -10,19 +10,27 @@
 
 Para la cámara, descarga la última versión estable y el manual correspondiente. · [Sitio del proyecto](https://yifanzhang828.github.io/Darkroom-9/es.html)
 
-**[↓ Descargar firmware v3.30](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Firmware.zip)** · [Verificación de archivos](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-SHA256SUMS.txt) · [Todos los manuales (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Manuals.zip)
+**[↓ Descargar firmware v3.31](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Firmware.zip)** · [Verificación de archivos](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-SHA256SUMS.txt) · [Todos los manuales (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Manuals.zip)
 
-![v3.30 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.30/Darkroom-9-v3.30-Firmware.zip?label=v3.30%20downloads)
+![v3.31 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.31/Darkroom-9-v3.31-Firmware.zip?label=v3.31%20downloads)
 
-La v3.30 permite registrar a mano los datos EXIF del objetivo y elegir entre cuatro modos de balance de blancos para las 60 películas. Con el coreano y el portugués de Brasil, los menús ya están en 11 idiomas.
+La v3.31 da prioridad al objetivo identificado por la M9. Es más fácil moverse por SET y los favoritos, y se necesitan menos cálculos para guardar las fotos.
 
-**Y.Zhang probó la v3.30 en una Leica M9 original en color. Todas las pruebas fueron satisfactorias. Se puede actualizar directamente desde Leica 1.216 y restaurar esa versión con el archivo oficial de Leica.**
+**Y.Zhang probó la v3.31 en una Leica M9 original en color. Todas las pruebas fueron satisfactorias. Se puede actualizar directamente desde Leica 1.216 y restaurar esa versión con el archivo oficial de Leica.**
 
-El actualizador muestra 3.300 y el menú de la cámara, 3.3. Ambos corresponden a la v3.30. Al reiniciar, comprueba que aparezca «EXIF objetivo» en «Toma».
+El actualizador muestra 3.311 y el menú de la cámara, 3.31. Ambos corresponden a la v3.31. Al reiniciar, comprueba que aparezca «EXIF objetivo» en «Toma».
 
 ### [Manuales](#manuales) · [Historial de versiones](#version-history)
 
-## Novedades de la v3.30
+## Novedades de la v3.31
+
+Si la M9 reconoce el objetivo o eliges un modelo en el menú de Leica, «Grabar EXIF» se desactiva por defecto. Para usar tu ficha, activa esa opción y pulsa SET. Verás una marca roja junto a la distancia focal en INFO.
+
+La selección temporal se borra al reiniciar o si la cámara detecta otro código o la retirada del objetivo. Si dos objetivos comparten código, revisa el ajuste. Los no reconocidos conservan tu preferencia. Se mantienen las correcciones, la exposición y las MakerNotes.
+
+En SET, izquierda y derecha vuelven al otro extremo de la fila. El dial recorre las nueve casillas. En Favoritos, elige «Todas las películas» debajo de la opción de apagado o pulsa derecha sobre esta última. Mover un favorito intercambia dos posiciones. Volver a elegir la misma película conserva el balance de blancos.
+
+Se ha optimizado el guardado de DNG con y sin compresión, el grano y los filtros JPEG, el halo de 800T y la escritura en la tarjeta. Se mantienen los ajustes de calidad, el reloj SD y el tamaño del búfer. La ráfaga depende de la tarjeta y del modo de disparo.
 
 Cada película o carrete nuevo empieza en AWB película (F-AWB). Pulsa SET y elige el balance de blancos arriba a la derecha. Al desactivar la película se recupera el ajuste de la M9, normalmente AWB.
 
@@ -35,6 +43,8 @@ Guarda un objetivo con su marca, distancia focal, apertura máxima y un código 
 Activa «Grabar EXIF». Con arriba y abajo elige el campo o carácter. Usa izquierda, derecha o la rueda para modificarlo. SET guarda los cambios y MENU los cancela. Los datos se conservan al desactivar la escritura.
 
 <p>
+<img width="300" alt="EXIF objetivo · Leica EXIF" src="../docs/menu-es-lens-auto.png">
+<img width="300" alt="Favoritos · Todas las películas" src="../docs/menu-es-all-films.png"><br>
 <img width="300" alt="Menú principal" src="../docs/menu-es-root.png">
 <img width="300" alt="Kodak Portra 400" src="../docs/menu-es-portra.png"><br>
 <img width="300" alt="SET con CineStill 800T" src="../docs/menu-es-wb-roll-grid.png">
@@ -45,16 +55,14 @@ Activa «Grabar EXIF». Con arriba y abajo elige el campo o carácter. Usa izqui
 
 Los seis preajustes CONTAX G se pueden editar (16, 21, 28, 35, 45 y 90 mm). Selecciona 45 mm y pulsa SET para guardar CONTAX G 45mm f/2.
 
-Los datos manuales tienen prioridad en los campos EXIF estándar incluso con objetivos codificados. No cambian las MakerNotes de Leica, la corrección óptica ni la apertura de la toma. Al cambiar de objetivo, actualiza los datos o desactiva la escritura.
-
 Abre Check-Photo.html en la carpeta extraída para comparar el JPEG y el DNG originales. Las fotos se quedan en tu equipo.
 
 **INFO · Meter / EV**  
 En M, el exposímetro muestra la desviación hasta ±2 EV. A la izquierda indica subexposición, en el centro coincide con la medición y a la derecha indica sobreexposición. «--» significa que no hay una lectura válida. En A se muestra la compensación de exposición.
 
-v3.30 · [Instalación y uso (PDF)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Installation-and-Use-es.pdf) · [Comparativa de funciones (PDF)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Feature-Comparison-es.pdf)
+v3.31 · [Instalación y uso (PDF)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.31-Installation-and-Use-es.pdf) · [Comparativa de funciones (PDF)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.31-Feature-Comparison-es.pdf)
 
-## v3.30 · 60 simulaciones de película directamente en la Leica M9
+## v3.31 · 60 simulaciones de película directamente en la Leica M9
 
 Los tonos de piel suaves de Portra 400, los negros profundos y el grano grueso de Tri-X 400, el inconfundible halo rojo de CineStill 800T. La M9 captura cada uno de estos estilos directamente en JPEG.
 
@@ -80,11 +88,11 @@ Para conservar el aspecto de 3200 K bajo las farolas, elige «WB fijo de pelícu
 
 ## Compatibilidad e instalación
 
-Y.Zhang probó la v3.30 en una Leica M9 original en color. Todas las pruebas fueron satisfactorias. Se puede actualizar directamente desde Leica 1.216 y restaurar esa versión con el archivo oficial de Leica.
+Y.Zhang probó la v3.31 en una Leica M9 original en color. Todas las pruebas fueron satisfactorias. Se puede actualizar directamente desde Leica 1.216 y restaurar esa versión con el archivo oficial de Leica.
 
-| Cámara | Compatibilidad con v3.30 | Pruebas en cámara |
+| Cámara | Compatibilidad del firmware | Pruebas en cámara |
 |---|---|---|
-| Leica M9 (modelo original en color) | Compatible | Actualización directa y restauración verificadas |
+| Leica M9 (modelo original en color) | Compatible · v3.31 | Actualización directa y restauración verificadas |
 | Leica M9-P | Actualización a v3.30 completada con éxito | Un usuario lo confirmó en su cámara |
 | Leica M-E (Typ 220) | Compatible en teoría | Sin probar |
 | Leica M Monochrom | No compatible | — |
@@ -95,56 +103,65 @@ Un usuario confirmó que actualizó su M9-P a Darkroom 9 v3.30 con éxito. Y.Zha
 
 Lee la comparativa, descomprime el ZIP, guarda una copia de tus fotos y carga la batería por completo. Sigue el manual para instalar el firmware o restaurar el de Leica.
 
-Verifica M9-3_300.UPD con una copia de confianza de Start.html en el ordenador y luego en la tarjeta. Si falla, detente. Expulsa la tarjeta de forma segura.
+Verifica M9-3_311.UPD con una copia de confianza de Start.html en el ordenador y luego en la tarjeta. Si falla, detente. Expulsa la tarjeta de forma segura. Si el archivo M9-3_311.UPD que instalaste ya coincide con el SHA-256 de abajo, no hace falta volver a instalarlo.
 
 ### Volver a Leica 1.216
 
-Termina el carrete y desactiva la película y «Grabar EXIF». Borra la marca, la apertura y los cuatro caracteres. Elige 50 mm, guarda con SET, cambia el idioma a English y apaga la cámara.
+Termina el carrete, desactiva la simulación y la detección de objetivos de Leica. En «EXIF objetivo», desactiva la escritura y borra la marca, la apertura y los cuatro caracteres. Selecciona 50 mm, guarda con SET, cambia al inglés y apaga la cámara.
 
-[Firmware oficial Leica 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [Instalación y uso (PDF · 12)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Installation-and-Use-es.pdf)
+[Firmware oficial Leica 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [Instalación y uso (PDF · 12)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.31-Installation-and-Use-es.pdf)
 
 **Haz una copia de las fotos y carga la batería por completo. Interrumpir la actualización puede causar pérdida de datos o impedir que la cámara se encienda.**
 
 <details>
 <summary>Verificación de archivos · SHA-256</summary>
 
-[Darkroom-9-v3.30-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-SHA256SUMS.txt)
+[Darkroom-9-v3.31-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-SHA256SUMS.txt)
 
-| v3.30 | SHA-256 |
+| v3.31 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.30-Firmware.zip | `88866882146577b09fd8b858c83e47c8f07dea9cad9e20fec190f868650a1753` |
-| M9-3_300.UPD | `8dd6c3380e61578f11e3d2803e4f902904e9e96b277e0eccfbd018c18aa21e63` |
-| Darkroom-9-v3.30-Manuals.zip | `dcbcbf1de09dee92b5342f3d516cd3b45cda5699f3019df02918e347193fb7c7` |
-| Ed25519 · raw public key | `a3e6b2f398029a91ec2730fe197c2bb19a0dd3d1d329ec32a739a322ff02a9c1` |
+| Darkroom-9-v3.31-Firmware.zip | `751a690eded09a505a28961f3a045a8559309d33b5a3040ed98213b4bcf70155` |
+| M9-3_311.UPD | `bd414216d4a8e3ecd470574b0a72c9352ec22b066b02885ee17b870ab7fab109` |
+| Darkroom-9-v3.31-Manuals.zip | `73348932c60095e60f32d03cf14381f1c2f83b40ac67f6788e05dbc3dd8b88c7` |
+| Ed25519 · raw public key | `3f157abe0687840216be3b2433baa86f01bc349fd208dfd090396dbb988555f3` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
 </details>
 
 ## Manuales
 
-### v3.30 · Manuales en 11 idiomas
+### v3.31 · Manuales en 11 idiomas
 
 Para la cámara, descarga la última versión estable y el manual correspondiente.
 
 | Idioma | Instalación | Comparativa |
 |---|---|---|
-| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Feature-Comparison-es.pdf) |
-| English | [Download PDF](../Manuals/English/Darkroom-9-v3.30-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.30-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Feature-Comparison-zh-CN.pdf) |
-| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Feature-Comparison-zh-TW.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.30-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.30-Feature-Comparison-ja.pdf) |
-| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.30-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.30-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.30-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.30-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.30-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.30-Feature-Comparison-it.pdf) |
-| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.30-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.30-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.30-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.30-Feature-Comparison-pt-BR.pdf) |
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.31-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.31-Feature-Comparison-es.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.31-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.31-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.31-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.31-Feature-Comparison-zh-CN.pdf) |
+| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.31-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.31-Feature-Comparison-zh-TW.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.31-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.31-Feature-Comparison-ja.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.31-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.31-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.31-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.31-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.31-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.31-Feature-Comparison-it.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.31-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.31-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.31-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.31-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.31-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.31-Feature-Comparison-pt-BR.pdf) |
 
-[↓ Descargar los 22 manuales · v3.30 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Manuals.zip)
+[↓ Descargar los 22 manuales · v3.31 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Manuals.zip)
 
 <a name="version-history"></a>
 
 ## Historial de versiones
+
+### [Darkroom 9 v3.31](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.31)
+
+- Si la M9 reconoce el objetivo o eliges un modelo en el menú de Leica, «Grabar EXIF» se desactiva por defecto. Para usar tu ficha, activa esa opción y pulsa SET. Verás una marca roja junto a la distancia focal en INFO.
+- La selección temporal se borra al reiniciar o si la cámara detecta otro código o la retirada del objetivo. Si dos objetivos comparten código, revisa el ajuste. Los no reconocidos conservan tu preferencia. Se mantienen las correcciones, la exposición y las MakerNotes.
+- En SET, izquierda y derecha vuelven al otro extremo de la fila. El dial recorre las nueve casillas. En Favoritos, elige «Todas las películas» debajo de la opción de apagado o pulsa derecha sobre esta última. Mover un favorito intercambia dos posiciones. Volver a elegir la misma película conserva el balance de blancos.
+- Se ha optimizado el guardado de DNG con y sin compresión, el grano y los filtros JPEG, el halo de 800T y la escritura en la tarjeta. Se mantienen los ajustes de calidad, el reloj SD y el tamaño del búfer. La ráfaga depende de la tarjeta y del modo de disparo.
+
+Y.Zhang probó la v3.31 en una Leica M9 original en color. Todas las pruebas fueron satisfactorias. Se puede actualizar directamente desde Leica 1.216 y restaurar esa versión con el archivo oficial de Leica.
 
 ### [Darkroom 9 v3.30](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.30)
 

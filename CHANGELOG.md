@@ -4,6 +4,38 @@
 
 [English](https://yifanzhang828.github.io/Darkroom-9/#versions) · [简体中文](https://yifanzhang828.github.io/Darkroom-9/zh-CN.html#versions) · [繁體中文](https://yifanzhang828.github.io/Darkroom-9/zh-TW.html#versions) · [日本語](https://yifanzhang828.github.io/Darkroom-9/ja.html#versions) · [Deutsch](https://yifanzhang828.github.io/Darkroom-9/de.html#versions) · [Français](https://yifanzhang828.github.io/Darkroom-9/fr.html#versions) · [Italiano](https://yifanzhang828.github.io/Darkroom-9/it.html#versions) · [Español](https://yifanzhang828.github.io/Darkroom-9/es.html#versions) · [Русский](https://yifanzhang828.github.io/Darkroom-9/ru.html#versions) · [한국어](https://yifanzhang828.github.io/Darkroom-9/ko.html#versions) · [Português (Brasil)](https://yifanzhang828.github.io/Darkroom-9/pt-BR.html#versions)
 
+## [Darkroom 9 v3.31](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.31) · 31 December 2026
+
+Y.Zhang tested v3.31 on an original colour Leica M9. All tests passed. You can upgrade directly from Leica 1.216 and restore the camera using Leica’s official 1.216 file. The updater displays 3.311. The firmware menu shows 3.31. Both identify v3.31. After restarting, check that Lens EXIF appears under Shooting.
+
+### Lens EXIF in JPEG and DNG
+
+- A recognised six-bit lens code or a valid lens selected in the Leica menu takes priority. A saved custom lens no longer replaces the camera’s identification automatically. Uncoded and unrecognised lenses keep their saved profile and preference.
+- To override the current lens, open **MENU → Shooting → Lens EXIF → Write EXIF**, switch it on and press **SET**. MENU cancels. A red mark beside the focal length on INFO indicates the custom entry. This is a focal length in mm.
+- Restarting the camera, detecting removal or seeing a different lens ID resets the override. If two lenses have the same code and the camera misses the removal, check the setting.
+- Each exposure retains its lens details while the files are queued. The JPEG and DNG of a pair use the same entry. Exposure, optical corrections and Leica MakerNotes are unchanged. The editor now reports a failed save in the selected language.
+
+### SET, favourites and white balance
+
+- Left and Right wrap within a row, Up and Down stay in the column and the dial cycles through all nine fields.
+- Open **Favorites → All films**, or press Right on Off. The list follows the active film and category. MENU goes back one screen. Confirm a single film to return to SET.
+- Moving an existing favourite swaps the two slots. All four slots remain available.
+- Selecting the current film again keeps your WB. A different film or a new roll starts in F-AWB. The WB heading displays the applied mode. Long film names have more room beside the remaining frame count.
+
+### Saving files
+
+- Compressed DNG uses a more efficient sample conversion. Uncompressed DNG skips that conversion. Both paths use the revised card-write routine.
+- JPEG grain, filtering and CineStill 800T halation take fewer processing steps. The film recipes, available settings, image resolution, buffer size, SD clock and write completion checks are unchanged. Burst cadence and time to clear the buffer depend on the card and shooting mode.
+- All 60 films, four WB modes, 11 menu languages, virtual rolls, HDR, HDF, date imprint and aspect ratios remain available.
+
+### Installation and recovery
+
+An M9-P owner confirmed a successful update to Darkroom 9 v3.30. Y.Zhang does not own an M-E (Typ 220). Compatibility and recovery on that model remain theoretical. The M9-P and M-E (Typ 220) share nearly all of the M9’s hardware and use the same Leica 1.216 firmware file. The shared platform passed upgrade, startup and restoration in the simulator. Installation and recovery carry risks. This assessment excludes the M-E (Typ 240). M Monochrom is unsupported.
+
+Use [the matching firmware ZIP](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Firmware.zip), [checksums](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-SHA256SUMS.txt) and [illustrated guides](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Manuals.zip). The update file is `M9-3_311.UPD`. If the file already installed has SHA-256 `bd414216d4a8e3ecd470574b0a72c9352ec22b066b02885ee17b870ab7fab109`, no further installation is needed.
+
+Finish the roll and turn film off. Set Leica lens detection to Off. In Lens EXIF turn off writing, clear the brand, aperture and all four characters, set 50 mm and press SET. Select English and shut down normally. Use [Leica’s original 1.216 file](https://leica-camera.com/sites/default/files/m9-1_216.upd) and verify it before installing. Recovery requires a camera that can still start and read an update card. Back up your photos and charge the battery fully. Interrupting installation can cause data loss or prevent startup.
+
 ## [Darkroom 9 v3.30](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.30) · 31 December 2026
 
 Y.Zhang tested v3.30 on an original colour Leica M9. All tests passed. You can upgrade directly from Leica 1.216 and restore the camera using Leica’s official 1.216 file. The updater displays 3.300. The firmware menu shows 3.3. Both identify v3.30. After restarting, check that Lens EXIF appears under Shooting.
