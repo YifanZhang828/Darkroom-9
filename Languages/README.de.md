@@ -8,42 +8,59 @@
 
 ## [↓ Empfohlen · Neueste stabile Version herunterladen](https://github.com/YifanZhang828/Darkroom-9/releases/latest)
 
-Verwenden Sie an der Kamera die neueste stabile Firmware und das dazugehörige Handbuch.
+Verwenden Sie an der Kamera die neueste stabile Firmware und das dazugehörige Handbuch. · [Projektseite](https://yifanzhang828.github.io/Darkroom-9/de.html)
 
-**[↓ Firmware herunterladen v3.22](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.22/Darkroom-9-v3.22-Firmware.zip)**
+**[↓ Firmware herunterladen v3.30](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Firmware.zip)** · [Dateien prüfen](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-SHA256SUMS.txt) · [Alle Handbücher (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Manuals.zip)
 
-![v3.22 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.22/Darkroom-9-v3.22-Firmware.zip?label=v3.22%20downloads)
+![v3.30 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.30/Darkroom-9-v3.30-Firmware.zip?label=v3.30%20downloads)
 
-T-AUTO schaltet bei neun Kunstlichtfilmen wie 800T und 5219 je nach Aufnahmebedingungen tagsüber auf automatischen Weißabgleich um. Nachts bleiben 3200 K erhalten. Bitte die Kamerauhr auf Ortszeit stellen.
+Mit v3.30 lassen sich Objektivdaten von Hand eintragen und vier Weißabgleichsmodi für alle 60 Filme wählen. Mit Koreanisch und brasilianischem Portugiesisch stehen jetzt elf Menüsprachen zur Verfügung.
 
-Auf meiner originalen Leica M9 mit Farbsensor habe ich direkt von Leica 1.216 auf Darkroom 9 v3.22 aktualisiert und danach Leica 1.216 wiederhergestellt. Beides lief problemlos. Bei diesen Tests fand ich keine neuen Fehler.
+**Y.Zhang hat v3.30 an einer originalen Leica M9 mit Farbsensor getestet. Alle Tests waren erfolgreich. Ein direktes Update von Leica 1.216 und die Rückkehr mit der offiziellen Firmware 1.216 sind möglich.**
 
-Menüs und Beschreibungen aller 60 Filme folgen der Kamerasprache. Die Filmnamen bleiben im Original.
+Das Update zeigt 3.300 an, das Kameramenü 3.3. Beides steht für v3.30. Prüfen Sie nach dem Neustart unter „Aufnahme“, ob „Objektiv-EXIF“ vorhanden ist.
 
 ### [Handbücher](#handbücher) · [Versionsverlauf](#version-history)
 
-## Neu in v3.3
+## Neu in v3.30
 
-Mit Koreanisch und brasilianischem Portugiesisch bietet die Testversion 11 Menüsprachen. Beim Filmwechsel und beim Einlegen einer Rolle ist Film-AWB voreingestellt. Oben rechts im SET-Menü wählen Sie Film-AWB, M9-AWB, AWB mit Lichtstimmung oder Fester Film-WB. Ohne Film gilt die Einstellung der M9, ab Werk Automatik.
+Jeder neue Film und jede neue Rolle beginnen mit Film-AWB (F-AWB). Drücken Sie SET und wählen Sie oben rechts den Weißabgleich. Ohne Film gilt die bisherige Einstellung der M9, standardmäßig AWB.
 
-**Die folgenden Menüs und Handbücher beziehen sich auf den Simulator für v3.3. Der Test an einer echten Kamera steht noch aus.**
+### Objektivdaten manuell eintragen
+
+`MENU > Aufnahme > Objektiv-EXIF`
+
+Speichern Sie für ein Objektiv Marke, Brennweite, Lichtstärke und ein Kürzel mit bis zu vier Zeichen (A–Z, 0–9 und Leerzeichen). Der Eintrag in JPEG und DNG ist zunächst ausgeschaltet.
+
+Aktivieren Sie den EXIF-Eintrag. Oben und unten wählen das Feld oder die Zeichenposition. Mit links, rechts oder dem Rad ändern Sie den Wert. SET speichert, MENU verwirft die Änderungen. Beim Ausschalten der Funktion bleiben die Daten erhalten.
 
 <p>
 <img width="300" alt="Hauptmenü" src="../docs/menu-de-root.png">
 <img width="300" alt="Kodak Portra 400" src="../docs/menu-de-portra.png"><br>
 <img width="300" alt="SET mit CineStill 800T" src="../docs/menu-de-wb-roll-grid.png">
-<img width="300" alt="Weißabgleich" src="../docs/menu-de-wb-shot.png">
+<img width="300" alt="Weißabgleich" src="../docs/menu-de-wb-shot.png"><br>
+<img width="300" alt="Objektiv-EXIF im Aufnahmemenü" src="../docs/menu-de-lens-row.png">
+<img width="300" alt="CONTAX G 45mm f/2 mit editierbarem Kürzel" src="../docs/menu-de-lens-code.png">
 </p>
 
-v3.3 · [Installation und Bedienung (PDF)](../Manuals/Preview-v3.3/Deutsch/Darkroom-9-v3.3-Installation-and-Use-de.pdf) · [Funktionsvergleich (PDF)](../Manuals/Preview-v3.3/Deutsch/Darkroom-9-v3.3-Feature-Comparison-de.pdf) · [Alle 22 Handbücher herunterladen (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Preview-v3.3/Darkroom-9-v3.3-Manuals.zip)
+Sechs editierbare Vorlagen für CONTAX G stehen bereit (16, 21, 28, 35, 45 und 90 mm). Wählen Sie 45 mm und drücken Sie SET, um CONTAX G 45mm f/2 zu speichern.
 
-## v3.22 · 60 Filmsimulationen direkt aus der Leica M9
+Die Eingabe hat auch bei codierten Objektiven Vorrang in den Standard-EXIF-Feldern. Leica MakerNotes, Objektivkorrektur und Aufnahmeblende bleiben unverändert. Beim Objektivwechsel den Eintrag anpassen oder ausschalten.
+
+Mit Check-Photo.html aus dem ZIP vergleichen Sie die Daten in JPEG und DNG lokal. Es werden keine Bilder hochgeladen.
+
+**INFO · Meter / EV**  
+In M zeigt die Messung die Abweichung bis ±2 EV an. Links bedeutet Unterbelichtung, die Mitte entspricht dem Messwert, rechts liegt Überbelichtung vor. Bei „--“ fehlt ein gültiger Messwert. In A zeigt die Skala die Belichtungskorrektur.
+
+v3.30 · [Installation und Bedienung (PDF)](../Manuals/Deutsch/Darkroom-9-v3.30-Installation-and-Use-de.pdf) · [Funktionsvergleich (PDF)](../Manuals/Deutsch/Darkroom-9-v3.30-Feature-Comparison-de.pdf)
+
+## v3.30 · 60 Filmsimulationen direkt aus der Leica M9
 
 Sanfte Hauttöne mit Portra 400, tiefes Schwarz und grobes Korn mit Tri-X 400 oder die roten Lichthöfe des CineStill 800T. Die M9 speichert den fertigen Look direkt im JPEG.
 
 **Jeder Film hat seine eigene Abstimmung.** Farbe, Kontrast, Weißabgleich und HDR-Verstärkung sind für alle 60 Profile einzeln abgestimmt, bis hin zum Farbton der Schatten und zum Übergang in die Spitzlichter. Korngröße und Kornstärke sind getrennt kalibriert.
 
-CineStill 800T und Kodak VISION3 500T arbeiten nachts beide mit 3200 K. Dieselbe Straßenlaterne zeigt beim 800T einen roten Lichtsaum, bei VISION3 klare Konturen. Die HDR-Verstärkung beträgt +1,5 EV bzw. +1,0 EV.
+Für den gewohnten Farbton bei 3200 K unter Straßenlaternen wählen Sie bei CineStill 800T oder Kodak VISION3 500T 5219 „Fester Film-WB“. Beim 800T glühen Lichter rot, beim 5219 sind die Konturen schärfer. Film-AWB passt sich dem Licht an.
 
 **Filmmodus.** 24 oder 36 Aufnahmen mit derselben Abstimmung, direkt als JPEG. Die Wiedergabe bleibt bis zum Filmende gesperrt. Für Panoramen lässt sich jederzeit auf 21:9 wechseln. Nach dem letzten Bild wird der Film automatisch entladen.
 
@@ -63,62 +80,75 @@ CineStill 800T und Kodak VISION3 500T arbeiten nachts beide mit 3200 K. Dieselbe
 
 ## Kompatibilität und Installation
 
-| Kamera | Kompatibilität mit v3.22 | Praxistest an der Kamera |
+Y.Zhang hat v3.30 an einer originalen Leica M9 mit Farbsensor getestet. Alle Tests waren erfolgreich. Ein direktes Update von Leica 1.216 und die Rückkehr mit der offiziellen Firmware 1.216 sind möglich.
+
+| Kamera | Kompatibilität mit v3.30 | Praxistest an der Kamera |
 |---|---|---|
 | Leica M9 (ursprüngliches Farbmodell) | Unterstützt | Direktes Update und Wiederherstellung erfolgreich getestet |
 | Leica M9-P | Theoretisch kompatibel | Noch nicht getestet |
 | Leica M-E (Typ 220) | Theoretisch kompatibel | Noch nicht getestet |
 | Leica M Monochrom | Nicht unterstützt | — |
 
-Die M9-P und die M-E (Typ 220) verwenden dieselbe Leica-Firmwaredatei 1.216 wie die ursprüngliche M9. Daher könnte v3.22 auf beiden Modellen unverändert funktionieren. Installation, Aufnahme und Rückkehr zu 1.216 wurden an diesen beiden Kameramodellen noch nicht getestet. Unterstützt wird derzeit nur die ursprüngliche Farb-M9. Diese Einschätzung gilt nicht für die M-E (Typ 240).
+Die M9-P und die M-E (Typ 220) haben fast dieselbe Hardware wie die M9 und verwenden dieselbe Firmware-Datei von Leica für 1.216. Beide dürften alle Funktionen von v3.30 unterstützen und sich auf 1.216 zurücksetzen lassen. Im Simulator der gemeinsamen Plattform waren Update, Start und Wiederherstellung erfolgreich. Y.Zhang besitzt keines der beiden Modelle und konnte sie nicht an realen Kameras testen. Installation und Wiederherstellung können fehlschlagen. Diese Einschätzung gilt nicht für die M-E (Typ 240). Die M Monochrom wird nicht unterstützt.
+
+[Leica-Hinweise zu Version 1.216 (PDF)](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
 
 Zuerst den Funktionsvergleich lesen, die ZIP-Datei entpacken, Fotos sichern und den Akku voll aufladen. Das Handbuch beschreibt die Installation und die Rückkehr zur Leica-Firmware.
 
+Prüfen Sie M9-3_300.UPD nach dem Entpacken und auf der Karte mit einer vertrauenswürdigen Kopie von Start.html. Bei Fehlern abbrechen. Werfen Sie die Karte sicher aus.
+
+### Zurück zu Leica 1.216
+
+Beenden Sie die Rolle und schalten Sie Film und EXIF-Eintrag aus. Löschen Sie Marke, Lichtstärke und alle vier Zeichen. Stellen Sie 50 mm ein, speichern Sie mit SET, wählen Sie English und schalten Sie die Kamera aus.
+
+[Originalfirmware Leica 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [Installation und Bedienung (PDF · 12)](../Manuals/Deutsch/Darkroom-9-v3.30-Installation-and-Use-de.pdf)
+
+**Sichern Sie Ihre Fotos und laden Sie den Akku voll auf. Ein abgebrochenes Update kann zu Datenverlust führen oder den Start der Kamera verhindern.**
+
+<details>
+<summary>Dateien prüfen · SHA-256</summary>
+
+[Darkroom-9-v3.30-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-SHA256SUMS.txt)
+
+| v3.30 | SHA-256 |
+| --- | --- |
+| Darkroom-9-v3.30-Firmware.zip | `88866882146577b09fd8b858c83e47c8f07dea9cad9e20fec190f868650a1753` |
+| M9-3_300.UPD | `8dd6c3380e61578f11e3d2803e4f902904e9e96b277e0eccfbd018c18aa21e63` |
+| Darkroom-9-v3.30-Manuals.zip | `dcbcbf1de09dee92b5342f3d516cd3b45cda5699f3019df02918e347193fb7c7` |
+| Ed25519 · raw public key | `a3e6b2f398029a91ec2730fe197c2bb19a0dd3d1d329ec32a739a322ff02a9c1` |
+| Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
+
+</details>
+
 ## Handbücher
 
-### v3.3 · Handbücher in 11 Sprachen
+### v3.30 · Handbücher in 11 Sprachen
 
-Die folgenden Menüs und Handbücher beziehen sich auf den Simulator für v3.3. Der Test an einer echten Kamera steht noch aus.
-
-| Sprache | Installation | Funktionsvergleich |
-|---|---|---|
-| Deutsch | [Installation und Bedienung](../Manuals/Preview-v3.3/Deutsch/Darkroom-9-v3.3-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Preview-v3.3/Deutsch/Darkroom-9-v3.3-Feature-Comparison-de.pdf) |
-| English | [Download PDF](../Manuals/Preview-v3.3/English/Darkroom-9-v3.3-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/Preview-v3.3/English/Darkroom-9-v3.3-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/Preview-v3.3/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/Preview-v3.3/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Feature-Comparison-zh-CN.pdf) |
-| 繁體中文 | [安裝與使用手冊](../Manuals/Preview-v3.3/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/Preview-v3.3/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Feature-Comparison-zh-TW.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/Preview-v3.3/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.3-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/Preview-v3.3/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.3-Feature-Comparison-ja.pdf) |
-| Français | [Installation et utilisation](../Manuals/Preview-v3.3/Fran%C3%A7ais/Darkroom-9-v3.3-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Preview-v3.3/Fran%C3%A7ais/Darkroom-9-v3.3-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Preview-v3.3/Italiano/Darkroom-9-v3.3-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Preview-v3.3/Italiano/Darkroom-9-v3.3-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](../Manuals/Preview-v3.3/Espa%C3%B1ol/Darkroom-9-v3.3-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Preview-v3.3/Espa%C3%B1ol/Darkroom-9-v3.3-Feature-Comparison-es.pdf) |
-| Русский | [Установка и использование](../Manuals/Preview-v3.3/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9/Darkroom-9-v3.3-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/Preview-v3.3/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9/Darkroom-9-v3.3-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/Preview-v3.3/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.3-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/Preview-v3.3/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.3-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Preview-v3.3/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.3-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Preview-v3.3/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.3-Feature-Comparison-pt-BR.pdf) |
-
-[v3.3 · ↓ Alle 22 Handbücher herunterladen (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Preview-v3.3/Darkroom-9-v3.3-Manuals.zip)
-
-### v3.22 · Aktuelle stabile Version
+Verwenden Sie an der Kamera die neueste stabile Firmware und das dazugehörige Handbuch.
 
 | Sprache | Installation | Funktionsvergleich |
 |---|---|---|
-| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.22-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.22-Feature-Comparison-de.pdf) |
-| English | [Download PDF](../Manuals/English/Darkroom-9-v3.22-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.22-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/简体中文/Darkroom-9-v3.22-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/简体中文/Darkroom-9-v3.22-Feature-Comparison-zh-CN.pdf) |
-| 繁體中文 | [安裝與使用手冊](../Manuals/繁體中文/Darkroom-9-v3.22-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/繁體中文/Darkroom-9-v3.22-Feature-Comparison-zh-TW.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/日本語/Darkroom-9-v3.22-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/日本語/Darkroom-9-v3.22-Feature-Comparison-ja.pdf) |
-| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.22-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.22-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.22-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.22-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.22-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.22-Feature-Comparison-es.pdf) |
-| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.22-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.22-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.22-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.22-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.22-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.22-Feature-Comparison-pt-BR.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.30-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.30-Feature-Comparison-de.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.30-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.30-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Feature-Comparison-zh-CN.pdf) |
+| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Feature-Comparison-zh-TW.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.30-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.30-Feature-Comparison-ja.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.30-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.30-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.30-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.30-Feature-Comparison-it.pdf) |
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.30-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.30-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.30-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.30-Feature-Comparison-pt-BR.pdf) |
 
-[v3.22 · ↓ Alle 22 Handbücher herunterladen (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Darkroom-9-v3.22-Manuals.zip)
+[↓ Alle 22 Handbücher herunterladen · v3.30 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Manuals.zip)
 
 <a name="version-history"></a>
 
 ## Versionsverlauf
 
-### Darkroom 9 v3.3 · Vorschau im Simulator · Noch nicht an einer Kamera getestet
+### [Darkroom 9 v3.30](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.30)
+
+**Objektivdaten manuell eintragen** · Speichern Sie für ein Objektiv Marke, Brennweite, Lichtstärke und ein Kürzel mit bis zu vier Zeichen (A–Z, 0–9 und Leerzeichen). Der Eintrag in JPEG und DNG ist zunächst ausgeschaltet. Sechs editierbare Vorlagen für CONTAX G stehen bereit (16, 21, 28, 35, 45 und 90 mm). Wählen Sie 45 mm und drücken Sie SET, um CONTAX G 45mm f/2 zu speichern.
 
 Für alle 60 Filme stehen vier Weißabgleichsmodi zur Wahl. Nach einem Filmwechsel oder dem Einlegen einer neuen Rolle ist F-AWB aktiv. Drücken Sie SET und wählen Sie oben rechts den Weißabgleich. Nach dem Entnehmen der Rolle gilt wieder die vorherige Einstellung.
 
@@ -130,6 +160,8 @@ Für alle 60 Filme stehen vier Weißabgleichsmodi zur Wahl. Nach einem Filmwechs
 Ohne Film gilt die Einstellung der M9, ab Werk Automatik. F-AWB und A-AWB mischen die Farbe für JPEG und Vorschau. Der feste Weißabgleich ändert auch den in den DNG-Metadaten gespeicherten Aufnahmewert.
 
 Koreanisch und brasilianisches Portugiesisch ergänzen die Menüs und alle 60 Filmbeschreibungen. Website, README und 22 Handbücher mit passenden Menübildern stehen jetzt in elf Sprachen zur Verfügung.
+
+Y.Zhang hat v3.30 an einer originalen Leica M9 mit Farbsensor getestet. Alle Tests waren erfolgreich. Ein direktes Update von Leica 1.216 und die Rückkehr mit der offiziellen Firmware 1.216 sind möglich.
 
 [**Darkroom 9 v3.22**](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22) · T-AUTO schaltet bei neun Kunstlichtfilmen wie 800T und 5219 je nach Aufnahmebedingungen tagsüber auf automatischen Weißabgleich um. Nachts bleiben 3200 K erhalten. Bitte die Kamerauhr auf Ortszeit stellen.
 

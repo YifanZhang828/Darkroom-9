@@ -8,42 +8,59 @@
 
 ## [↓ Рекомендуем скачать последнюю стабильную версию](https://github.com/YifanZhang828/Darkroom-9/releases/latest)
 
-Для камеры используйте последнюю стабильную прошивку и соответствующее руководство.
+Для камеры используйте последнюю стабильную прошивку и соответствующее руководство. · [Сайт проекта](https://yifanzhang828.github.io/Darkroom-9/ru.html)
 
-**[↓ Скачать прошивку v3.22](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.22/Darkroom-9-v3.22-Firmware.zip)**
+**[↓ Скачать прошивку v3.30](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Firmware.zip)** · [Проверка файлов](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-SHA256SUMS.txt) · [Все руководства (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Manuals.zip)
 
-![v3.22 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.22/Darkroom-9-v3.22-Firmware.zip?label=v3.22%20downloads)
+![v3.30 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.30/Darkroom-9-v3.30-Firmware.zip?label=v3.30%20downloads)
 
-Для девяти плёнок под лампы накаливания, включая 800T и 5219, T-AUTO днём включает автоматический баланс белого в зависимости от условий съёмки, а ночью сохраняет 3200 K. Установите местное время на камере.
+В v3.30 можно вручную записать сведения об объективе в EXIF и выбрать один из четырёх режимов баланса белого для любой из 60 плёнок. Добавлены корейский и бразильский португальский. Теперь в меню 11 языков.
 
-На своей оригинальной цветной Leica M9 я обновил прошивку с Leica 1.216 сразу до Darkroom 9 v3.22, затем восстановил версию 1.216. Обе операции прошли без проблем. В ходе этих испытаний я не обнаружил новых ошибок.
+**Y.Zhang проверил v3.30 на оригинальной цветной Leica M9. Все испытания прошли успешно. Можно обновиться сразу с версии Leica 1.216 и вернуться к ней с помощью официального файла Leica.**
 
-Меню и описания всех 60 плёнок отображаются на выбранном языке камеры. Названия плёнок сохранены в оригинале.
+При обновлении видна версия 3.300, а в меню камеры — 3.3. Обе записи означают v3.30. После перезапуска проверьте наличие пункта «EXIF объектива» в разделе «Съёмка».
 
 ### [Руководства](#руководства) · [История версий](#version-history)
 
-## Новое в v3.3
+## Новое в v3.30
 
-В тестовой версии доступны 11 языков меню, включая корейский и бразильский португальский. При выборе плёнки и загрузке рулона включается «АББ плёнки». Нажмите SET и откройте ББ вверху справа. На выбор есть «АББ плёнки», «АББ камеры», «АББ с атмосферой» и «ББ плёнки фикс.». Без плёнки действует настройка M9, по умолчанию автоматическая.
+При выборе новой плёнки или зарядке рулона включается АББ плёнки (F-AWB). Нажмите SET и откройте баланс белого справа вверху. Без плёнки действует настройка M9, по умолчанию AWB.
 
-**Эти снимки экрана и руководства относятся к симулятору v3.3. Испытания на камере ещё не проводились.**
+### Ручной ввод данных объектива
+
+`MENU > Съёмка > EXIF объектива`
+
+Можно сохранить марку, фокусное расстояние и светосилу одного объектива, а также код из четырёх знаков (A–Z, 0–9 или пробелы). Запись в JPEG и DNG по умолчанию выключена.
+
+Включите «Запись EXIF». Стрелками вверх и вниз выберите поле или знак, стрелками влево и вправо либо диском измените значение. SET сохраняет запись, MENU отменяет правки. При отключении функции данные сохраняются.
 
 <p>
 <img width="300" alt="Главное меню" src="../docs/menu-ru-root.png">
 <img width="300" alt="Kodak Portra 400" src="../docs/menu-ru-portra.png"><br>
 <img width="300" alt="SET с плёнкой CineStill 800T" src="../docs/menu-ru-wb-roll-grid.png">
-<img width="300" alt="Баланс белого" src="../docs/menu-ru-wb-shot.png">
+<img width="300" alt="Баланс белого" src="../docs/menu-ru-wb-shot.png"><br>
+<img width="300" alt="EXIF объектива в разделе «Съёмка»" src="../docs/menu-ru-lens-row.png">
+<img width="300" alt="CONTAX G 45mm f/2 и изменяемый код" src="../docs/menu-ru-lens-code.png">
 </p>
 
-v3.3 · [Установка и использование (PDF)](../Manuals/Preview-v3.3/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9/Darkroom-9-v3.3-Installation-and-Use-ru.pdf) · [Сравнение функций (PDF)](../Manuals/Preview-v3.3/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9/Darkroom-9-v3.3-Feature-Comparison-ru.pdf) · [Скачать все 22 руководства (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Preview-v3.3/Darkroom-9-v3.3-Manuals.zip)
+Доступны шесть редактируемых шаблонов CONTAX G для 16, 21, 28, 35, 45 и 90 мм. Выберите 45 мм и нажмите SET, чтобы записать CONTAX G 45mm f/2.
 
-## v3.22 · 60 профилей плёнки прямо в Leica M9
+Ручные данные имеют приоритет в стандартных полях EXIF даже для кодированного объектива. MakerNotes Leica, коррекция оптики и диафрагма кадра не меняются. При смене объектива измените данные или выключите запись.
+
+Откройте Check-Photo.html из архива и сравните исходные JPEG и DNG на компьютере. Файлы никуда не отправляются.
+
+**INFO · Meter / EV**  
+В режиме M шкала показывает отклонение до ±2 EV. Слева — недодержка, по центру — соответствие замеру, справа — передержка. «--» означает, что достоверных данных нет. В режиме A шкала показывает экспокоррекцию.
+
+v3.30 · [Установка и использование (PDF)](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Installation-and-Use-ru.pdf) · [Сравнение функций (PDF)](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Feature-Comparison-ru.pdf)
+
+## v3.30 · 60 профилей плёнки прямо в Leica M9
 
 Мягкие оттенки кожи Portra 400, глубокий чёрный и крупное зерно Tri-X 400, узнаваемый красный ореол CineStill 800T. M9 передаёт характер каждой плёнки сразу в JPEG.
 
 **У каждой плёнки свой рецепт.** Цвет, контраст, баланс белого и усиление HDR настроены для каждого профиля с учётом оттенков в тенях и плавности переходов в светах. Размер и интенсивность зерна подобраны отдельно.
 
-При балансе белого 3200 K вокруг фонаря на CineStill 800T появляется красный ореол, а Kodak VISION3 500T сохраняет чёткие контуры. Усиление HDR составляет +1,5 EV и +1,0 EV соответственно.
+Чтобы сохранить привычные цвета при 3200 K под фонарями, выберите «ББ плёнки фикс.» с CineStill 800T или Kodak VISION3 500T 5219. У 800T заметен красный ореол, у 5219 контуры чётче. АББ плёнки подстраивается под свет.
 
 **Режим плёнки.** Один профиль на 24 или 36 кадров в JPEG. До конца плёнки просмотр отключён. Перейти на 21:9 можно в любой момент. После последнего кадра плёнка автоматически перематывается, и вся серия доступна для просмотра.
 
@@ -63,62 +80,75 @@ v3.3 · [Установка и использование (PDF)](../Manuals/Prev
 
 ## Совместимость и установка
 
-| Камера | Совместимость с v3.22 | Испытания на камере |
+Y.Zhang проверил v3.30 на оригинальной цветной Leica M9. Все испытания прошли успешно. Можно обновиться сразу с версии Leica 1.216 и вернуться к ней с помощью официального файла Leica.
+
+| Камера | Совместимость с v3.30 | Испытания на камере |
 |---|---|---|
 | Leica M9 (первая цветная модель) | Поддерживается | Прямое обновление и восстановление проверены |
 | Leica M9-P | Теоретически совместима | Не проводились |
 | Leica M-E (Typ 220) | Теоретически совместима | Не проводились |
 | Leica M Monochrom | Не поддерживается | — |
 
-M9-P и M-E (Typ 220) используют тот же файл прошивки Leica 1.216, что и оригинальная M9. Поэтому v3.22 может работать на обеих моделях без изменений. Установку, съёмку и возврат к версии 1.216 на этих камерах пока не проверяли. Сейчас поддерживается только оригинальная цветная M9. Эта оценка не относится к M-E (Typ 240).
+У M9-P и M-E (Typ 220) почти та же аппаратная часть, что и у M9. Все три модели используют один и тот же файл прошивки Leica 1.216. Теоретически на обеих камерах доступны все функции v3.30 и возврат к 1.216. На симуляторе общей платформы обновление, запуск и восстановление прошли успешно. У автора Y.Zhang нет этих двух камер, поэтому он не проверял их на практике. При установке и восстановлении возможен сбой. Эта оценка не относится к M-E (Typ 240). M Monochrom не поддерживается.
+
+[Примечания Leica к версии 1.216 (PDF)](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
 
 Прочтите сравнение функций, распакуйте ZIP, сохраните копию снимков и полностью зарядите аккумулятор. В руководстве описаны установка и возврат к прошивке Leica.
 
+Проверьте M9-3_300.UPD в надёжной копии Start.html сначала на компьютере, затем на карте. В случае ошибки остановитесь. Безопасно извлеките карту.
+
+### Возврат к Leica 1.216
+
+Завершите рулон, выключите плёнку и «Запись EXIF». Удалите марку, светосилу и все четыре знака. Выберите 50 мм, нажмите SET, установите English и штатно выключите камеру.
+
+[Официальная прошивка Leica 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [Установка и использование (PDF · 12)](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Installation-and-Use-ru.pdf)
+
+**Скопируйте фотографии и полностью зарядите аккумулятор. Прерывание обновления грозит потерей данных или отказом камеры при включении.**
+
+<details>
+<summary>Проверка файлов · SHA-256</summary>
+
+[Darkroom-9-v3.30-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-SHA256SUMS.txt)
+
+| v3.30 | SHA-256 |
+| --- | --- |
+| Darkroom-9-v3.30-Firmware.zip | `88866882146577b09fd8b858c83e47c8f07dea9cad9e20fec190f868650a1753` |
+| M9-3_300.UPD | `8dd6c3380e61578f11e3d2803e4f902904e9e96b277e0eccfbd018c18aa21e63` |
+| Darkroom-9-v3.30-Manuals.zip | `dcbcbf1de09dee92b5342f3d516cd3b45cda5699f3019df02918e347193fb7c7` |
+| Ed25519 · raw public key | `a3e6b2f398029a91ec2730fe197c2bb19a0dd3d1d329ec32a739a322ff02a9c1` |
+| Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
+
+</details>
+
 ## Руководства
 
-### v3.3 · Руководства на 11 языках
+### v3.30 · Руководства на 11 языках
 
-Эти снимки экрана и руководства относятся к симулятору v3.3. Испытания на камере ещё не проводились.
-
-| Язык | Установка | Сравнение |
-|---|---|---|
-| Русский | [Установка и использование](../Manuals/Preview-v3.3/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9/Darkroom-9-v3.3-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/Preview-v3.3/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9/Darkroom-9-v3.3-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/Preview-v3.3/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.3-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/Preview-v3.3/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.3-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Preview-v3.3/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.3-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Preview-v3.3/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.3-Feature-Comparison-pt-BR.pdf) |
-| English | [Download PDF](../Manuals/Preview-v3.3/English/Darkroom-9-v3.3-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/Preview-v3.3/English/Darkroom-9-v3.3-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/Preview-v3.3/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/Preview-v3.3/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Feature-Comparison-zh-CN.pdf) |
-| 繁體中文 | [安裝與使用手冊](../Manuals/Preview-v3.3/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/Preview-v3.3/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Feature-Comparison-zh-TW.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/Preview-v3.3/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.3-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/Preview-v3.3/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.3-Feature-Comparison-ja.pdf) |
-| Deutsch | [Installation und Bedienung](../Manuals/Preview-v3.3/Deutsch/Darkroom-9-v3.3-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Preview-v3.3/Deutsch/Darkroom-9-v3.3-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](../Manuals/Preview-v3.3/Fran%C3%A7ais/Darkroom-9-v3.3-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Preview-v3.3/Fran%C3%A7ais/Darkroom-9-v3.3-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Preview-v3.3/Italiano/Darkroom-9-v3.3-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Preview-v3.3/Italiano/Darkroom-9-v3.3-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](../Manuals/Preview-v3.3/Espa%C3%B1ol/Darkroom-9-v3.3-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Preview-v3.3/Espa%C3%B1ol/Darkroom-9-v3.3-Feature-Comparison-es.pdf) |
-
-[v3.3 · ↓ Скачать все 22 руководства (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Preview-v3.3/Darkroom-9-v3.3-Manuals.zip)
-
-### v3.22 · Текущая стабильная версия
+Для камеры используйте последнюю стабильную прошивку и соответствующее руководство.
 
 | Язык | Установка | Сравнение |
 |---|---|---|
-| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.22-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.22-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.22-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.22-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.22-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.22-Feature-Comparison-pt-BR.pdf) |
-| English | [Download PDF](../Manuals/English/Darkroom-9-v3.22-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.22-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/简体中文/Darkroom-9-v3.22-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/简体中文/Darkroom-9-v3.22-Feature-Comparison-zh-CN.pdf) |
-| 繁體中文 | [安裝與使用手冊](../Manuals/繁體中文/Darkroom-9-v3.22-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/繁體中文/Darkroom-9-v3.22-Feature-Comparison-zh-TW.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/日本語/Darkroom-9-v3.22-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/日本語/Darkroom-9-v3.22-Feature-Comparison-ja.pdf) |
-| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.22-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.22-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.22-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.22-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.22-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.22-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.22-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.22-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.30-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.30-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.30-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.30-Feature-Comparison-pt-BR.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.30-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.30-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Feature-Comparison-zh-CN.pdf) |
+| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Feature-Comparison-zh-TW.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.30-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.30-Feature-Comparison-ja.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.30-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.30-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.30-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.30-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.30-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.30-Feature-Comparison-it.pdf) |
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Feature-Comparison-es.pdf) |
 
-[v3.22 · ↓ Скачать все 22 руководства (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Darkroom-9-v3.22-Manuals.zip)
+[↓ Скачать все 22 руководства · v3.30 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Manuals.zip)
 
 <a name="version-history"></a>
 
 ## История версий
 
-### Darkroom 9 v3.3 · Тестовая версия для симулятора · На реальной камере ещё не проверена
+### [Darkroom 9 v3.30](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.30)
+
+**Ручной ввод данных объектива** · Можно сохранить марку, фокусное расстояние и светосилу одного объектива, а также код из четырёх знаков (A–Z, 0–9 или пробелы). Запись в JPEG и DNG по умолчанию выключена. Доступны шесть редактируемых шаблонов CONTAX G для 16, 21, 28, 35, 45 и 90 мм. Выберите 45 мм и нажмите SET, чтобы записать CONTAX G 45mm f/2.
 
 Для всех 60 плёнок доступны четыре режима баланса белого. При смене плёнки или зарядке нового рулона включается F-AWB. Нажмите SET и выберите баланс белого вверху справа. После извлечения рулона вернётся прежняя настройка.
 
@@ -130,6 +160,8 @@ M9-P и M-E (Typ 220) используют тот же файл прошивки
 Без плёнки действует настройка M9, по умолчанию автоматическая. Поправки F-AWB и A-AWB применяются к JPEG и просмотру. Фиксированный ББ также меняет значения баланса белого в метаданных DNG.
 
 В меню и описания всех 60 плёнок добавлены корейский и бразильский португальский. Сайт, файлы README и 22 руководства со снимками меню на соответствующем языке теперь охватывают 11 языков.
+
+Y.Zhang проверил v3.30 на оригинальной цветной Leica M9. Все испытания прошли успешно. Можно обновиться сразу с версии Leica 1.216 и вернуться к ней с помощью официального файла Leica.
 
 [**Darkroom 9 v3.22**](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22) · Для девяти плёнок под лампы накаливания, включая 800T и 5219, T-AUTO днём включает автоматический баланс белого в зависимости от условий съёмки, а ночью сохраняет 3200 K. Установите местное время на камере.
 

@@ -8,42 +8,59 @@
 
 ## [↓ 建議下載最新正式版](https://github.com/YifanZhang828/Darkroom-9/releases/latest)
 
-實機請下載最新正式版，並選擇與韌體版本相符的手冊。
+實機請下載最新正式版，並選擇與韌體版本相符的手冊。 · [繁體中文網站](https://yifanzhang828.github.io/Darkroom-9/zh-TW.html)
 
-**[↓ 下載韌體 v3.22](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.22/Darkroom-9-v3.22-Firmware.zip)**
+**[↓ 下載韌體 v3.30](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Firmware.zip)** · [檔案驗證](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-SHA256SUMS.txt) · [全套手冊 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Manuals.zip)
 
-![v3.22 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.22/Darkroom-9-v3.22-Firmware.zip?label=v3.22%20downloads)
+![v3.30 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.30/Darkroom-9-v3.30-Firmware.zip?label=v3.30%20downloads)
 
-800T、5219 等 9 款鎢絲燈底片新增 T-AUTO，白天依時間、快門和 ISO 切換至自動白平衡，夜間保留 3200 K。請先校準相機時間。
+v3.30 新增手動登錄鏡頭 EXIF，60 款底片都能切換四種白平衡。選單新增韓文及巴西葡萄牙文，現支援 11 種語言。
 
-我在自己的初代彩色徠卡 M9 上從原廠韌體 1.216 直接升級至 Darkroom 9 v3.22，再還原至原廠 1.216。韌體寫入、直接升級及還原均順利完成，這次實機測試未發現新的問題。
+**Y.Zhang 已在初代彩色徠卡 M9 上完成 v3.30 實機測試，所有項目均通過。可從原廠 1.216 直接升級，也可使用徠卡官方 1.216 韌體還原。**
 
-選單與全部 60 款底片的說明會隨相機語言切換，底片型號保留原文。
+更新提示顯示 3.300，機身韌體資訊顯示 3.3，兩者皆對應 v3.30。重新開機後，請在「拍攝設置」確認「鏡頭 EXIF」。
 
 ### [使用手冊](#使用手冊) · [版本紀錄](#version-history)
 
-## v3.3 新功能
+## v3.30 新功能
 
-v3.3 測試版新增韓文與巴西葡萄牙文，選單現支援 11 種語言。選擇底片模擬或裝入新卷時，預設使用膠片 AWB。按 SET，從右上角的「白平衡」選擇膠片 AWB、原生 AWB、氛圍 AWB 或膠片固定白平衡。關閉底片後恢復機身設定，預設為自動。
+選用新底片或裝卷時，預設使用膠片 AWB（F-AWB）。按 SET 後選取右上角的白平衡即可切換。關閉底片模擬後沿用機身原有的白平衡設定，預設為 AWB。
 
-**以下畫面與手冊適用於 v3.3 模擬器測試版，尚未經過實機測試。**
+### 手動登錄鏡頭
+
+`MENU > 拍攝設置 > 鏡頭 EXIF`
+
+可儲存一組鏡頭資料，包含品牌、焦距、最大光圈和四位代號。每格可選 A–Z、0–9 或空格。JPEG 與 DNG 皆可寫入，預設關閉。
+
+開啟「寫入 EXIF」。用上下鍵選擇項目或字元，再以左右鍵或轉盤修改。按 SET 儲存整組資料，按 MENU 取消。關閉寫入後，已登錄的資料仍會保留。
 
 <p>
 <img width="300" alt="主選單" src="../docs/menu-zh-TW-root.png">
 <img width="300" alt="Kodak Portra 400 底片說明" src="../docs/menu-zh-TW-portra.png"><br>
 <img width="300" alt="裝入 CineStill 800T 後的快速選單" src="../docs/menu-zh-TW-wb-roll-grid.png">
-<img width="300" alt="四種白平衡模式" src="../docs/menu-zh-TW-wb-shot.png">
+<img width="300" alt="四種白平衡模式" src="../docs/menu-zh-TW-wb-shot.png"><br>
+<img width="300" alt="拍攝設置中的「鏡頭 EXIF」" src="../docs/menu-zh-TW-lens-row.png">
+<img width="300" alt="CONTAX G 45mm f/2 與可編輯的代號" src="../docs/menu-zh-TW-lens-code.png">
 </p>
 
-v3.3 · [安裝與使用手冊 (PDF)](../Manuals/Preview-v3.3/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Installation-and-Use-zh-TW.pdf) · [功能對照手冊 (PDF)](../Manuals/Preview-v3.3/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Feature-Comparison-zh-TW.pdf) · [下載全部 22 本手冊 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Preview-v3.3/Darkroom-9-v3.3-Manuals.zip)
+「快速填入」提供六款 CONTAX G 預設，焦距為 16、21、28、35、45 和 90 mm。選擇 45 mm 後可繼續編輯，按 SET 儲存為 CONTAX G 45mm f/2。
 
-## v3.22 · Leica M9，60 款底片機內直出
+即使裝上有編碼的鏡頭，標準 EXIF 仍優先寫入手動登錄資料。徠卡私有記錄、鏡頭校正及拍攝光圈不受影響。更換鏡頭時請關閉寫入或更新資料。
+
+開啟壓縮檔內的 Check-Photo.html，即可在本機比對 JPEG 和 DNG 原檔的鏡頭資料。相片不會上傳。
+
+**INFO · Meter / EV**  
+M 模式的 Meter（測光）顯示與機身建議曝光的差值，範圍為 ±2 EV。紅標偏左為曝光不足，居中符合測光建議，偏右為過曝。「--」表示暫無有效讀值。A 模式的刻度顯示曝光補償。
+
+v3.30 · [安裝與使用手冊 (PDF)](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Installation-and-Use-zh-TW.pdf) · [功能對照手冊 (PDF)](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Feature-Comparison-zh-TW.pdf)
+
+## v3.30 · Leica M9，60 款底片機內直出
 
 Portra 400 柔和的膚色、Tri-X 400 濃黑的影調與粗顆粒，還有 CineStill 800T 招牌的紅色光暈。按下快門，M9 直接將效果寫入 JPEG。
 
 **每款底片都有專屬配方。** 從暗部色彩到亮部層次，60 款底片逐一調校色彩、反差、白平衡與 HDR 增益，顆粒大小和強度也分開設定。
 
-**同一盞街燈，兩種夜色。** CineStill 800T 與 Kodak VISION3 500T 夜間都採用 3200 K 白平衡。800T 在燈光周圍泛起紅暈，VISION3 則保留清晰輪廓。HDR 增益分別為 +1.5 EV 和 +1.0 EV。
+想保留路燈下原有的 3200 K 色調，可為 CineStill 800T 或 Kodak VISION3 500T 5219 選用「膠片固定白平衡」。800T 會在光源周圍暈出紅光，5219 的輪廓更清晰。預設的膠片 AWB 會隨現場光線調整。
 
 **底片機模式。** 裝入一卷 24 或 36 張的底片，整卷沿用同一配方，只存 JPEG。拍攝期間暫停自動回放與 PLAY，隨時可切換 21:9 全景。拍滿後自動退片，再一次看完整卷。
 
@@ -63,62 +80,75 @@ Portra 400 柔和的膚色、Tri-X 400 濃黑的影調與粗顆粒，還有 Cine
 
 ## 相容性與安裝
 
-| 相機型號 | 與 v3.22 的相容性 | 實機測試 |
+Y.Zhang 已在初代彩色徠卡 M9 上完成 v3.30 實機測試，所有項目均通過。可從原廠 1.216 直接升級，也可使用徠卡官方 1.216 韌體還原。
+
+| 相機型號 | 與 v3.30 的相容性 | 實機測試 |
 |---|---|---|
 | Leica M9（初代彩色版） | 支援 | 已通過直接升級與還原測試 |
 | Leica M9-P | 理論上相容 | 尚未測試 |
 | Leica M-E (Typ 220) | 理論上相容 | 尚未測試 |
 | Leica M Monochrom | 不支援 | — |
 
-M9-P 和 M-E（Typ 220）與初代彩色 M9 共用徠卡原廠 1.216 韌體，因此理論上可使用同一份 v3.22。兩款機型的安裝、拍攝及還原原廠韌體均未經實機測試。目前僅正式支援初代彩色 M9。此判斷不適用於 M-E（Typ 240）。
+M9-P 和 M-E（Typ 220）的硬體與 M9 幾乎相同，使用完全相同的徠卡官方 1.216 韌體檔。理論上兩款機型都能完整執行 v3.30 並還原至原廠 1.216。共用平台已在模擬器中通過升級、開機及還原測試。作者 Y.Zhang 未持有這兩款機身，尚未實機測試，無法保證更新與還原一定成功，請留意風險。此評估不適用於 M-E（Typ 240）。不支援 M Monochrom。
+
+[徠卡官方 1.216 版本說明 (PDF)](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
 
 請先閱讀功能對照，再解壓縮韌體、備份照片並充飽電池。請依安裝手冊操作，手冊也說明如何還原原廠韌體。
 
+解壓縮後，用可信的 Start.html 先驗證電腦上的 M9-3_300.UPD，再驗證記憶卡上的副本。若驗證失敗請停止。確認無誤後安全退出記憶卡。
+
+### 還原徠卡原廠韌體 1.216
+
+還原前先退卷並關閉底片模擬。關閉「寫入 EXIF」，清空品牌、最大光圈和四位代號，焦距調回 50 mm，按 SET 儲存。語言改為 English，正常關機。
+
+[徠卡官方 1.216 韌體 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [安裝與使用手冊 (PDF · 12)](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Installation-and-Use-zh-TW.pdf)
+
+**更新前請備份相片並充飽電池。更新中斷可能造成資料遺失或相機無法開機。**
+
+<details>
+<summary>檔案驗證 · SHA-256</summary>
+
+[Darkroom-9-v3.30-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-SHA256SUMS.txt)
+
+| v3.30 | SHA-256 |
+| --- | --- |
+| Darkroom-9-v3.30-Firmware.zip | `88866882146577b09fd8b858c83e47c8f07dea9cad9e20fec190f868650a1753` |
+| M9-3_300.UPD | `8dd6c3380e61578f11e3d2803e4f902904e9e96b277e0eccfbd018c18aa21e63` |
+| Darkroom-9-v3.30-Manuals.zip | `dcbcbf1de09dee92b5342f3d516cd3b45cda5699f3019df02918e347193fb7c7` |
+| Ed25519 · raw public key | `a3e6b2f398029a91ec2730fe197c2bb19a0dd3d1d329ec32a739a322ff02a9c1` |
+| Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
+
+</details>
+
 ## 使用手冊
 
-### v3.3 · 11 種語言的手冊
+### v3.30 · 11 種語言的手冊
 
-以下畫面與手冊適用於 v3.3 模擬器測試版，尚未經過實機測試。
-
-| 語言 | 安裝與使用 | 功能對照 |
-|---|---|---|
-| 繁體中文 | [安裝與使用手冊](../Manuals/Preview-v3.3/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/Preview-v3.3/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Feature-Comparison-zh-TW.pdf) |
-| English | [Download PDF](../Manuals/Preview-v3.3/English/Darkroom-9-v3.3-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/Preview-v3.3/English/Darkroom-9-v3.3-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/Preview-v3.3/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/Preview-v3.3/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Feature-Comparison-zh-CN.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/Preview-v3.3/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.3-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/Preview-v3.3/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.3-Feature-Comparison-ja.pdf) |
-| Deutsch | [Installation und Bedienung](../Manuals/Preview-v3.3/Deutsch/Darkroom-9-v3.3-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Preview-v3.3/Deutsch/Darkroom-9-v3.3-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](../Manuals/Preview-v3.3/Fran%C3%A7ais/Darkroom-9-v3.3-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Preview-v3.3/Fran%C3%A7ais/Darkroom-9-v3.3-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Preview-v3.3/Italiano/Darkroom-9-v3.3-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Preview-v3.3/Italiano/Darkroom-9-v3.3-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](../Manuals/Preview-v3.3/Espa%C3%B1ol/Darkroom-9-v3.3-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Preview-v3.3/Espa%C3%B1ol/Darkroom-9-v3.3-Feature-Comparison-es.pdf) |
-| Русский | [Установка и использование](../Manuals/Preview-v3.3/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9/Darkroom-9-v3.3-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/Preview-v3.3/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9/Darkroom-9-v3.3-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/Preview-v3.3/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.3-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/Preview-v3.3/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.3-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Preview-v3.3/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.3-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Preview-v3.3/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.3-Feature-Comparison-pt-BR.pdf) |
-
-[v3.3 · ↓ 下載全部 22 本手冊 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Preview-v3.3/Darkroom-9-v3.3-Manuals.zip)
-
-### v3.22 · 目前正式版
+實機請下載最新正式版，並選擇與韌體版本相符的手冊。
 
 | 語言 | 安裝與使用 | 功能對照 |
 |---|---|---|
-| 繁體中文 | [安裝與使用手冊](../Manuals/繁體中文/Darkroom-9-v3.22-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/繁體中文/Darkroom-9-v3.22-Feature-Comparison-zh-TW.pdf) |
-| English | [Download PDF](../Manuals/English/Darkroom-9-v3.22-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.22-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/简体中文/Darkroom-9-v3.22-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/简体中文/Darkroom-9-v3.22-Feature-Comparison-zh-CN.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/日本語/Darkroom-9-v3.22-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/日本語/Darkroom-9-v3.22-Feature-Comparison-ja.pdf) |
-| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.22-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.22-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.22-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.22-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.22-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.22-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.22-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.22-Feature-Comparison-es.pdf) |
-| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.22-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.22-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.22-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.22-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.22-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.22-Feature-Comparison-pt-BR.pdf) |
+| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Feature-Comparison-zh-TW.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.30-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.30-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.30-Feature-Comparison-zh-CN.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.30-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.30-Feature-Comparison-ja.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.30-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.30-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.30-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.30-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.30-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.30-Feature-Comparison-it.pdf) |
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.30-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.30-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.30-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.30-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.30-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.30-Feature-Comparison-pt-BR.pdf) |
 
-[v3.22 · ↓ 下載全部 22 份手冊 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Darkroom-9-v3.22-Manuals.zip)
+[↓ 下載全部 22 本手冊 · v3.30 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.30/Darkroom-9-v3.30-Manuals.zip)
 
 <a name="version-history"></a>
 
 ## 版本紀錄
 
-### Darkroom 9 v3.3 · 模擬器測試版 · 尚未實機驗證
+### [Darkroom 9 v3.30](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.30)
+
+**手動登錄鏡頭** · 可儲存一組鏡頭資料，包含品牌、焦距、最大光圈和四位代號。每格可選 A–Z、0–9 或空格。JPEG 與 DNG 皆可寫入，預設關閉。 「快速填入」提供六款 CONTAX G 預設，焦距為 16、21、28、35、45 和 90 mm。選擇 45 mm 後可繼續編輯，按 SET 儲存為 CONTAX G 45mm f/2。
 
 60 款底片都可選用四種白平衡。切換底片或裝入新卷時預設為 F-AWB。按 SET，開啟右上角的「白平衡」即可切換。退卷後恢復裝卷前的設定。
 
@@ -130,6 +160,8 @@ M9-P 和 M-E（Typ 220）與初代彩色 M9 共用徠卡原廠 1.216 韌體，�
 關閉底片後沿用機身白平衡，預設為自動。F-AWB 與 A-AWB 的色調混合用於 JPEG 與預覽。固定模式也會改變 DNG 中繼資料所記錄的拍攝白平衡。
 
 選單與 60 款底片說明新增韓文及巴西葡萄牙文。官網、README 與 22 本附有對應語言選單截圖的手冊現已涵蓋 11 種語言。
+
+Y.Zhang 已在初代彩色徠卡 M9 上完成 v3.30 實機測試，所有項目均通過。可從原廠 1.216 直接升級，也可使用徠卡官方 1.216 韌體還原。
 
 [**Darkroom 9 v3.22**](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22) · 800T、5219 等 9 款鎢絲燈底片新增 T-AUTO，白天依時間、快門和 ISO 切換至自動白平衡，夜間保留 3200 K。請先校準相機時間。
 

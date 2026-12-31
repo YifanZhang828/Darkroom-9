@@ -21,16 +21,16 @@ The lens identification table was cross-checked with the camera and adapted from
 
 Leica Camera AG retains its rights in the original firmware, fonts and other camera resources. Product and film names identify the equipment and references. This is an independent project. The menu images show the 320 × 240 LCD of the simulated camera. No private photographs are included.
 
-The indoor comparison starts with the [16-bit Leica M9 DNG, file 752](https://raw.pixls.us/getfile.php/752/nice/Leica%20-%20M9%20Digital%20Camera%20-%2016bit.DNG) from raw.pixls.us, dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). It uses a reduced Bayer input, a modeled early sensor pipeline and the camera's processing and JPEG code in the simulator. The charts and isolated lamp targets are generated tests. A sample with a date stamp illustrates the camera's date back. The sample gallery is in the personal card kit.
+The indoor comparison starts with the [16-bit Leica M9 DNG, file 752](https://raw.pixls.us/getfile.php/752/nice/Leica%20-%20M9%20Digital%20Camera%20-%2016bit.DNG) from raw.pixls.us, dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). It uses a reduced Bayer input, a modeled early sensor pipeline and the camera's processing and JPEG code in the simulator. The charts and isolated lamp targets are generated tests. A sample with a date stamp illustrates the camera's date back.
 
 Cover photographs from Wikimedia Commons are available under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The simulator processes a prepared color input. The printed images show the resulting JPEGs.
 
 - [Hong Kong night street 2](https://commons.wikimedia.org/wiki/File:Hong_Kong_night_street_2.jpg), Wilfredo Rodríguez (Wilfredor). Both guide covers, processed with Gold 200 and CineStill 800T.
 
-The development tests also use CC0 scenes from Wikimedia Commons and selected test images from scikit-image. The private validation notes identify the files and sources. The gallery includes the M9 indoor scene and synthetic charts. No external input files are needed to use it offline.
+The development tests also use CC0 scenes from Wikimedia Commons and selected test images from scikit-image. The private validation notes identify the files and sources.
 
-The v3.22 and v3.3 guides in eleven languages use [Liberation Sans, Noto Sans SC, Nanum Gothic, DejaVu Sans and DejaVu Sans Mono](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
+The v3.30 guides in eleven languages use [Liberation Sans, Noto Sans SC, Nanum Gothic, DejaVu Sans and DejaVu Sans Mono](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
 
-The Korean menu glyphs in the v3.3 preview were rasterized from Noto Sans CJK KR. [Font license and notices](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
+The Korean menu glyphs in v3.30 were rasterized from Noto Sans CJK KR. [Font license and notices](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
 
 Darkroom 9 is free for personal, non-commercial use. See the [terms of use](TERMS.md) and [third-party notices](Third-Party-Licenses/). Third-party permissions apply to the components they cover.

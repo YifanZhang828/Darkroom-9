@@ -27,3 +27,12 @@ h3{font-size:1.22rem;line-height:1.33;overflow-wrap:anywhere;margin:1.7rem 0 .8r
 .v33-log h3{font-size:1.16rem;margin:0 0 1em}
 .v33-log li::marker{color:#a32017}
 #versions,#preview-heading,#guides-v33{scroll-margin-top:1.5rem}
+.camera-tested{padding:.25rem .9rem;border-inline-start:3px solid #a32017}
+#lens-exif,#restore,#checksums{scroll-margin-top:1.5rem}
+#checksums dt{font-weight:600;margin-top:1em;overflow-wrap:anywhere}
+#checksums dd{margin:.25em 0;color:#443e39;overflow-wrap:anywhere}
+#checksums code{font: .87em/1.5 ui-monospace,monospace}
+.all-guides a{font-weight:700}
+.preview h3{font-size:1.3rem}
+.preview figcaption,li a{overflow-wrap:anywhere}
+@media(max-width:420px){.compat{table-layout:fixed}.compat th,.compat td{overflow-wrap:anywhere}nav{gap:10px}nav select{max-width:100%}}
