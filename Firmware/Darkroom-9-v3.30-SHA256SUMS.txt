@@ -1,0 +1,9 @@
+88866882146577b09fd8b858c83e47c8f07dea9cad9e20fec190f868650a1753  Darkroom-9-v3.30-Firmware.zip
+dcbcbf1de09dee92b5342f3d516cd3b45cda5699f3019df02918e347193fb7c7  Darkroom-9-v3.30-Manuals.zip
+
+# The two archives above are the files to download. Verify them together with sha256sum -c Darkroom-9-v3.30-SHA256SUMS.txt or shasum -a 256 -c Darkroom-9-v3.30-SHA256SUMS.txt.
+# Inside the extracted firmware archive
+# 8dd6c3380e61578f11e3d2803e4f902904e9e96b277e0eccfbd018c18aa21e63  M9-3_300.UPD
+# a3e6b2f398029a91ec2730fe197c2bb19a0dd3d1d329ec32a739a322ff02a9c1  Ed25519 raw public key
+# Separate Leica recovery file
+# c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4  M9-1_216.UPD
