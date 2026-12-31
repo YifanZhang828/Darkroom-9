@@ -85,9 +85,11 @@ Y.Zhang probó la v3.30 en una Leica M9 original en color. Todas las pruebas fue
 | Cámara | Compatibilidad con v3.30 | Pruebas en cámara |
 |---|---|---|
 | Leica M9 (modelo original en color) | Compatible | Actualización directa y restauración verificadas |
-| Leica M9-P | Compatible en teoría | Sin probar |
+| Leica M9-P | Compatible en teoría | Un usuario informa de una actualización correcta (versión sin especificar) |
 | Leica M-E (Typ 220) | Compatible en teoría | Sin probar |
 | Leica M Monochrom | No compatible | — |
+
+Un usuario ha comunicado que instaló Darkroom 9 con éxito en su M9-P, sin indicar la versión. Aún falta comprobar en la M9-P todas las funciones de la v3.30 y la restauración del firmware Leica 1.216. Todavía no hemos recibido informes de pruebas en una M-E (Typ 220).
 
 La M9-P y la M-E (Typ 220) tienen un hardware casi idéntico al de la M9 y usan exactamente el mismo archivo de firmware Leica 1.216. En teoría, ambas admiten todas las funciones de la v3.30 y la vuelta a la 1.216. La actualización, el arranque y la restauración funcionaron en el simulador de la plataforma común. Y.Zhang no posee ninguno de esos dos modelos y no los ha probado físicamente. Existe riesgo de fallo al instalar o restaurar. Esta evaluación excluye la M-E (Typ 240). La M Monochrom no es compatible.
 

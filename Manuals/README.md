@@ -22,7 +22,9 @@ Use the installation guide for the update, the first start, and restoration with
 
 ## Other models
 
-The M9-P and M-E (Typ 220) share nearly all of the M9’s hardware and use the same Leica 1.216 firmware file. We expect v3.30 to work fully on both and to allow a return to 1.216. The shared platform passed upgrade, startup and restoration in the simulator. Y.Zhang owns neither model and has not tested either body in person. Installation and recovery on these cameras remain unconfirmed and carry risk. This assessment excludes the M-E (Typ 240). M Monochrom is unsupported. [Leica’s 1.216 release notes](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
+An M9-P owner reported a successful Darkroom 9 update without specifying the version. Full v3.30 functionality and restoration to Leica 1.216 remain unverified on the M9-P. We have no hardware test reports for the M-E (Typ 220).
+
+The M9-P and M-E (Typ 220) share nearly all of the M9’s hardware and use the same Leica 1.216 firmware file. We expect v3.30 to work fully on both and to allow a return to 1.216. The shared platform passed upgrade, startup and restoration in the simulator. Y.Zhang owns neither model and has not tested either body in person. Installation and recovery on both models carry risk. This assessment excludes the M-E (Typ 240). M Monochrom is unsupported. [Leica’s 1.216 release notes](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
 
 ## Previous editions
 

@@ -97,11 +97,13 @@ Y.Zhang tested v3.30 on an original colour Leica M9. All tests passed. You can u
 | Camera | Compatibility with v3.30 | Tested on camera |
 |---|---|---|
 | Leica M9 (original colour model) | Supported | Yes, including direct upgrade and restoration |
-| Leica M9-P | Compatible in theory | No |
+| Leica M9-P | Compatible in theory | One user reported a successful update (version unspecified) |
 | Leica M-E (Typ 220) | Compatible in theory | No |
 | Leica M Monochrom | Not supported | — |
 
-The M9-P and M-E (Typ 220) share nearly all of the M9’s hardware and use the same Leica 1.216 firmware file. We expect v3.30 to work fully on both and to allow a return to 1.216. The shared platform passed upgrade, startup and restoration in the simulator. Y.Zhang owns neither model and has not tested either body in person. Installation and recovery on these cameras remain unconfirmed and carry risk. This assessment excludes the M-E (Typ 240). M Monochrom is unsupported.
+An M9-P owner reported a successful Darkroom 9 update without specifying the version. Full v3.30 functionality and restoration to Leica 1.216 remain unverified on the M9-P. We have no hardware test reports for the M-E (Typ 220).
+
+The M9-P and M-E (Typ 220) share nearly all of the M9’s hardware and use the same Leica 1.216 firmware file. We expect v3.30 to work fully on both and to allow a return to 1.216. The shared platform passed upgrade, startup and restoration in the simulator. Y.Zhang owns neither model and has not tested either body in person. Installation and recovery on both models carry risk. This assessment excludes the M-E (Typ 240). M Monochrom is unsupported.
 
 [Leica’s 1.216 release notes (PDF)](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
 
