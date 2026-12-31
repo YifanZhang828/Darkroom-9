@@ -12,8 +12,8 @@ The lens identification table was cross-checked with the camera and adapted from
 
 - [Jan Lohse’s spectral_film_lut](https://github.com/JanLohse/spectral_film_lut) 0.20.1 informed the spectral and density models. [MIT notice](Third-Party-Licenses/LICENSE-spectral_film_lut.txt).
 - [RapidRAW Monochrome Film Simulations Contributors](https://github.com/kskvarci/rapidraw-mono-film-sims) provided monochrome curve data. A subset is recorded in `silver.json`. [MIT notice](Third-Party-Licenses/LICENSE-RapidRAW-data.txt).
-- [The Big Film Database](https://github.com/dxdatabase/Open-source-film-database), © 2018 Dxdatabase, supplied DX specifications. The selected and aggregated frame counts in `box-check.json` remain under [CC BY-SA 4.0](https://creativecommons.org/Third-Party-Licenses/by-sa/4.0/).
-- [spektrafilm](https://github.com/andreavolpato/spektrafilm), © 2026 Andrea Volpato, supplied an independent comparison. The derived statistics in `profile-audit.json` remain under [CC BY-SA 4.0](https://creativecommons.org/Third-Party-Licenses/by-sa/4.0/). Its source curves were used for comparison only.
+- [The Big Film Database](https://github.com/dxdatabase/Open-source-film-database), © 2018 Dxdatabase, supplied DX specifications. The selected and aggregated frame counts in `box-check.json` remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode).
+- [spektrafilm](https://github.com/andreavolpato/spektrafilm), © 2026 Andrea Volpato, supplied an independent comparison. The derived statistics in `profile-audit.json` remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode). Its source curves were used for comparison only.
 - Kodak, Fujifilm, HARMAN / ILFORD, Agfa and CineStill published reference sheets and specifications.
 - [Colour](https://www.colour-science.org/), RAW to ACES reflectance spectra, CIE colors and measurements from Munsell and IES TM-30 in [LuxPy](https://github.com/ksmet1977/luxpy) helped with modeling and checks. See `samples.py` for the selection method. These libraries and source datasets must be obtained separately.
 
@@ -33,4 +33,4 @@ The v3.22 and v3.3 guides in eleven languages use [Liberation Sans, Noto Sans SC
 
 The Korean menu glyphs in the v3.3 preview were rasterized from Noto Sans CJK KR. [Font license and notices](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
 
-The assembled card kit is for personal use. See TERMS.md for terms and FILE-NOTICES.tsv for file credits. Third-party permissions apply to the components they cover.
+Darkroom 9 is free for personal, non-commercial use. See the [terms of use](TERMS.md) and [third-party notices](Third-Party-Licenses/). Third-party permissions apply to the components they cover.
