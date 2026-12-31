@@ -85,13 +85,11 @@ Y.Zhang hat v3.30 an einer originalen Leica M9 mit Farbsensor getestet. Alle Tes
 | Kamera | Kompatibilität mit v3.30 | Praxistest an der Kamera |
 |---|---|---|
 | Leica M9 (ursprüngliches Farbmodell) | Unterstützt | Direktes Update und Wiederherstellung erfolgreich getestet |
-| Leica M9-P | Theoretisch kompatibel | Ein Nutzer meldet ein erfolgreiches Update (Version unbekannt) |
+| Leica M9-P | Update auf v3.30 erfolgreich | Von einem Nutzer an seiner Kamera bestätigt |
 | Leica M-E (Typ 220) | Theoretisch kompatibel | Noch nicht getestet |
 | Leica M Monochrom | Nicht unterstützt | — |
 
-Ein Nutzer hat nach eigenen Angaben Darkroom 9 auf seiner M9-P erfolgreich installiert. Die Version hat er nicht angegeben. Ob alle Funktionen von v3.30 auf der M9-P verfügbar sind und sich Leica 1.216 wiederherstellen lässt, ist noch offen. Zur M-E (Typ 220) liegen uns noch keine Praxistests vor.
-
-Die M9-P und die M-E (Typ 220) haben fast dieselbe Hardware wie die M9 und verwenden dieselbe Firmware-Datei von Leica für 1.216. Beide dürften alle Funktionen von v3.30 unterstützen und sich auf 1.216 zurücksetzen lassen. Im Simulator der gemeinsamen Plattform waren Update, Start und Wiederherstellung erfolgreich. Y.Zhang besitzt keines der beiden Modelle und konnte sie nicht an realen Kameras testen. Installation und Wiederherstellung können fehlschlagen. Diese Einschätzung gilt nicht für die M-E (Typ 240). Die M Monochrom wird nicht unterstützt.
+Ein Nutzer hat das erfolgreiche Update seiner M9-P auf Darkroom 9 v3.30 bestätigt. Y.Zhang besitzt keine M-E (Typ 220). Bei diesem Modell sind Kompatibilität und Wiederherstellung bisher nur theoretisch begründet. Die M9-P und die M-E (Typ 220) haben fast dieselbe Hardware wie die M9 und verwenden dieselbe Firmware-Datei von Leica für 1.216. Im Simulator der gemeinsamen Plattform waren Update, Start und Wiederherstellung erfolgreich. Installation und Wiederherstellung können fehlschlagen. Diese Einschätzung gilt nicht für die M-E (Typ 240). Die M Monochrom wird nicht unterstützt.
 
 [Leica-Hinweise zu Version 1.216 (PDF)](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
 

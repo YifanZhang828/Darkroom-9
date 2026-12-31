@@ -85,13 +85,11 @@ Y.Zhang a testé la v3.30 sur un Leica M9 couleur d’origine. Tous les essais o
 | Boîtier | Compatibilité avec la v3.30 | Essais sur boîtier |
 |---|---|---|
 | Leica M9 (modèle couleur d’origine) | Pris en charge | Mise à jour directe et restauration testées avec succès |
-| Leica M9-P | Compatibilité théorique | Un utilisateur signale une mise à jour réussie (version non précisée) |
+| Leica M9-P | Mise à jour vers la v3.30 réussie | Confirmée par un utilisateur sur son boîtier |
 | Leica M-E (Typ 220) | Compatibilité théorique | Aucun essai |
 | Leica M Monochrom | Non pris en charge | — |
 
-Un utilisateur a signalé avoir installé Darkroom 9 avec succès sur son M9-P, sans préciser la version. Il reste à vérifier sur le M9-P l’ensemble des fonctions de la v3.30 et le retour au firmware Leica 1.216. Nous n’avons encore reçu aucun retour d’essai sur un M-E (Typ 220).
-
-Le M9-P et le M-E (Typ 220) ont une électronique presque identique à celle du M9 et utilisent exactement le même fichier Leica 1.216. Toutes les fonctions de la v3.30 et le retour à la version 1.216 devraient donc être possibles sur les deux modèles. La mise à jour, le démarrage et la restauration ont réussi sur la plateforme commune en simulation. Y.Zhang ne possède aucun de ces deux boîtiers et ne les a pas testés en conditions réelles. L’installation et la restauration présentent un risque d’échec. Cette analyse exclut le M-E (Typ 240). Le M Monochrom est incompatible.
+Un utilisateur a confirmé la mise à jour de son M9-P vers Darkroom 9 v3.30. Y.Zhang ne possède pas de M-E (Typ 220). Pour ce modèle, la compatibilité et la restauration restent théoriques. Le M9-P et le M-E (Typ 220) ont une électronique presque identique à celle du M9 et utilisent exactement le même fichier Leica 1.216. La mise à jour, le démarrage et la restauration ont réussi sur la plateforme commune en simulation. L’installation et la restauration présentent un risque d’échec. Cette analyse exclut le M-E (Typ 240). Le M Monochrom est incompatible.
 
 [Notes de Leica sur la version 1.216 (PDF)](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
 
