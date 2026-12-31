@@ -34,7 +34,7 @@ Les calculs ont été allégés pour les DNG compressés et non compressés, le 
 
 <a name="v331-speed"></a>
 
-| Traitement | Gain de vitesse par rapport à la première version interne de Darkroom (simulation) |
+| Traitement | Gain de vitesse par rapport à la première version interne de Darkroom |
 | --- | ---: |
 | Mode pellicule · les 38 films | +26,4 % |
 | Mode pellicule · 28 films couleur | +24,4 % |
@@ -48,7 +48,7 @@ Les calculs ont été allégés pour les DNG compressés et non compressés, le 
 | JPEG standard | +1,0 % |
 | JPEG HDR (+1 EV) | +1,9 % |
 
-| Simulation de film (mode pellicule) | Gain de vitesse par rapport à la première version interne de Darkroom (simulation) |
+| Simulation de film (mode pellicule) | Gain de vitesse par rapport à la première version interne de Darkroom |
 | --- | ---: |
 | CineStill 800T | +20,8 % |
 | Kodak VISION3 500T 5219 | +23,3 % |

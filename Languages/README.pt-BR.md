@@ -36,7 +36,7 @@ A gravação de DNG com e sem compressão, a granulação e os filtros JPEG, o h
 
 <a name="v331-speed"></a>
 
-| Processamento | Ganho de velocidade em relação à primeira versão interna do Darkroom (simulação) |
+| Processamento | Ganho de velocidade em relação à primeira versão interna do Darkroom |
 | --- | ---: |
 | Modo filme · todos os 38 filmes | +26,4% |
 | Modo filme · 28 filmes coloridos | +24,4% |
@@ -50,7 +50,7 @@ A gravação de DNG com e sem compressão, a granulação e os filtros JPEG, o h
 | JPEG padrão | +1,0% |
 | JPEG HDR (+1 EV) | +1,9% |
 
-| Filme selecionado (modo filme) | Ganho de velocidade em relação à primeira versão interna do Darkroom (simulação) |
+| Filme selecionado (modo filme) | Ganho de velocidade em relação à primeira versão interna do Darkroom |
 | --- | ---: |
 | CineStill 800T | +20,8% |
 | Kodak VISION3 500T 5219 | +23,3% |

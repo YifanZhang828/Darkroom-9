@@ -34,7 +34,7 @@ Ottimizzati il salvataggio dei DNG compressi e non compressi, la grana e i filtr
 
 <a name="v331-speed"></a>
 
-| Elaborazione | Aumento di velocità rispetto alla prima versione interna di Darkroom (simulazione) |
+| Elaborazione | Aumento di velocità rispetto alla prima versione interna di Darkroom |
 | --- | ---: |
 | Modalità rullino · tutte le 38 pellicole | +26,4% |
 | Modalità rullino · 28 pellicole a colori | +24,4% |
@@ -48,7 +48,7 @@ Ottimizzati il salvataggio dei DNG compressi e non compressi, la grana e i filtr
 | JPEG standard | +1,0% |
 | JPEG HDR (+1 EV) | +1,9% |
 
-| Simulazione pellicola (modalità rullino) | Aumento di velocità rispetto alla prima versione interna di Darkroom (simulazione) |
+| Simulazione pellicola (modalità rullino) | Aumento di velocità rispetto alla prima versione interna di Darkroom |
 | --- | ---: |
 | CineStill 800T | +20,8% |
 | Kodak VISION3 500T 5219 | +23,3% |

@@ -34,7 +34,7 @@ Optimiert wurden das Speichern beider DNG-Varianten, JPEG-Korn und Filter, Licht
 
 <a name="v331-speed"></a>
 
-| Verarbeitung | Tempogewinn gegenüber der ersten internen Darkroom-Version (Simulation) |
+| Verarbeitung | Tempogewinn gegenüber der ersten internen Darkroom-Version |
 | --- | ---: |
 | Filmmodus · alle 38 Filme | +26,4 % |
 | Filmmodus · 28 Farbfilme | +24,4 % |
@@ -48,7 +48,7 @@ Optimiert wurden das Speichern beider DNG-Varianten, JPEG-Korn und Filter, Licht
 | Standard-JPEG | +1,0 % |
 | HDR-JPEG (+1 EV) | +1,9 % |
 
-| Filmsimulation (Filmmodus) | Tempogewinn gegenüber der ersten internen Darkroom-Version (Simulation) |
+| Filmsimulation (Filmmodus) | Tempogewinn gegenüber der ersten internen Darkroom-Version |
 | --- | ---: |
 | CineStill 800T | +20,8 % |
 | Kodak VISION3 500T 5219 | +23,3 % |

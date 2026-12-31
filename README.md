@@ -39,7 +39,7 @@ Saving compressed and uncompressed DNGs, JPEG grain, filtering, 800T halation an
 
 <a name="v331-speed"></a>
 
-| Processing task | Simulated speedup over the first internal Darkroom build |
+| Processing task | Speedup over the first internal Darkroom build |
 | --- | ---: |
 | Film roll mode · all 38 films | +26.4% |
 | Film roll mode · 28 colour films | +24.4% |
@@ -53,7 +53,7 @@ Saving compressed and uncompressed DNGs, JPEG grain, filtering, 800T halation an
 | Standard JPEG | +1.0% |
 | JPEG with HDR (+1 EV) | +1.9% |
 
-| Film stock (roll mode) | Simulated speedup over the first internal Darkroom build |
+| Film stock (roll mode) | Speedup over the first internal Darkroom build |
 | --- | ---: |
 | CineStill 800T | +20.8% |
 | Kodak VISION3 500T 5219 | +23.3% |

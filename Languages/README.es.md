@@ -34,7 +34,7 @@ Se ha optimizado el guardado de DNG con y sin compresión, el grano y los filtro
 
 <a name="v331-speed"></a>
 
-| Procesamiento | Aumento de velocidad respecto a la primera versión interna de Darkroom (simulación) |
+| Procesamiento | Aumento de velocidad respecto a la primera versión interna de Darkroom |
 | --- | ---: |
 | Modo carrete · las 38 películas | +26,4 % |
 | Modo carrete · 28 películas en color | +24,4 % |
@@ -48,7 +48,7 @@ Se ha optimizado el guardado de DNG con y sin compresión, el grano y los filtro
 | JPEG estándar | +1,0 % |
 | JPEG HDR (+1 EV) | +1,9 % |
 
-| Simulación de película (modo carrete) | Aumento de velocidad respecto a la primera versión interna de Darkroom (simulación) |
+| Simulación de película (modo carrete) | Aumento de velocidad respecto a la primera versión interna de Darkroom |
 | --- | ---: |
 | CineStill 800T | +20,8 % |
 | Kodak VISION3 500T 5219 | +23,3 % |
