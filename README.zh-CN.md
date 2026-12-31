@@ -3,11 +3,15 @@
 **为徕卡 M9 开发的第三方固件**  
 作者 Y.Zhang
 
-[English](README.md) · **简体中文** · [繁體中文](Languages/README.zh-TW.md) · [日本語](Languages/README.ja.md) · [Deutsch](Languages/README.de.md) · [Français](Languages/README.fr.md) · [Italiano](Languages/README.it.md) · [Español](Languages/README.es.md) · [Русский](Languages/README.ru.md)
+[English](README.md) · **简体中文** · [繁體中文](Languages/README.zh-TW.md) · [日本語](Languages/README.ja.md) · [Deutsch](Languages/README.de.md) · [Français](Languages/README.fr.md) · [Italiano](Languages/README.it.md) · [Español](Languages/README.es.md) · [Русский](Languages/README.ru.md) · [한국어](Languages/README.ko.md) · [Português (Brasil)](Languages/README.pt-BR.md)
 
 **这就是目前全网最好、功能最全面的徕卡 M9 第三方固件。**
 
-## [↓ 下载固件 v3.22](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.22/Darkroom-9-v3.22-Firmware.zip)
+## [↓ 推荐下载最新正式版](https://github.com/YifanZhang828/Darkroom-9/releases/latest)
+
+真机使用建议下载最新正式版，并选择与固件版本一致的手册。
+
+**[↓ 下载固件 v3.22](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.22/Darkroom-9-v3.22-Firmware.zip)**
 
 ![v3.22 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.22/Darkroom-9-v3.22-Firmware.zip?label=v3.22%20downloads)
 
@@ -17,9 +21,24 @@
 
 菜单和全部 60 款胶片的说明随相机语言切换，胶片型号保留原文。
 
-### [使用手册 · 9 种语言](#使用手册)　·　[版本说明](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22)
+### [使用手册 · 11 种语言](#使用手册)　·　[版本记录](#version-history)
 
-## 徕卡 M9，60 款胶片直出
+## v3.3 新功能
+
+v3.3 测试版新增韩语和巴西葡萄牙语，菜单现支持 11 种语言。选择胶片模拟或装入新胶卷时，默认使用胶片 AWB。按 SET，在右上角“白平衡”中可选胶片 AWB、原生 AWB、氛围 AWB 和胶片固定白平衡。关闭胶片后恢复机身白平衡，默认自动。
+
+**以下截图和手册对应 v3.3 模拟器测试版，尚未经过真机测试。**
+
+<p>
+<img width="300" alt="主菜单" src="docs/menu-zh-CN-root.png">
+<img width="300" alt="Kodak Portra 400 胶片说明" src="docs/menu-zh-CN-portra.png"><br>
+<img width="300" alt="装入 CineStill 800T 后的快捷菜单" src="docs/menu-zh-CN-wb-roll-grid.png">
+<img width="300" alt="四种白平衡模式" src="docs/menu-zh-CN-wb-shot.png">
+</p>
+
+v3.3 · [安装使用手册 (PDF)](Manuals/Preview-v3.3/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Installation-and-Use-zh-CN.pdf) · [功能对照手册 (PDF)](Manuals/Preview-v3.3/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Feature-Comparison-zh-CN.pdf) · [下载全部 22 本手册 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Preview-v3.3/Darkroom-9-v3.3-Manuals.zip)
+
+## v3.22 · 徕卡 M9，60 款胶片直出
 
 Portra 400 柔和的肤色，Tri-X 400 浓重的黑与粗颗粒，还有 CineStill 800T 标志性的红色光晕。现在，按下快门，M9 就能把这些效果直接写进 JPG。
 
@@ -74,6 +93,28 @@ M9-P 和 M-E（Typ 220）与初代彩色 M9 共用徕卡原厂 1.216 固件，�
 
 ## 使用手册
 
+### v3.3 · 11 种语言的手册
+
+以下截图和手册对应 v3.3 模拟器测试版，尚未经过真机测试。
+
+| 语言 | 安装与使用手册 | 功能对照手册 |
+|---|---|---|
+| 简体中文 | [下载 PDF](Manuals/Preview-v3.3/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Installation-and-Use-zh-CN.pdf) | [下载 PDF](Manuals/Preview-v3.3/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Feature-Comparison-zh-CN.pdf) |
+| 繁體中文 | [安裝與使用手冊](Manuals/Preview-v3.3/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](Manuals/Preview-v3.3/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.3-Feature-Comparison-zh-TW.pdf) |
+| English | [Installation and Use](Manuals/Preview-v3.3/English/Darkroom-9-v3.3-Installation-and-Use-en.pdf) | [Feature Comparison](Manuals/Preview-v3.3/English/Darkroom-9-v3.3-Feature-Comparison-en.pdf) |
+| 日本語 | [インストールと使い方](Manuals/Preview-v3.3/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.3-Installation-and-Use-ja.pdf) | [機能比較](Manuals/Preview-v3.3/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.3-Feature-Comparison-ja.pdf) |
+| Deutsch | [Installation und Bedienung](Manuals/Preview-v3.3/Deutsch/Darkroom-9-v3.3-Installation-and-Use-de.pdf) | [Funktionsvergleich](Manuals/Preview-v3.3/Deutsch/Darkroom-9-v3.3-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](Manuals/Preview-v3.3/Fran%C3%A7ais/Darkroom-9-v3.3-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](Manuals/Preview-v3.3/Fran%C3%A7ais/Darkroom-9-v3.3-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](Manuals/Preview-v3.3/Italiano/Darkroom-9-v3.3-Installation-and-Use-it.pdf) | [Confronto delle funzioni](Manuals/Preview-v3.3/Italiano/Darkroom-9-v3.3-Feature-Comparison-it.pdf) |
+| Español | [Instalación y uso](Manuals/Preview-v3.3/Espa%C3%B1ol/Darkroom-9-v3.3-Installation-and-Use-es.pdf) | [Comparativa de funciones](Manuals/Preview-v3.3/Espa%C3%B1ol/Darkroom-9-v3.3-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](Manuals/Preview-v3.3/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9/Darkroom-9-v3.3-Installation-and-Use-ru.pdf) | [Сравнение функций](Manuals/Preview-v3.3/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9/Darkroom-9-v3.3-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](Manuals/Preview-v3.3/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.3-Installation-and-Use-ko.pdf) | [기능 비교표](Manuals/Preview-v3.3/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.3-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](Manuals/Preview-v3.3/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.3-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](Manuals/Preview-v3.3/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.3-Feature-Comparison-pt-BR.pdf) |
+
+[v3.3 · ↓ 下载全部 22 本手册 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Preview-v3.3/Darkroom-9-v3.3-Manuals.zip)
+
+### v3.22 · 当前正式版
+
 首次使用 Darkroom 9，建议先阅读《功能对照手册》，了解相比原厂固件 1.216 新增了哪些功能，再阅读《安装与使用手册》。
 
 | 语言 | 安装与使用手册 | 功能对照手册 |
@@ -87,8 +128,33 @@ M9-P 和 M-E（Typ 220）与初代彩色 M9 共用徕卡原厂 1.216 固件，�
 | Italiano | [Installazione e uso](Manuals/Italiano/Darkroom-9-v3.22-Installation-and-Use-it.pdf) | [Confronto delle funzioni](Manuals/Italiano/Darkroom-9-v3.22-Feature-Comparison-it.pdf) |
 | Español | [Instalación y uso](Manuals/Espan%CC%83ol/Darkroom-9-v3.22-Installation-and-Use-es.pdf) | [Comparativa de funciones](Manuals/Espan%CC%83ol/Darkroom-9-v3.22-Feature-Comparison-es.pdf) |
 | Русский | [Установка и использование](Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.22-Installation-and-Use-ru.pdf) | [Сравнение функций](Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.22-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.22-Installation-and-Use-ko.pdf) | [기능 비교표](Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.22-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.22-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.22-Feature-Comparison-pt-BR.pdf) |
 
-[v3.22 · ↓ 一次下载全部 18 份 PDF 手册](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Darkroom-9-v3.22-Manuals.zip)
+[v3.22 · ↓ 一次下载全部 22 份 PDF 手册](https://github.com/YifanZhang828/Darkroom-9/raw/refs/heads/main/Manuals/Darkroom-9-v3.22-Manuals.zip)
+
+<a name="version-history"></a>
+
+## 版本记录
+
+### Darkroom 9 v3.3 · 模拟器测试版 · 尚未实机验证
+
+60 款胶片都能选用四种白平衡。换胶片或装入新卷时默认使用 F-AWB。按 SET，打开右上角的“白平衡”即可切换。退卷后恢复装卷前的设置。
+
+- **胶片 AWB** — 取代 v3.22 的 T-AUTO。现在每张照片都根据 M9 的自动白平衡读数调整，不再依赖时钟、ISO 和快门速度。800T、5219 在阴天能减轻蓝偏，在暖光下会保留更多胶片原有色调。
+- **原生 AWB** — 使用 M9 的自动白平衡，保留胶片的色彩、反差和颗粒。
+- **氛围 AWB** — 多保留一些夕阳的暖意或室内灯光的颜色。
+- **胶片固定白平衡** — 9 款钨丝灯胶片固定用 3200 K，其余 51 款用 D55。日光下使用 3200 K 可能明显偏蓝。
+
+关闭胶片后沿用机身白平衡，默认自动。F-AWB 和 A-AWB 的色调融合用于 JPEG 和预览。固定模式还会改变 DNG 元数据中记录的拍摄白平衡。
+
+菜单和 60 款胶片说明新增韩语和巴西葡萄牙语。官网、README 和 22 本带有对应语言菜单截图的手册现覆盖 11 种语言。
+
+[**Darkroom 9 v3.22**](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22) · 800T、5219 等 9 款钨丝灯胶片新增 T-AUTO，日间根据时间、快门和 ISO 自动切换至机内自动白平衡，夜间保留 3200 K。请先校准机身时间。
+
+[**Darkroom 9 v3.21**](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21) · 菜单和全部 60 款胶片的说明随相机语言切换，胶片型号保留原文。
+
+[**Darkroom 9 v3.2**](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2) · 徕卡 M9 首个公开版本，提供 60 款胶片模拟、24 或 36 张虚拟胶卷及机内 HDR JPEG 直出。
 
 ## 更新与反馈
 
@@ -102,7 +168,7 @@ Darkroom 9 会持续开发，不定期发布新版本。想增加哪款胶片，
 
 [完整致谢名单](Legal/CREDITS.md)
 
-## 免责声明
+## 免责声明 · v3.22
 
 本固件已在我个人使用的徕卡 M9 上经过多次实际拍摄、升级与恢复原厂固件测试，运行稳定。
 

@@ -26,7 +26,7 @@ jobs:
           base = 'https://' + host + '/Darkroom-9/'
           key = '083a50528bd7f22eb29b05459afe2a7d'
           location = base + key + '.txt'
-          files = ['index','zh-CN','zh-TW','ja','de','fr','it','es','ru']
+          files = ['index','zh-CN','zh-TW','ja','de','fr','it','es','ru','ko','pt-BR']
           pages = {base + ('' if f=='index' else f+'.html'): Path('docs',f+'.html').read_bytes() for f in files}
           pending = {location:key.encode(), **pages}
           for attempt in range(24):

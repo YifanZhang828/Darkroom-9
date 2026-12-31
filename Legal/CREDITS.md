@@ -1,6 +1,6 @@
 # Credits
 
-**Darkroom 9 v3.22 by Y.Zhang** · [Terms of use](../LICENSE)
+**Darkroom 9 by Y.Zhang** · [Terms of use](../LICENSE)
 
 Thanks to ROIKIMI (LiJianle) for Pro Max v1.3, the foundation of Darkroom 9.
 
@@ -29,6 +29,8 @@ Cover photographs from Wikimedia Commons are available under [CC0](https://creat
 
 The development tests also use CC0 scenes from Wikimedia Commons and selected test images from scikit-image. The private validation notes identify the files and sources. The gallery includes the M9 indoor scene and synthetic charts. No external input files are needed to use it offline.
 
-The guides in nine languages use [Liberation Sans, Noto Sans SC, DejaVu Sans and DejaVu Sans Mono](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
+The v3.22 and v3.3 guides in eleven languages use [Liberation Sans, Noto Sans SC, Nanum Gothic, DejaVu Sans and DejaVu Sans Mono](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
+
+The Korean menu glyphs in the v3.3 preview were rasterized from Noto Sans CJK KR. [Font license and notices](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
 
 The assembled card kit is for personal use. See TERMS.md for terms and FILE-NOTICES.tsv for file credits. Third-party permissions apply to the components they cover.
