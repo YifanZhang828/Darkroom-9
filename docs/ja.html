@@ -68,8 +68,8 @@
 <p><strong>3:2 · 4:3 · 1:1 · 16:9 · 21:9</strong></p>
 <h2 id="対応機種とインストール">対応機種とインストール</h2>
 <p>開発者の Y.Zhang が初代のカラー版 Leica M9 で v3.31 を実機テストし、全項目で動作を確認しました。純正 1.216 から直接更新でき、ライカ純正の 1.216 を使って元に戻せます。</p>
-<table class="compat"><thead><tr><th scope="col">機種</th><th scope="col">ファームウェアの対応状況</th><th scope="col">実機テスト</th></tr></thead><tbody><tr><td>Leica M9（初代カラー版）</td><td>対応 · v3.31</td><td>直接アップデートと復元を確認済み</td></tr><tr><td>Leica M9-P</td><td>v3.30 への更新に成功</td><td>ユーザーが実機で確認</td></tr><tr><td>Leica M-E (Typ 220)</td><td>理論上は互換性あり</td><td>未実施</td></tr><tr><td>Leica M Monochrom</td><td>非対応</td><td>—</td></tr></tbody></table>
-<p>M9-P のユーザーから、実機で Darkroom 9 v3.30 への更新に成功したとの報告がありました。開発者の Y.Zhang は M-E（Typ 220）を所有しておらず、同機種での動作と復元は理論上の見込みです。M9-P と M-E（Typ 220）は M9 とハードウェアがほぼ共通で、純正 1.216 のファイルも同一です。共通プラットフォームのシミュレーターでは更新、起動、復元のテストに合格しました。書き込みや復元に失敗するリスクがあります。M-E（Typ 240）はこの評価の対象外です。M Monochrom には対応していません。</p>
+<table class="compat"><thead><tr><th scope="col">機種</th><th scope="col">ファームウェアの対応状況</th><th scope="col">実機テスト</th></tr></thead><tbody><tr><td>Leica M9（初代カラー版）</td><td>対応 · v3.31</td><td>直接アップデートと復元を確認済み</td></tr><tr><td>Leica M9-P</td><td>v3.30 への更新に成功</td><td>ユーザーが実機で確認</td></tr><tr><td>Leica M-E (Typ 220)</td><td>インストール・動作確認済み</td><td>小紅書でのユーザー報告</td></tr><tr><td>Leica M Monochrom</td><td>非対応</td><td>—</td></tr></tbody></table>
+<p>M9-P のユーザーから、実機で Darkroom 9 v3.30 への更新に成功したとの報告がありました。小紅書でも、M-E（Typ 220）に Darkroom 9 をインストールし、実際に使えたという報告がありました。M9-P と M-E（Typ 220）は M9 とハードウェアがほぼ共通で、純正 1.216 のファイルも同一です。共通プラットフォームのシミュレーターでは更新、起動、復元のテストに合格しました。書き込みや復元に失敗するリスクがあります。M-E（Typ 240）はこの評価の対象外です。M Monochrom には対応していません。</p>
 <p><a href="https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf">ライカ純正 1.216 の更新内容 (PDF)</a></p>
 <p>機能比較を読み、ZIP を展開して写真をバックアップし、バッテリーを満充電にしてください。インストールと純正ファームウェアへの復元は手順書に従ってください。</p>
 <p>展開後に信頼できる Start.html でパソコンとカードの M9-3_311.UPD を順に照合します。不一致なら中止します。一致を確認してカードを安全に取り出します。 インストール済みの M9-3_311.UPD が下記の SHA-256 と一致する場合、再インストールは不要です。</p>
@@ -150,7 +150,7 @@
 </section>
 <p id="guides-v322"><a href="https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.22"><strong>Darkroom 9 v3.22</strong></a> · 800Tや5219など9種類のタングステンフィルムにT-AUTOを追加。日中は撮影条件に応じて自動ホワイトバランスに切り替え、夜間は3200 Kを維持します。カメラの時計を現地時刻に合わせてください。</p><p><a href="https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.21"><strong>Darkroom 9 v3.21</strong></a> · カメラの言語設定に合わせて、メニューと全60種類のフィルムの特徴を表示します。フィルム名は英字表記のままです。</p><p><a href="https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.2"><strong>Darkroom 9 v3.2</strong></a> · ライカM9向けの初回公開版。60種類のフィルムシミュレーション、24枚撮りと36枚撮りの仮想フィルム、カメラ内でのHDR JPEG生成に対応。</p>
 <h2 id="faq">よくある質問 · v3.31</h2>
-<details><summary>どの機種に対応していますか？</summary><p>開発者の Y.Zhang が初代のカラー版 Leica M9 で v3.31 を実機テストし、全項目で動作を確認しました。純正 1.216 から直接更新でき、ライカ純正の 1.216 を使って元に戻せます。 M9-P のユーザーから、実機で Darkroom 9 v3.30 への更新に成功したとの報告がありました。開発者の Y.Zhang は M-E（Typ 220）を所有しておらず、同機種での動作と復元は理論上の見込みです。M9-P と M-E（Typ 220）は M9 とハードウェアがほぼ共通で、純正 1.216 のファイルも同一です。共通プラットフォームのシミュレーターでは更新、起動、復元のテストに合格しました。書き込みや復元に失敗するリスクがあります。M-E（Typ 240）はこの評価の対象外です。M Monochrom には対応していません。</p>
+<details><summary>どの機種に対応していますか？</summary><p>開発者の Y.Zhang が初代のカラー版 Leica M9 で v3.31 を実機テストし、全項目で動作を確認しました。純正 1.216 から直接更新でき、ライカ純正の 1.216 を使って元に戻せます。 M9-P のユーザーから、実機で Darkroom 9 v3.30 への更新に成功したとの報告がありました。小紅書でも、M-E（Typ 220）に Darkroom 9 をインストールし、実際に使えたという報告がありました。M9-P と M-E（Typ 220）は M9 とハードウェアがほぼ共通で、純正 1.216 のファイルも同一です。共通プラットフォームのシミュレーターでは更新、起動、復元のテストに合格しました。書き込みや復元に失敗するリスクがあります。M-E（Typ 240）はこの評価の対象外です。M Monochrom には対応していません。</p>
 </details>
 <details><summary>Darkroom 9は無料ですか？</summary><p>個人の非商用利用は無料です。Y.Zhangがライカとは独立して開発したファームウェアです。</p></details>
 <details><summary>どのZIPファイルを使いますか？</summary><p><a href="https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Firmware.zip">Darkroom-9-v3.31-Firmware.zip</a>を展開し、Start.htmlを開きます。更新前にインストールガイドをお読みください。純正ファームウェアに戻す手順も掲載しています。</p></details>

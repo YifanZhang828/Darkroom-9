@@ -17,7 +17,7 @@ Open Check-Photo.html from the ZIP to compare an original JPEG and DNG locally. 
 
 ## Compatibility and recovery
 
-An M9-P owner confirmed a successful update to Darkroom 9 v3.30. Y.Zhang does not own an M-E (Typ 220). Compatibility and recovery on that model remain theoretical. The M9-P and M-E (Typ 220) share nearly all of the M9’s hardware and use the same Leica 1.216 firmware file. The shared platform passed upgrade, startup and restoration in the simulator. Installation and recovery carry risks. This assessment excludes the M-E (Typ 240). M Monochrom is unsupported. [Leica’s 1.216 release notes](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
+An M9-P owner confirmed a successful update to Darkroom 9 v3.30. An M-E (Typ 220) owner reported on Xiaohongshu that they successfully installed and used Darkroom 9. The M9-P and M-E (Typ 220) share nearly all of the M9’s hardware and use the same Leica 1.216 firmware file. The shared platform passed upgrade, startup and restoration in the simulator. Installation and recovery carry risks. This assessment excludes the M-E (Typ 240). M Monochrom is unsupported. [Leica’s 1.216 release notes](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
 
 Back up your photos and charge the battery fully. Interrupting installation can cause data loss or prevent startup. Use the trusted Start.html to verify M9-3_311.UPD after extraction and again on the card. If either check fails, stop. Eject the card safely. If your installed M9-3_311.UPD already matches the SHA-256 below, you can keep it. No reinstallation is needed.
 
