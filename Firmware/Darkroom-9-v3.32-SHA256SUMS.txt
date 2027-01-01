@@ -1,5 +1,5 @@
-65c943171e7d779ca2b2a318714fd5d752a3c11413a3be610f40bb12bbd8240a  Darkroom-9-v3.32-Firmware.zip
-75b1a308f3b39083ba42192e69ba559bf68b94dad38ce05c39cdd625a1b9f41f  Darkroom-9-v3.32-Manuals.zip
+fe9ff4591dbb7605bedf9ba7ac0adbc3f25aea05ff3bed48611010007afcb142  Darkroom-9-v3.32-Firmware.zip
+5c84cf9d22bcaf93c2b8022c90f274ff61d3b57b673b5514a7f98a0ee9a1d0c5  Darkroom-9-v3.32-Manuals.zip
 
 # The two archives above are the files to download. Verify them together with sha256sum -c Darkroom-9-v3.32-SHA256SUMS.txt or shasum -a 256 -c Darkroom-9-v3.32-SHA256SUMS.txt.
 # Inside the extracted firmware archive
