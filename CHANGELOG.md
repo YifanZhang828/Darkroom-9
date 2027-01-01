@@ -4,6 +4,22 @@
 
 [English](https://yifanzhang828.github.io/Darkroom-9/#versions) · [简体中文](https://yifanzhang828.github.io/Darkroom-9/zh-CN.html#versions) · [繁體中文](https://yifanzhang828.github.io/Darkroom-9/zh-TW.html#versions) · [日本語](https://yifanzhang828.github.io/Darkroom-9/ja.html#versions) · [Deutsch](https://yifanzhang828.github.io/Darkroom-9/de.html#versions) · [Français](https://yifanzhang828.github.io/Darkroom-9/fr.html#versions) · [Italiano](https://yifanzhang828.github.io/Darkroom-9/it.html#versions) · [Español](https://yifanzhang828.github.io/Darkroom-9/es.html#versions) · [Русский](https://yifanzhang828.github.io/Darkroom-9/ru.html#versions) · [한국어](https://yifanzhang828.github.io/Darkroom-9/ko.html#versions) · [Português (Brasil)](https://yifanzhang828.github.io/Darkroom-9/pt-BR.html#versions)
 
+## [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32) · 1 January 2027
+
+### Film simulation during playback
+
+- With a film selected, zooming in could show the unprocessed image until you zoomed out again. The M9 now uses the processed preview for that frame. With Kodak Tri-X 400, for example, the picture stays black and white as you move around it.
+- While the card light is on, the smaller preview may look soft at high magnification. For fine detail, wait for the light to go out, switch to another photo and reopen the saved JPEG.
+- This fix applies to JPEG and DNG + JPEG playback across all 60 films. DNG-only playback and photos taken with film simulation off use the camera’s usual display. The saved files and film recipes are unchanged.
+
+### Installation
+
+Y.Zhang tested v3.32 on an original colour Leica M9. All tests passed. You can upgrade directly from Leica 1.216 and restore the camera using Leica’s official 1.216 file.
+
+Install `M9-3_320.UPD` from the [firmware ZIP](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Firmware.zip). Check it on your computer and again on the SD card using `Start.html`. The updater shows 3.320. After restarting, the firmware menu and photo metadata show 3.32. If your installed M9-3_320.UPD already matches the SHA-256 below, you can keep it. No reinstallation is needed.
+
+[All 22 illustrated guides](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Manuals.zip) · [SHA-256 checksums](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-SHA256SUMS.txt) · [Leica 1.216](https://leica-camera.com/sites/default/files/m9-1_216.upd)
+
 ## [Darkroom 9 v3.31](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.31) · 31 December 2026
 
 Y.Zhang tested v3.31 on an original colour Leica M9. All tests passed. You can upgrade directly from Leica 1.216 and restore the camera using Leica’s official 1.216 file. The updater displays 3.311. The firmware menu shows 3.31. Both identify v3.31. After restarting, check that Lens EXIF appears under Shooting.

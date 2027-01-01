@@ -29,8 +29,8 @@ Cover photographs from Wikimedia Commons are available under [CC0](https://creat
 
 The development tests also use CC0 scenes from Wikimedia Commons and selected test images from scikit-image. The private validation notes identify the files and sources.
 
-The v3.31 guides in eleven languages use [Liberation Sans, Noto Sans SC, Nanum Gothic, DejaVu Sans and DejaVu Sans Mono](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
+The v3.32 guides in eleven languages use [Liberation Sans, Noto Sans SC, Nanum Gothic, DejaVu Sans and DejaVu Sans Mono](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
 
-The Korean menu glyphs in v3.31 were rasterized from Noto Sans CJK KR. [Font license and notices](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
+The Korean menu glyphs in v3.32 were rasterized from Noto Sans CJK KR. [Font license and notices](Third-Party-Licenses/LICENSE-Guide-Fonts.txt).
 
 Darkroom 9 is free for personal, non-commercial use. See the [terms of use](TERMS.md) and [third-party notices](Third-Party-Licenses/). Third-party permissions apply to the components they cover.

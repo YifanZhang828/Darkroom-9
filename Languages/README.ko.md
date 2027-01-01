@@ -10,29 +10,32 @@
 
 실제 카메라에서는 최신 정식 펌웨어와 해당 버전의 설명서를 사용하세요.
 
-**[↓ v3.31 펌웨어 다운로드](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Firmware.zip)** · [파일 검증](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-SHA256SUMS.txt) · [설명서 전체 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Manuals.zip)
+**[↓ v3.32 펌웨어 다운로드](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Firmware.zip)** · [파일 검증](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-SHA256SUMS.txt) · [설명서 전체 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Manuals.zip)
 
-![v3.31 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.31/Darkroom-9-v3.31-Firmware.zip?label=v3.31%20downloads)
+![v3.32 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.32/Darkroom-9-v3.32-Firmware.zip?label=v3.32%20downloads)
 
 개인의 비상업적 용도에 한해 무료입니다.
 
 ## 라이카 M9으로 담는 60가지 필름 색감
 
-v3.31에서는 M9이 인식한 렌즈 정보를 우선 사용합니다. SET 화면과 즐겨찾기 조작을 간소화하고 사진을 처리하고 저장할 때 연산량을 줄였습니다.
+v3.32에서는 M9이 사진을 카드에 저장하는 동안 확대하거나 화면을 이동해도 필름 효과가 유지됩니다.
 
-**개발자 Y.Zhang이 초대 컬러 Leica M9에서 v3.31을 실기 테스트했으며 모든 항목을 통과했습니다. Leica 정품 1.216에서 바로 업데이트할 수 있고 공식 1.216 파일로 복원할 수 있습니다.**
+**개발자 Y.Zhang이 초대 컬러 Leica M9에서 v3.32을 실기 테스트했으며 모든 항목을 통과했습니다. Leica 정품 1.216에서 바로 업데이트할 수 있고 공식 1.216 파일로 복원할 수 있습니다.**
 
-업데이트 화면에는 3.311, 카메라 정보에는 3.31으로 표시됩니다. 둘 다 v3.31을 뜻합니다. 재시작한 뒤 ‘촬영’에서 ‘렌즈 EXIF’를 확인하세요.
+업데이트 확인 화면에는 3.320이 표시됩니다. 재시작 후 펌웨어 메뉴와 사진 메타데이터에는 3.32가 표시됩니다.
 
-## v3.31의 새로운 기능
+## v3.32의 새로운 기능
 
-M9이 렌즈를 인식하거나 Leica 메뉴에서 모델을 지정하면 ‘EXIF 기록’이 기본으로 꺼집니다. 등록한 정보를 쓰려면 이 옵션을 켜고 SET을 누르세요. INFO 화면의 초점 거리 옆에 빨간 표시가 나타납니다.
+촬영 직후 사진을 확대하면 전체 화면으로 돌아갈 때까지 필름 효과가 사라지던 문제를 수정했습니다. 이제 해당 사진의 필름 효과가 적용된 미리보기를 사용합니다. Kodak Tri-X 400으로 찍은 사진은 확대 영역을 옮겨도 흑백으로 보입니다.
 
-렌즈 코드 변경이나 분리를 감지하거나 전원을 다시 켜면 수동 지정이 풀립니다. 코드가 같은 렌즈로 바꾼 경우 설정을 확인하세요. 인식되지 않는 렌즈는 이전 설정을 유지합니다. 렌즈 보정, 노출, Leica MakerNote는 그대로입니다.
+<p align="center">
+<img width="300" alt="v3.31 · M9 시뮬레이터 · Kodak Tri-X 400" src="../docs/playback-v3.31-tri-x.png">
+<img width="300" alt="v3.32 · M9 시뮬레이터 · Kodak Tri-X 400" src="../docs/playback-v3.32-tri-x.png"><br><em>M9 시뮬레이터 · Kodak Tri-X 400 · v3.31 → v3.32</em>
+</p>
 
-SET의 좌우 키는 같은 줄 안에서 순환하며 다이얼은 아홉 칸을 차례로 이동합니다. 즐겨찾기의 ‘끄기’ 아래에서 ‘전체 필름’을 선택하거나 ‘끄기’에서 오른쪽을 누르세요. 등록된 필름을 옮기면 두 위치가 바뀝니다. 같은 필름을 다시 골라도 WB가 유지됩니다.
+쓰기 표시등이 켜져 있는 동안에는 작은 미리보기를 확대하므로 세부가 흐릿해 보일 수 있습니다. 초점을 확인하려면 표시등이 꺼진 뒤 다른 사진으로 이동했다가 저장된 JPEG로 돌아와 다시 확대하세요.
 
-압축 및 비압축 DNG 저장, JPEG 입자와 필터, 800T 할레이션, 카드 기록 과정을 최적화했습니다. 화질 설정, SD 클록, 버퍼 크기는 그대로입니다. 연사 속도는 카드와 촬영 모드에 따라 달라집니다.
+60종의 필름 모두에서 JPEG 및 DNG + JPEG 재생에 적용됩니다. DNG 단독 촬영이나 필름 효과를 끈 사진은 기존 방식으로 재생됩니다. 필름 설정과 저장되는 이미지는 달라지지 않습니다.
 
 <a name="v331-speed"></a>
 
@@ -90,9 +93,9 @@ SET의 좌우 키는 같은 줄 안에서 순환하며 다이얼은 아홉 칸�
 **INFO · Meter / EV**  
 M 모드의 측광 눈금은 노출 차이를 ±2 EV까지 표시합니다. 빨간 표시가 왼쪽이면 노출 부족, 중앙이면 측광값과 일치, 오른쪽이면 노출 과다입니다. ‘--’는 유효한 값이 없다는 뜻입니다. A 모드에서는 노출 보정값을 표시합니다.
 
-v3.31 · [설치 및 사용 설명서 (PDF)](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.31-Installation-and-Use-ko.pdf) · [기능 비교 설명서 (PDF)](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.31-Feature-Comparison-ko.pdf)
+v3.32 · [설치 및 사용 설명서 (PDF)](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.32-Installation-and-Use-ko.pdf) · [기능 비교 설명서 (PDF)](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.32-Feature-Comparison-ko.pdf)
 
-### v3.31 · 현재 정식 버전
+### v3.32 · 현재 정식 버전
 
 Portra 400의 부드러운 피부 톤, Tri-X 400의 깊은 검정과 거친 입자, CineStill 800T 특유의 붉은 빛 번짐까지. Darkroom 9으로 촬영하면 M9이 이 색감과 질감을 JPEG에 바로 담습니다.
 
@@ -125,11 +128,11 @@ Portra 400의 부드러운 피부 톤, Tri-X 400의 깊은 검정과 거친 입�
 
 ## 호환 기종
 
-개발자 Y.Zhang이 초대 컬러 Leica M9에서 v3.31을 실기 테스트했으며 모든 항목을 통과했습니다. Leica 정품 1.216에서 바로 업데이트할 수 있고 공식 1.216 파일로 복원할 수 있습니다.
+개발자 Y.Zhang이 초대 컬러 Leica M9에서 v3.32을 실기 테스트했으며 모든 항목을 통과했습니다. Leica 정품 1.216에서 바로 업데이트할 수 있고 공식 1.216 파일로 복원할 수 있습니다.
 
 | 기종 | 펌웨어 호환성 | 실기 테스트 |
 |---|---|---|
-| 초대 컬러 라이카 M9 | 지원 · v3.31 | 직접 업데이트 및 복원 확인 |
+| 초대 컬러 라이카 M9 | 지원 · v3.32 | 직접 업데이트 및 복원 확인 |
 | Leica M9-P | v3.30 업데이트 성공 | 사용자가 실제 카메라에서 확인 |
 | Leica M-E (Typ 220) | 설치 및 사용 성공 | 사용자 실기 확인 |
 | Leica M Monochrom | 지원하지 않음 | — |
@@ -140,63 +143,71 @@ M9-P 사용자가 실제 카메라에서 Darkroom 9 v3.30 업데이트에 성공
 
 ## 설치 방법
 
-1. 아래의 [펌웨어 패키지](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Firmware.zip)를 다운로드합니다.
+1. 아래의 [펌웨어 패키지](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Firmware.zip)를 다운로드합니다.
 2. 컴퓨터에서 ZIP 파일의 압축을 풉니다.
 3. 아래에서 원하는 언어의 설치 및 사용 설명서를 읽어 주세요.
 4. 사진을 백업하고 배터리를 완전히 충전한 뒤 업데이트하세요.
 
 순정 라이카 펌웨어로 복원하는 방법도 설치 설명서에 있습니다.
 
-압축을 푼 뒤 신뢰할 수 있는 Start.html에서 컴퓨터와 카드의 M9-3_311.UPD를 차례로 확인합니다. 검증 실패 시 중지하세요. 확인 후 카드를 안전하게 꺼냅니다. 이미 설치한 M9-3_311.UPD의 SHA-256 값이 아래와 같으면 다시 설치할 필요가 없습니다.
+압축을 푼 뒤 신뢰할 수 있는 Start.html에서 컴퓨터와 카드의 M9-3_320.UPD를 차례로 확인합니다. 검증 실패 시 중지하세요. 확인 후 카드를 안전하게 꺼냅니다. 이미 설치한 M9-3_320.UPD의 SHA-256 값이 아래와 같으면 다시 설치할 필요가 없습니다.
 
 ### Leica 1.216으로 복원
 
 필름을 다 찍고 시뮬레이션과 Leica 렌즈 인식을 끕니다. ‘렌즈 EXIF’에서 기록을 끄고 브랜드, 최대 조리개, 코드 네 글자를 지웁니다. 50 mm로 맞춰 SET으로 저장한 뒤 영어를 선택하고 전원을 끕니다.
 
-[Leica 정품 펌웨어 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [설치 및 사용 설명서 (PDF · 12)](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.31-Installation-and-Use-ko.pdf)
+[Leica 정품 펌웨어 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [설치 및 사용 설명서 (PDF · 12)](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.32-Installation-and-Use-ko.pdf)
 
 **사진을 백업하고 배터리를 완전히 충전하세요. 업데이트가 중단되면 데이터가 손실되거나 카메라가 켜지지 않을 수 있습니다.**
 
 <details>
 <summary>파일 검증 · SHA-256</summary>
 
-[Darkroom-9-v3.31-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-SHA256SUMS.txt)
+[Darkroom-9-v3.32-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-SHA256SUMS.txt)
 
-| v3.31 | SHA-256 |
+| v3.32 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.31-Firmware.zip | `751a690eded09a505a28961f3a045a8559309d33b5a3040ed98213b4bcf70155` |
-| M9-3_311.UPD | `bd414216d4a8e3ecd470574b0a72c9352ec22b066b02885ee17b870ab7fab109` |
-| Darkroom-9-v3.31-Manuals.zip | `73348932c60095e60f32d03cf14381f1c2f83b40ac67f6788e05dbc3dd8b88c7` |
-| Ed25519 · raw public key | `3f157abe0687840216be3b2433baa86f01bc349fd208dfd090396dbb988555f3` |
+| Darkroom-9-v3.32-Firmware.zip | `65c943171e7d779ca2b2a318714fd5d752a3c11413a3be610f40bb12bbd8240a` |
+| M9-3_320.UPD | `f1503e273772f1d98ff1d985396ef472431f3e70ce2a92fd0c0dda0faef1b1e6` |
+| Darkroom-9-v3.32-Manuals.zip | `75b1a308f3b39083ba42192e69ba559bf68b94dad38ce05c39cdd625a1b9f41f` |
+| Ed25519 · raw public key | `28c0c8e45188f5ce34a236287315cfbeb42b923f080352dc7dc77400d18990ea` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
 </details>
 
 ## 설명서
 
-### v3.31 · 11개 언어 설명서
+### v3.32 · 11개 언어 설명서
 
 실제 카메라에서는 최신 정식 펌웨어와 해당 버전의 설명서를 사용하세요.
 
 | 언어 | 설치 및 사용 | 기능 비교 |
 |---|---|---|
-| English | [Download PDF](../Manuals/English/Darkroom-9-v3.31-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.31-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.31-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.31-Feature-Comparison-zh-CN.pdf) |
-| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.31-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.31-Feature-Comparison-zh-TW.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.31-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.31-Feature-Comparison-ja.pdf) |
-| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.31-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.31-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.31-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.31-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.31-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.31-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.31-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.31-Feature-Comparison-es.pdf) |
-| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.31-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.31-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.31-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.31-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.31-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.31-Feature-Comparison-pt-BR.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.32-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.32-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Feature-Comparison-zh-CN.pdf) |
+| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Feature-Comparison-zh-TW.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.32-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.32-Feature-Comparison-ja.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.32-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.32-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.32-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.32-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.32-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.32-Feature-Comparison-it.pdf) |
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.32-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.32-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.32-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.32-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.32-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.32-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.32-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.32-Feature-Comparison-pt-BR.pdf) |
 
-[↓ 설명서 22권 모두 다운로드 · v3.31 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Manuals.zip)
+[↓ 설명서 22권 모두 다운로드 · v3.32 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Manuals.zip)
 
 <a name="version-history"></a>
 
 ## 버전별 변경 사항
+
+### [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32)
+
+- v3.32에서는 M9이 사진을 카드에 저장하는 동안 확대하거나 화면을 이동해도 필름 효과가 유지됩니다.
+- 쓰기 표시등이 켜져 있는 동안에는 작은 미리보기를 확대하므로 세부가 흐릿해 보일 수 있습니다. 초점을 확인하려면 표시등이 꺼진 뒤 다른 사진으로 이동했다가 저장된 JPEG로 돌아와 다시 확대하세요.
+- 60종의 필름 모두에서 JPEG 및 DNG + JPEG 재생에 적용됩니다. DNG 단독 촬영이나 필름 효과를 끈 사진은 기존 방식으로 재생됩니다. 필름 설정과 저장되는 이미지는 달라지지 않습니다.
+
+개발자 Y.Zhang이 초대 컬러 Leica M9에서 v3.32을 실기 테스트했으며 모든 항목을 통과했습니다. Leica 정품 1.216에서 바로 업데이트할 수 있고 공식 1.216 파일로 복원할 수 있습니다.
 
 ### [Darkroom 9 v3.31](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.31)
 
@@ -234,7 +245,7 @@ M9-P 사용자가 실제 카메라에서 Darkroom 9 v3.30 업데이트에 성공
 
 **어떤 기종에서 사용할 수 있나요?**
 
-개발자 Y.Zhang이 초대 컬러 Leica M9에서 v3.31을 실기 테스트했으며 모든 항목을 통과했습니다. Leica 정품 1.216에서 바로 업데이트할 수 있고 공식 1.216 파일로 복원할 수 있습니다. M9-P 사용자가 실제 카메라에서 Darkroom 9 v3.30 업데이트에 성공했다고 알려 주셨습니다. M-E(Typ 220)에 Darkroom 9 펌웨어를 설치해 사용했다는 후기도 있습니다. M9-P와 M-E(Typ 220)는 M9과 하드웨어가 거의 같고 동일한 Leica 공식 펌웨어 파일 1.216을 사용합니다. 공통 플랫폼 시뮬레이터에서 업데이트, 부팅 및 복원 시험을 모두 통과했습니다. 실제 설치와 복원에는 실패 위험이 있습니다. M-E(Typ 240)는 이 평가에서 제외되며 M Monochrom은 지원하지 않습니다.
+개발자 Y.Zhang이 초대 컬러 Leica M9에서 v3.32을 실기 테스트했으며 모든 항목을 통과했습니다. Leica 정품 1.216에서 바로 업데이트할 수 있고 공식 1.216 파일로 복원할 수 있습니다. M9-P 사용자가 실제 카메라에서 Darkroom 9 v3.30 업데이트에 성공했다고 알려 주셨습니다. M-E(Typ 220)에 Darkroom 9 펌웨어를 설치해 사용했다는 후기도 있습니다. M9-P와 M-E(Typ 220)는 M9과 하드웨어가 거의 같고 동일한 Leica 공식 펌웨어 파일 1.216을 사용합니다. 공통 플랫폼 시뮬레이터에서 업데이트, 부팅 및 복원 시험을 모두 통과했습니다. 실제 설치와 복원에는 실패 위험이 있습니다. M-E(Typ 240)는 이 평가에서 제외되며 M Monochrom은 지원하지 않습니다.
 
 **무료로 사용할 수 있나요?**
 
@@ -242,7 +253,7 @@ M9-P 사용자가 실제 카메라에서 Darkroom 9 v3.30 업데이트에 성공
 
 **어떤 ZIP 파일을 받으면 되나요?**
 
-펌웨어 파일 [Darkroom-9-v3.31-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Firmware.zip)의 압축을 풀고 Start.html을 여세요. 업데이트 전에 순정 펌웨어 복원 절차가 포함된 설치 설명서를 읽어 주세요.
+펌웨어 파일 [Darkroom-9-v3.32-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Firmware.zip)의 압축을 풀고 Start.html을 여세요. 업데이트 전에 순정 펌웨어 복원 절차가 포함된 설치 설명서를 읽어 주세요.
 
 **촬영할 때마다 필름을 바꿀 수 있나요?**
 
@@ -260,7 +271,7 @@ Darkroom 9의 기반이 된 Leica M9 Pro Max v1.3을 개발한 [LiJianle](https:
 
 ## 주의 사항
 
-제가 보유한 라이카 M9에서 v3.31 설치와 순정 펌웨어 복원을 직접 테스트했습니다. 다른 모든 기기에서 똑같이 작동한다고 보장할 수는 없습니다.
+제가 보유한 라이카 M9에서 v3.32의 작동을 직접 확인했습니다. 다른 모든 기기에서 똑같이 작동한다고 보장할 수는 없습니다.
 
 설치 중 데이터가 손실되거나 카메라가 켜지지 않을 수 있습니다. 설치와 사용은 본인의 책임이며, 법이 허용하는 한도에서 개발자는 기기 손상이나 데이터 손실에 책임을 지지 않습니다.
 
