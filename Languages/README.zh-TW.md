@@ -122,10 +122,10 @@ Y.Zhang 已在初代彩色徠卡 M9 上完成 v3.31 實機測試，所有項目�
 |---|---|---|
 | Leica M9（初代彩色版） | 支援 · v3.31 | 已通過直接升級與還原測試 |
 | Leica M9-P | 已成功更新至 v3.30 | 使用者實機驗證 |
-| Leica M-E (Typ 220) | 已成功安裝並使用 | 小紅書使用者實機回報 |
+| Leica M-E (Typ 220) | 已成功安裝並使用 | 使用者實機回報 |
 | Leica M Monochrom | 不支援 | — |
 
-已有使用者在 M9-P 實機上成功更新至 Darkroom 9 v3.30。另有使用者在小紅書上回報，已在 M-E（Typ 220）上成功安裝並使用 Darkroom 9。M9-P 和 M-E（Typ 220）的硬體與 M9 幾乎相同，使用完全相同的徠卡官方 1.216 韌體檔。共用平台已在模擬器中通過升級、開機及還原測試。更新與還原仍有風險，請謹慎操作。此評估不適用於 M-E（Typ 240）。不支援 M Monochrom。
+已有使用者在 M9-P 實機上成功更新至 Darkroom 9 v3.30。另有使用者回報，已在 M-E（Typ 220）上成功安裝並使用 Darkroom 9。M9-P 和 M-E（Typ 220）的硬體與 M9 幾乎相同，使用完全相同的徠卡官方 1.216 韌體檔。共用平台已在模擬器中通過升級、開機及還原測試。更新與還原仍有風險，請謹慎操作。此評估不適用於 M-E（Typ 240）。不支援 M Monochrom。
 
 [徠卡官方 1.216 版本說明 (PDF)](https://leica-camera.com/sites/default/files/Improvments-Firmware-Updates-1_216_1022_en_0.pdf)
 

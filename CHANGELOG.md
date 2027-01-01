@@ -30,7 +30,7 @@ Y.Zhang tested v3.31 on an original colour Leica M9. All tests passed. You can u
 
 ### Installation and recovery
 
-An M9-P owner confirmed a successful update to Darkroom 9 v3.30. An M-E (Typ 220) owner reported on Xiaohongshu that they successfully installed and used Darkroom 9. The M9-P and M-E (Typ 220) share nearly all of the M9’s hardware and use the same Leica 1.216 firmware file. The shared platform passed upgrade, startup and restoration in the simulator. Installation and recovery carry risks. This assessment excludes the M-E (Typ 240). M Monochrom is unsupported.
+An M9-P owner confirmed a successful update to Darkroom 9 v3.30. An M-E (Typ 220) owner reported successfully installing and using Darkroom 9. The M9-P and M-E (Typ 220) share nearly all of the M9’s hardware and use the same Leica 1.216 firmware file. The shared platform passed upgrade, startup and restoration in the simulator. Installation and recovery carry risks. This assessment excludes the M-E (Typ 240). M Monochrom is unsupported.
 
 Use [the matching firmware ZIP](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Firmware.zip), [checksums](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-SHA256SUMS.txt) and [illustrated guides](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.31/Darkroom-9-v3.31-Manuals.zip). The update file is `M9-3_311.UPD`. If the file already installed has SHA-256 `bd414216d4a8e3ecd470574b0a72c9352ec22b066b02885ee17b870ab7fab109`, no further installation is needed.
 
