@@ -1,13 +1,13 @@
-# Darkroom 9 — Leica M9 Custom Firmware
+# Darkroom 9 — Custom Firmware for Leica M9, M9-P and M-E (Typ 220)
 
 **60 Film Simulations · Film Camera Mode · HDR JPEG · Kodak CCD**  
 Developed by Y.Zhang
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](Languages/README.zh-TW.md) · [日本語](Languages/README.ja.md) · [Deutsch](Languages/README.de.md) · [Français](Languages/README.fr.md) · [Italiano](Languages/README.it.md) · [Español](Languages/README.es.md) · [Русский](Languages/README.ru.md) · [한국어](Languages/README.ko.md) · [Português (Brasil)](Languages/README.pt-BR.md)
 
-**The best and most comprehensive third-party firmware for the Leica M9.**
+**The best and most comprehensive third-party firmware for Leica M9, M9-P and M-E (Typ 220).**
 
-Darkroom 9 is a free custom firmware for the Leica M9, featuring 60 individually tuned film simulations, virtual film rolls, HDR JPEG, a vintage date back and completely redesigned menus. All image processing takes place directly in the camera.
+Darkroom 9 is a free custom firmware for Leica M9, M9-P and M-E (Typ 220), featuring 60 individually tuned film simulations, virtual film rolls, HDR JPEG, a vintage date back and completely redesigned menus. All image processing takes place directly in the camera.
 
 **Free for personal, non-commercial use.**
 
@@ -19,9 +19,9 @@ For a camera, use the latest stable firmware and the manual that matches its ver
 
 ![v3.32 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.32/Darkroom-9-v3.32-Firmware.zip?label=v3.32%20downloads)
 
-v3.32 keeps the film look visible when you zoom in or pan during playback while the M9 is still saving a photo.
+v3.32 keeps the film look visible when you zoom in or pan during playback while the camera is still saving a photo.
 
-**Y.Zhang tested v3.32 on an original colour Leica M9. All tests passed. You can upgrade directly from Leica 1.216 and restore the camera using Leica’s official 1.216 file.**
+**All three models use the same firmware file.** Y.Zhang tested v3.32 on an original colour Leica M9. All tests passed. You can upgrade directly from Leica 1.216 and restore the camera using Leica’s official 1.216 file.
 
 The updater shows 3.320. After restarting, the firmware menu and photo metadata show 3.32.
 
@@ -29,7 +29,7 @@ The updater shows 3.320. After restarting, the firmware menu and photo metadata 
 
 ## What’s new in v3.32
 
-With a film selected, zooming in could show the unprocessed image until you zoomed out again. The M9 now uses the processed preview for that frame. With Kodak Tri-X 400, for example, the picture stays black and white as you move around it.
+With a film selected, zooming in could show the unprocessed image until you zoomed out again. The camera now uses the processed preview for that frame. With Kodak Tri-X 400, for example, the picture stays black and white as you move around it.
 
 <p align="center">
 <img width="300" alt="v3.31 · M9 simulator · Kodak Tri-X 400" src="docs/playback-v3.31-tri-x.png">
@@ -68,7 +68,7 @@ This fix applies to JPEG and DNG + JPEG playback across all 60 films. DNG-only p
 | Kodak Tri-X 400 | +35.9% |
 | RICOH GR Moriyama | +36.6% |
 
-Select a film or load a roll to start with Film AWB (F-AWB). Press SET and open WB at the top right to change modes. With film off, the M9 returns to its own white balance setting, normally AWB.
+Select a film or load a roll to start with Film AWB (F-AWB). Press SET and open WB at the top right to change modes. With film off, the camera returns to its own white balance setting, normally AWB.
 
 ### Manual lens registration
 
@@ -98,19 +98,19 @@ In M, Meter shows the exposure difference from −2 to +2 EV. Left means underex
 
 v3.32 · [Installation and use (PDF)](Manuals/English/Darkroom-9-v3.32-Installation-and-Use-en.pdf) · [Feature comparison (PDF)](Manuals/English/Darkroom-9-v3.32-Feature-Comparison-en.pdf)
 
-## v3.32 · 60 film simulations, straight out of the Leica M9
+## v3.32 · 60 film simulations for Leica M9, M9-P and M-E (Typ 220)
 
-The soft skin tones of Portra 400. The deep blacks and coarse grain of Tri-X 400. The unmistakable red halo of CineStill 800T. Darkroom 9 brings all three to the M9’s JPEGs, right out of the camera.
+The soft skin tones of Portra 400. The deep blacks and coarse grain of Tri-X 400. The unmistakable red halo of CineStill 800T. Darkroom 9 brings all three to your JPEGs, right out of the camera.
 
 **Each film has its own recipe.** Colour, contrast, white balance and HDR gain are tuned for each of the 60 profiles, from the colour in the shadows to the way highlights roll off. Grain size and intensity are calibrated separately.
 
 For the original 3200 K look under streetlights, choose Fixed film WB with CineStill 800T or Kodak VISION3 500T 5219. The red halo in 800T contrasts with the sharper edges in 5219. Film AWB adapts to the light instead.
 
-**Film roll mode.** Load 24 or 36 exposures. One recipe stays with the whole roll, with JPEG capture and no playback until the roll ends. Switch to 21:9 for a panorama mid-roll. After the last frame, the M9 unloads the roll automatically and you can see the full set.
+**Film roll mode.** Load 24 or 36 exposures. One recipe stays with the whole roll, with JPEG capture and no playback until the roll ends. Switch to 21:9 for a panorama mid-roll. After the last frame, the camera unloads the roll automatically and you can see the full set.
 
 **Vintage date back.** Stamp the date and optional time in 15 formats with a choice of 25 city labels. Switch it on or off for any shot, even mid-roll. Changing the label leaves the clock alone.
 
-**Redesigned menus.** Menu navigation has been redesigned from the ground up to make the M9 easier to use.
+**Redesigned menus.** Menu navigation has been redesigned from the ground up to make the camera easier to use.
 
 ## Features
 
@@ -135,10 +135,11 @@ Y.Zhang tested v3.32 on an original colour Leica M9. All tests passed. You can u
 
 | Camera | Firmware compatibility | Tested on camera |
 |---|---|---|
-| Leica M9 (original colour model) | Supported · v3.32 | Yes, including direct upgrade and restoration |
-| Leica M9-P | Successfully updated to v3.30 | Confirmed by an owner on their camera |
-| Leica M-E (Typ 220) | Installed and used successfully | Confirmed by an owner on their camera |
+| Leica M9 (original colour model) | Supported | Author tested v3.32, including direct upgrade and restoration |
+| Leica M9-P | Supported | Owner confirmed a successful update to v3.30 |
+| Leica M-E (Typ 220) | Supported | Owner confirmed successful installation and use |
 | Leica M Monochrom | Not supported | — |
+| Leica M-E (Typ 240) | Not supported | — |
 
 An M9-P owner confirmed a successful update to Darkroom 9 v3.30. An M-E (Typ 220) owner reported successfully installing and using Darkroom 9. The M9-P and M-E (Typ 220) share nearly all of the M9’s hardware and use the same Leica 1.216 firmware file. The shared platform passed upgrade, startup and restoration in the simulator. Installation and recovery carry risks. This assessment excludes the M-E (Typ 240). M Monochrom is unsupported.
 
@@ -170,9 +171,9 @@ Finish the roll and turn film off. Set Leica lens detection to Off. In Lens EXIF
 
 | v3.32 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.32-Firmware.zip | `65c943171e7d779ca2b2a318714fd5d752a3c11413a3be610f40bb12bbd8240a` |
+| Darkroom-9-v3.32-Firmware.zip | `fe9ff4591dbb7605bedf9ba7ac0adbc3f25aea05ff3bed48611010007afcb142` |
 | M9-3_320.UPD | `f1503e273772f1d98ff1d985396ef472431f3e70ce2a92fd0c0dda0faef1b1e6` |
-| Darkroom-9-v3.32-Manuals.zip | `75b1a308f3b39083ba42192e69ba559bf68b94dad38ce05c39cdd625a1b9f41f` |
+| Darkroom-9-v3.32-Manuals.zip | `5c84cf9d22bcaf93c2b8022c90f274ff61d3b57b673b5514a7f98a0ee9a1d0c5` |
 | Ed25519 · raw public key | `28c0c8e45188f5ce34a236287315cfbeb42b923f080352dc7dc77400d18990ea` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
@@ -206,7 +207,9 @@ For a camera, use the latest stable firmware and the manual that matches its ver
 
 ### [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32)
 
-- v3.32 keeps the film look visible when you zoom in or pan during playback while the M9 is still saving a photo.
+For Leica M9, M9-P and M-E (Typ 220) · All three models use the same firmware file.
+
+- v3.32 keeps the film look visible when you zoom in or pan during playback while the camera is still saving a photo.
 - While the card light is on, the smaller preview may look soft at high magnification. For fine detail, wait for the light to go out, switch to another photo and reopen the saved JPEG.
 - This fix applies to JPEG and DNG + JPEG playback across all 60 films. DNG-only playback and photos taken with film simulation off use the camera’s usual display. The saved files and film recipes are unchanged.
 

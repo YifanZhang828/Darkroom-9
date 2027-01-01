@@ -1,11 +1,11 @@
 # Darkroom 9
 
-**为徕卡 M9 开发的第三方固件**  
+**适用于徕卡 M9、M9-P 和 M-E（Typ 220）的第三方固件**  
 作者 Y.Zhang
 
 [English](README.md) · **简体中文** · [繁體中文](Languages/README.zh-TW.md) · [日本語](Languages/README.ja.md) · [Deutsch](Languages/README.de.md) · [Français](Languages/README.fr.md) · [Italiano](Languages/README.it.md) · [Español](Languages/README.es.md) · [Русский](Languages/README.ru.md) · [한국어](Languages/README.ko.md) · [Português (Brasil)](Languages/README.pt-BR.md)
 
-**这就是目前全网最好、功能最全面的徕卡 M9 第三方固件。**
+**这就是目前全网最好、功能最全面的徕卡 M9、M9-P 和 M-E（Typ 220） 第三方固件。**
 
 ## [↓ 推荐下载最新正式版](https://github.com/YifanZhang828/Darkroom-9/releases/latest)
 
@@ -17,7 +17,7 @@
 
 v3.32 修复了写卡期间放大回放时胶片效果消失的问题。
 
-**Y.Zhang 已在初代彩色徕卡 M9 上完成 v3.32 实机测试，全部通过。可从原厂 1.216 直接升级，也可使用徕卡官方 1.216 固件恢复。**
+**三款机型使用同一个固件文件。** Y.Zhang 已在初代彩色徕卡 M9 上完成 v3.32 实机测试，全部通过。可从原厂 1.216 直接升级，也可使用徕卡官方 1.216 固件恢复。
 
 升级提示显示 3.320。重启后，机身固件信息页和照片元数据显示 3.32。
 
@@ -94,9 +94,9 @@ M 档的 Meter（测光）显示与机身建议曝光的差值，范围为 ±2 E
 
 v3.32 · [安装使用手册 (PDF)](Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Installation-and-Use-zh-CN.pdf) · [功能对照手册 (PDF)](Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Feature-Comparison-zh-CN.pdf)
 
-## v3.32 · 徕卡 M9，60 款胶片直出
+## v3.32 · 徕卡 M9、M9-P 和 M-E（Typ 220），60 款胶片直出
 
-Portra 400 柔和的肤色，Tri-X 400 浓重的黑与粗颗粒，还有 CineStill 800T 标志性的红色光晕。现在，按下快门，M9 就能把这些效果直接写进 JPG。
+Portra 400 柔和的肤色，Tri-X 400 浓重的黑与粗颗粒，还有 CineStill 800T 标志性的红色光晕。现在，按下快门，相机就能把这些效果直接写进 JPG。
 
 **每款胶片都有独立配方。** 从暗部的颜色到高光的过渡，Darkroom 9 为 60 款胶片逐一调校了色彩、反差、白平衡和 HDR 增益。颗粒大小和强度分开调整。比如 Portra 400 用的是中等粒径、5 级强度，Tri-X 400 则用粗颗粒、9 级强度。
 
@@ -104,7 +104,7 @@ Portra 400 柔和的肤色，Tri-X 400 浓重的黑与粗颗粒，还有 CineSti
 
 **胶片机模式，装一卷拍到底。** 选好胶片，装上 24 张或 36 张的胶卷。整卷沿用同一套配方，只存 JPG。拍完不会自动回放，按 PLAY 也看不到照片。途中遇到适合拍宽幅的场景，随时切到 21:9。拍满后自动退卷，一次看完整卷。
 
-**复古日期后背。** 把老式胶片机的日期印字带回 M9。15 种格式、25 个城市的时区标记，日期之外还能印上时分。单张和整卷都能随时开关，切换时区标记不改变机身时间。
+**复古日期后背。** 把老式胶片机的日期印字带回相机。15 种格式、25 个城市的时区标记，日期之外还能印上时分。单张和整卷都能随时开关，切换时区标记不改变机身时间。
 
 **菜单与操作。** 重新设计了菜单交互逻辑，更方便易用。
 
@@ -131,10 +131,11 @@ Y.Zhang 已在初代彩色徕卡 M9 上完成 v3.32 实机测试，全部通过�
 
 | 相机型号 | 固件兼容性 | 实机测试 |
 |---|---|---|
-| Leica M9（初代彩色版） | 支持 · v3.32 | 已通过直升和恢复测试 |
-| Leica M9-P | 已成功升级至 v3.30 | 用户实机验证 |
-| Leica M-E (Typ 220) | 已成功安装并使用 | 用户实机反馈 |
+| Leica M9（初代彩色版） | 支持 | 作者实测 v3.32，直升和恢复均通过 |
+| Leica M9-P | 支持 | 用户实测成功升级至 v3.30 |
+| Leica M-E (Typ 220) | 支持 | 用户实测安装成功，正常使用 |
 | Leica M Monochrom | 不支持 | — |
+| Leica M-E (Typ 240) | 不支持 | — |
 
 已有用户在 M9-P 实机上成功升级至 Darkroom 9 v3.30。另有用户反馈，已在 M-E（Typ 220）上成功安装并使用 Darkroom 9。M9-P 和 M-E（Typ 220）与 M9 的硬件几乎相同，使用完全相同的徕卡官方 1.216 固件文件。共用平台在模拟器中的升级、启动和恢复测试均已通过。刷写和恢复存在风险，请谨慎操作。以上判断不适用于 M-E（Typ 240）。不支持 M Monochrom。
 
@@ -166,9 +167,9 @@ Y.Zhang 已在初代彩色徕卡 M9 上完成 v3.32 实机测试，全部通过�
 
 | v3.32 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.32-Firmware.zip | `65c943171e7d779ca2b2a318714fd5d752a3c11413a3be610f40bb12bbd8240a` |
+| Darkroom-9-v3.32-Firmware.zip | `fe9ff4591dbb7605bedf9ba7ac0adbc3f25aea05ff3bed48611010007afcb142` |
 | M9-3_320.UPD | `f1503e273772f1d98ff1d985396ef472431f3e70ce2a92fd0c0dda0faef1b1e6` |
-| Darkroom-9-v3.32-Manuals.zip | `75b1a308f3b39083ba42192e69ba559bf68b94dad38ce05c39cdd625a1b9f41f` |
+| Darkroom-9-v3.32-Manuals.zip | `5c84cf9d22bcaf93c2b8022c90f274ff61d3b57b673b5514a7f98a0ee9a1d0c5` |
 | Ed25519 · raw public key | `28c0c8e45188f5ce34a236287315cfbeb42b923f080352dc7dc77400d18990ea` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
@@ -201,6 +202,8 @@ Y.Zhang 已在初代彩色徕卡 M9 上完成 v3.32 实机测试，全部通过�
 ## 版本记录
 
 ### [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32)
+
+适用于徕卡 M9、M9-P 和 M-E（Typ 220） · 三款机型使用同一个固件文件。
 
 - v3.32 修复了写卡期间放大回放时胶片效果消失的问题。
 - 写卡灯亮着时，放大的是小尺寸预览，细节可能偏软。要检查对焦，等写卡灯熄灭，切到另一张再切回来，重新放大已保存的 JPEG。

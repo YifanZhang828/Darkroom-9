@@ -1,10 +1,10 @@
 # Darkroom 9
 
-**Firmware personalizado para la Leica M9** · Y.Zhang
+**Firmware personalizado para Leica M9, M9-P y M-E (Typ 220)** · Y.Zhang
 
 [English](../README.md) · [简体中文](../README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Русский](README.ru.md) · [한국어](README.ko.md) · [Português (Brasil)](README.pt-BR.md)
 
-**El mejor firmware alternativo para la Leica M9 y el más completo hasta la fecha.**
+**El mejor firmware alternativo para Leica M9, M9-P y M-E (Typ 220) y el más completo hasta la fecha.**
 
 ## [↓ Descarga recomendada · Última versión estable](https://github.com/YifanZhang828/Darkroom-9/releases/latest)
 
@@ -14,9 +14,9 @@ Para la cámara, descarga la última versión estable y el manual correspondient
 
 ![v3.32 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.32/Darkroom-9-v3.32-Firmware.zip?label=v3.32%20downloads)
 
-Con la v3.32, la simulación de película se mantiene al ampliar la foto y al desplazar la zona ampliada mientras la M9 escribe en la tarjeta.
+Con la v3.32, la simulación de película se mantiene al ampliar la foto y al desplazar la zona ampliada mientras la cámara escribe en la tarjeta.
 
-**Y.Zhang probó la v3.32 en una Leica M9 original en color. Todas las pruebas fueron satisfactorias. Se puede actualizar directamente desde Leica 1.216 y restaurar esa versión con el archivo oficial de Leica.**
+**Los tres modelos usan el mismo archivo de firmware.** Y.Zhang probó la v3.32 en una Leica M9 original en color. Todas las pruebas fueron satisfactorias. Se puede actualizar directamente desde Leica 1.216 y restaurar esa versión con el archivo oficial de Leica.
 
 El aviso de actualización muestra 3.320. Tras reiniciar, el menú del firmware y los metadatos de las fotos muestran 3.32.
 
@@ -24,7 +24,7 @@ El aviso de actualización muestra 3.320. Tras reiniciar, el menú del firmware 
 
 ## Novedades de la v3.32
 
-Antes, al ampliar una foto justo después de disparar, el efecto podía desaparecer hasta volver a la vista completa. Ahora la M9 utiliza la vista previa procesada de esa toma. Una foto con Kodak Tri-X 400 sigue en blanco y negro al recorrer la imagen ampliada.
+Antes, al ampliar una foto justo después de disparar, el efecto podía desaparecer hasta volver a la vista completa. Ahora la cámara utiliza la vista previa procesada de esa toma. Una foto con Kodak Tri-X 400 sigue en blanco y negro al recorrer la imagen ampliada.
 
 <p align="center">
 <img width="300" alt="v3.31 · Simulador M9 · Kodak Tri-X 400" src="../docs/playback-v3.31-tri-x.png">
@@ -63,7 +63,7 @@ La corrección se aplica a las 60 películas en JPEG y DNG + JPEG. La reproducci
 | Kodak Tri-X 400 | +35,9 % |
 | RICOH GR Moriyama | +36,6 % |
 
-Cada película o carrete nuevo empieza en AWB película (F-AWB). Pulsa SET y elige el balance de blancos arriba a la derecha. Al desactivar la película se recupera el ajuste de la M9, normalmente AWB.
+Cada película o carrete nuevo empieza en AWB película (F-AWB). Pulsa SET y elige el balance de blancos arriba a la derecha. Al desactivar la película se recupera el ajuste de la cámara, normalmente AWB.
 
 ### Registro manual de objetivos
 
@@ -93,9 +93,9 @@ En M, el exposímetro muestra la desviación hasta ±2 EV. A la izquierda indica
 
 v3.32 · [Instalación y uso (PDF)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.32-Installation-and-Use-es.pdf) · [Comparativa de funciones (PDF)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.32-Feature-Comparison-es.pdf)
 
-## v3.32 · 60 simulaciones de película directamente en la Leica M9
+## v3.32 · 60 simulaciones de película para Leica M9, M9-P y M-E (Typ 220)
 
-Los tonos de piel suaves de Portra 400, los negros profundos y el grano grueso de Tri-X 400, el inconfundible halo rojo de CineStill 800T. La M9 captura cada uno de estos estilos directamente en JPEG.
+Los tonos de piel suaves de Portra 400, los negros profundos y el grano grueso de Tri-X 400, el inconfundible halo rojo de CineStill 800T. La cámara captura cada uno de estos estilos directamente en JPEG.
 
 **Cada película tiene su propia receta.** Desde el color de las sombras hasta la transición a las altas luces, cada perfil cuenta con ajustes específicos de color, contraste, balance de blancos y ganancia HDR. El tamaño y la intensidad del grano se calibran por separado.
 
@@ -105,7 +105,7 @@ Para conservar el aspecto de 3200 K bajo las farolas, elige «WB fijo de pelícu
 
 **Respaldo fechador.** Imprime la fecha y, si quieres, la hora y los minutos. Elige entre 15 formatos y 25 ciudades. Actívalo incluso a mitad del carrete. La etiqueta de zona horaria no cambia el reloj.
 
-**Nuevos menús.** La navegación por los menús se ha rediseñado por completo para que la M9 sea más fácil de usar.
+**Nuevos menús.** La navegación por los menús se ha rediseñado por completo para que la cámara sea más fácil de usar.
 
 ## Funciones
 
@@ -123,10 +123,11 @@ Y.Zhang probó la v3.32 en una Leica M9 original en color. Todas las pruebas fue
 
 | Cámara | Compatibilidad del firmware | Pruebas en cámara |
 |---|---|---|
-| Leica M9 (modelo original en color) | Compatible · v3.32 | Actualización directa y restauración verificadas |
-| Leica M9-P | Actualización a v3.30 completada con éxito | Un usuario lo confirmó en su cámara |
-| Leica M-E (Typ 220) | Instalación y uso correctos | Confirmado por un usuario en su cámara |
+| Leica M9 (modelo original en color) | Compatible | El autor probó la actualización directa a v3.32 y la restauración |
+| Leica M9-P | Compatible | Un usuario confirmó la actualización a v3.30 |
+| Leica M-E (Typ 220) | Compatible | Un usuario confirmó la instalación y el funcionamiento |
 | Leica M Monochrom | No compatible | — |
+| Leica M-E (Typ 240) | No compatible | — |
 
 Un usuario confirmó que actualizó su M9-P a Darkroom 9 v3.30 con éxito. Otro usuario confirmó que pudo instalar y usar Darkroom 9 en su M-E (Typ 220). La M9-P y la M-E (Typ 220) tienen un hardware casi idéntico al de la M9 y usan exactamente el mismo archivo de firmware Leica 1.216. La actualización, el arranque y la restauración funcionaron en el simulador de la plataforma común. Existe riesgo de fallo al instalar o restaurar. Esta evaluación excluye la M-E (Typ 240). La M Monochrom no es compatible.
 
@@ -151,9 +152,9 @@ Termina el carrete, desactiva la simulación y la detección de objetivos de Lei
 
 | v3.32 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.32-Firmware.zip | `65c943171e7d779ca2b2a318714fd5d752a3c11413a3be610f40bb12bbd8240a` |
+| Darkroom-9-v3.32-Firmware.zip | `fe9ff4591dbb7605bedf9ba7ac0adbc3f25aea05ff3bed48611010007afcb142` |
 | M9-3_320.UPD | `f1503e273772f1d98ff1d985396ef472431f3e70ce2a92fd0c0dda0faef1b1e6` |
-| Darkroom-9-v3.32-Manuals.zip | `75b1a308f3b39083ba42192e69ba559bf68b94dad38ce05c39cdd625a1b9f41f` |
+| Darkroom-9-v3.32-Manuals.zip | `5c84cf9d22bcaf93c2b8022c90f274ff61d3b57b673b5514a7f98a0ee9a1d0c5` |
 | Ed25519 · raw public key | `28c0c8e45188f5ce34a236287315cfbeb42b923f080352dc7dc77400d18990ea` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
@@ -187,7 +188,9 @@ Para la cámara, descarga la última versión estable y el manual correspondient
 
 ### [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32)
 
-- Con la v3.32, la simulación de película se mantiene al ampliar la foto y al desplazar la zona ampliada mientras la M9 escribe en la tarjeta.
+Para Leica M9, M9-P y M-E (Typ 220) · Los tres modelos usan el mismo archivo de firmware.
+
+- Con la v3.32, la simulación de película se mantiene al ampliar la foto y al desplazar la zona ampliada mientras la cámara escribe en la tarjeta.
 - Mientras esté encendido el piloto de escritura, la vista previa pequeña puede verse borrosa al ampliarla. Para comprobar el enfoque, espera a que se apague, pasa a otra foto y vuelve al JPEG guardado.
 - La corrección se aplica a las 60 películas en JPEG y DNG + JPEG. La reproducción en DNG solo o con la simulación desactivada sigue igual. Los perfiles de película y las fotos guardadas no cambian.
 

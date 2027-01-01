@@ -1,10 +1,10 @@
 # Darkroom 9
 
-**為 Leica M9 設計的第三方韌體** · Y.Zhang
+**適用於 Leica M9、M9-P 和 M-E（Typ 220）的第三方韌體** · Y.Zhang
 
 [English](../README.md) · [简体中文](../README.zh-CN.md) · **繁體中文** · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Русский](README.ru.md) · [한국어](README.ko.md) · [Português (Brasil)](README.pt-BR.md)
 
-**這就是目前最出色、功能最完整的 Leica M9 第三方韌體。**
+**這就是目前最出色、功能最完整的 Leica M9、M9-P 和 M-E（Typ 220） 第三方韌體。**
 
 ## [↓ 建議下載最新正式版](https://github.com/YifanZhang828/Darkroom-9/releases/latest)
 
@@ -16,7 +16,7 @@
 
 v3.32 修正了相機寫入記憶卡時，放大檢視照片會讓底片效果消失的問題。
 
-**Y.Zhang 已在初代彩色徠卡 M9 上完成 v3.32 實機測試，所有項目均通過。可從原廠 1.216 直接升級，也可使用徠卡官方 1.216 韌體還原。**
+**三款機型使用同一個韌體檔。** Y.Zhang 已在初代彩色徠卡 M9 上完成 v3.32 實機測試，所有項目均通過。可從原廠 1.216 直接升級，也可使用徠卡官方 1.216 韌體還原。
 
 更新提示顯示 3.320。重新開機後，韌體資訊頁與照片的中繼資料會顯示 3.32。
 
@@ -93,9 +93,9 @@ M 模式的 Meter（測光）顯示與機身建議曝光的差值，範圍為 ±
 
 v3.32 · [安裝與使用手冊 (PDF)](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Installation-and-Use-zh-TW.pdf) · [功能對照手冊 (PDF)](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Feature-Comparison-zh-TW.pdf)
 
-## v3.32 · Leica M9，60 款底片機內直出
+## v3.32 · Leica M9、M9-P 和 M-E（Typ 220），60 款底片機內直出
 
-Portra 400 柔和的膚色、Tri-X 400 濃黑的影調與粗顆粒，還有 CineStill 800T 招牌的紅色光暈。按下快門，M9 直接將效果寫入 JPEG。
+Portra 400 柔和的膚色、Tri-X 400 濃黑的影調與粗顆粒，還有 CineStill 800T 招牌的紅色光暈。按下快門，相機直接將效果寫入 JPEG。
 
 **每款底片都有專屬配方。** 從暗部色彩到亮部層次，60 款底片逐一調校色彩、反差、白平衡與 HDR 增益，顆粒大小和強度也分開設定。
 
@@ -123,10 +123,11 @@ Y.Zhang 已在初代彩色徠卡 M9 上完成 v3.32 實機測試，所有項目�
 
 | 相機型號 | 韌體相容性 | 實機測試 |
 |---|---|---|
-| Leica M9（初代彩色版） | 支援 · v3.32 | 已通過直接升級與還原測試 |
-| Leica M9-P | 已成功更新至 v3.30 | 使用者實機驗證 |
-| Leica M-E (Typ 220) | 已成功安裝並使用 | 使用者實機回報 |
+| Leica M9（初代彩色版） | 支援 | 作者實測 v3.32，直接升級與還原均成功 |
+| Leica M9-P | 支援 | 使用者已成功升級至 v3.30 |
+| Leica M-E (Typ 220) | 支援 | 使用者已成功安裝並正常使用 |
 | Leica M Monochrom | 不支援 | — |
+| Leica M-E (Typ 240) | 不支援 | — |
 
 已有使用者在 M9-P 實機上成功更新至 Darkroom 9 v3.30。另有使用者回報，已在 M-E（Typ 220）上成功安裝並使用 Darkroom 9。M9-P 和 M-E（Typ 220）的硬體與 M9 幾乎相同，使用完全相同的徠卡官方 1.216 韌體檔。共用平台已在模擬器中通過升級、開機及還原測試。更新與還原仍有風險，請謹慎操作。此評估不適用於 M-E（Typ 240）。不支援 M Monochrom。
 
@@ -151,9 +152,9 @@ Y.Zhang 已在初代彩色徠卡 M9 上完成 v3.32 實機測試，所有項目�
 
 | v3.32 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.32-Firmware.zip | `65c943171e7d779ca2b2a318714fd5d752a3c11413a3be610f40bb12bbd8240a` |
+| Darkroom-9-v3.32-Firmware.zip | `fe9ff4591dbb7605bedf9ba7ac0adbc3f25aea05ff3bed48611010007afcb142` |
 | M9-3_320.UPD | `f1503e273772f1d98ff1d985396ef472431f3e70ce2a92fd0c0dda0faef1b1e6` |
-| Darkroom-9-v3.32-Manuals.zip | `75b1a308f3b39083ba42192e69ba559bf68b94dad38ce05c39cdd625a1b9f41f` |
+| Darkroom-9-v3.32-Manuals.zip | `5c84cf9d22bcaf93c2b8022c90f274ff61d3b57b673b5514a7f98a0ee9a1d0c5` |
 | Ed25519 · raw public key | `28c0c8e45188f5ce34a236287315cfbeb42b923f080352dc7dc77400d18990ea` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
@@ -186,6 +187,8 @@ Y.Zhang 已在初代彩色徠卡 M9 上完成 v3.32 實機測試，所有項目�
 ## 版本紀錄
 
 ### [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32)
+
+適用於 Leica M9、M9-P 和 M-E（Typ 220） · 三款機型使用同一個韌體檔。
 
 - v3.32 修正了相機寫入記憶卡時，放大檢視照片會讓底片效果消失的問題。
 - 寫入指示燈亮起時，放大的是小尺寸預覽，細節可能較模糊。若要確認對焦，請等指示燈熄滅，切到另一張再切回來，重新放大已儲存的 JPEG。

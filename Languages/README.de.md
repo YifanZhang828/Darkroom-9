@@ -1,10 +1,10 @@
 # Darkroom 9
 
-**Alternative Firmware für die Leica M9** · Y.Zhang
+**Alternative Firmware für Leica M9, M9-P und M-E (Typ 220)** · Y.Zhang
 
 [English](../README.md) · [简体中文](../README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **Deutsch** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Русский](README.ru.md) · [한국어](README.ko.md) · [Português (Brasil)](README.pt-BR.md)
 
-**Die beste und umfangreichste alternative Firmware, die es derzeit für die Leica M9 gibt.**
+**Die beste und umfangreichste alternative Firmware, die es derzeit für Leica M9, M9-P und M-E (Typ 220) gibt.**
 
 ## [↓ Empfohlen · Neueste stabile Version herunterladen](https://github.com/YifanZhang828/Darkroom-9/releases/latest)
 
@@ -14,9 +14,9 @@ Verwenden Sie an der Kamera die neueste stabile Firmware und das dazugehörige H
 
 ![v3.32 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.32/Darkroom-9-v3.32-Firmware.zip?label=v3.32%20downloads)
 
-Mit v3.32 bleibt die Filmsimulation beim Vergrößern und Verschieben des Bildausschnitts sichtbar, während die M9 noch speichert.
+Mit v3.32 bleibt die Filmsimulation beim Vergrößern und Verschieben des Bildausschnitts sichtbar, während die Kamera noch speichert.
 
-**Y.Zhang hat v3.32 an einer originalen Leica M9 mit Farbsensor getestet. Alle Tests waren erfolgreich. Ein direktes Update von Leica 1.216 und die Rückkehr mit der offiziellen Firmware 1.216 sind möglich.**
+**Alle drei Modelle verwenden dieselbe Firmwaredatei.** Y.Zhang hat v3.32 an einer originalen Leica M9 mit Farbsensor getestet. Alle Tests waren erfolgreich. Ein direktes Update von Leica 1.216 und die Rückkehr mit der offiziellen Firmware 1.216 sind möglich.
 
 Beim Update erscheint 3.320. Nach dem Neustart steht im Firmwaremenü und in den Metadaten der Fotos 3.32.
 
@@ -24,7 +24,7 @@ Beim Update erscheint 3.320. Nach dem Neustart steht im Firmwaremenü und in den
 
 ## Neu in v3.32
 
-Direkt nach der Aufnahme konnte beim Vergrößern das Bild ohne Filmsimulation erscheinen. Erst die Gesamtansicht zeigte wieder den gewählten Look. Die M9 verwendet jetzt die bearbeitete Vorschau der jeweiligen Aufnahme. Ein Bild mit Kodak Tri-X 400 bleibt auch im Ausschnitt schwarzweiß.
+Direkt nach der Aufnahme konnte beim Vergrößern das Bild ohne Filmsimulation erscheinen. Erst die Gesamtansicht zeigte wieder den gewählten Look. Die Kamera verwendet jetzt die bearbeitete Vorschau der jeweiligen Aufnahme. Ein Bild mit Kodak Tri-X 400 bleibt auch im Ausschnitt schwarzweiß.
 
 <p align="center">
 <img width="300" alt="v3.31 · M9-Simulator · Kodak Tri-X 400" src="../docs/playback-v3.31-tri-x.png">
@@ -63,7 +63,7 @@ Die Änderung gilt für alle 60 Filme bei JPEG und DNG + JPEG. Bei reinen DNG-Au
 | Kodak Tri-X 400 | +35,9 % |
 | RICOH GR Moriyama | +36,6 % |
 
-Jeder neue Film und jede neue Rolle beginnen mit Film-AWB (F-AWB). Drücken Sie SET und wählen Sie oben rechts den Weißabgleich. Ohne Film gilt die bisherige Einstellung der M9, standardmäßig AWB.
+Jeder neue Film und jede neue Rolle beginnen mit Film-AWB (F-AWB). Drücken Sie SET und wählen Sie oben rechts den Weißabgleich. Ohne Film gilt die bisherige Einstellung der Kamera, standardmäßig AWB.
 
 ### Objektivdaten manuell eintragen
 
@@ -93,9 +93,9 @@ In M zeigt die Messung die Abweichung bis ±2 EV an. Links bedeutet Unterbelicht
 
 v3.32 · [Installation und Bedienung (PDF)](../Manuals/Deutsch/Darkroom-9-v3.32-Installation-and-Use-de.pdf) · [Funktionsvergleich (PDF)](../Manuals/Deutsch/Darkroom-9-v3.32-Feature-Comparison-de.pdf)
 
-## v3.32 · 60 Filmsimulationen direkt aus der Leica M9
+## v3.32 · 60 Filmsimulationen für Leica M9, M9-P und M-E (Typ 220)
 
-Sanfte Hauttöne mit Portra 400, tiefes Schwarz und grobes Korn mit Tri-X 400 oder die roten Lichthöfe des CineStill 800T. Die M9 speichert den fertigen Look direkt im JPEG.
+Sanfte Hauttöne mit Portra 400, tiefes Schwarz und grobes Korn mit Tri-X 400 oder die roten Lichthöfe des CineStill 800T. Die Kamera speichert den fertigen Look direkt im JPEG.
 
 **Jeder Film hat seine eigene Abstimmung.** Farbe, Kontrast, Weißabgleich und HDR-Verstärkung sind für alle 60 Profile einzeln abgestimmt, bis hin zum Farbton der Schatten und zum Übergang in die Spitzlichter. Korngröße und Kornstärke sind getrennt kalibriert.
 
@@ -105,7 +105,7 @@ Für den gewohnten Farbton bei 3200 K unter Straßenlaternen wählen Sie bei Cin
 
 **Datumsrückwand.** Datum und auf Wunsch die Uhrzeit einbelichten. 15 Formate und 25 Städte zur Wahl. Auch mitten im Film ein- und ausschaltbar. Das Zeitzonenkürzel ändert die Kamerauhr nicht.
 
-**Neue Menüführung.** Die Menüführung wurde von Grund auf neu gestaltet und macht die Bedienung der M9 einfacher.
+**Neue Menüführung.** Die Menüführung wurde von Grund auf neu gestaltet und macht die Bedienung der Kamera einfacher.
 
 ## Funktionen
 
@@ -123,10 +123,11 @@ Y.Zhang hat v3.32 an einer originalen Leica M9 mit Farbsensor getestet. Alle Tes
 
 | Kamera | Firmware-Kompatibilität | Praxistest an der Kamera |
 |---|---|---|
-| Leica M9 (ursprüngliches Farbmodell) | Unterstützt · v3.32 | Direktes Update und Wiederherstellung erfolgreich getestet |
-| Leica M9-P | Update auf v3.30 erfolgreich | Von einem Nutzer an seiner Kamera bestätigt |
-| Leica M-E (Typ 220) | Erfolgreich installiert und genutzt | Von einem Nutzer an seiner Kamera bestätigt |
+| Leica M9 (ursprüngliches Farbmodell) | Unterstützt | Der Entwickler hat das direkte Update auf v3.32 und die Wiederherstellung getestet |
+| Leica M9-P | Unterstützt | Ein Nutzer hat das Update auf v3.30 bestätigt |
+| Leica M-E (Typ 220) | Unterstützt | Ein Nutzer hat Installation und Betrieb bestätigt |
 | Leica M Monochrom | Nicht unterstützt | — |
+| Leica M-E (Typ 240) | Nicht unterstützt | — |
 
 Ein Nutzer hat das erfolgreiche Update seiner M9-P auf Darkroom 9 v3.30 bestätigt. Ein Nutzer berichtete, dass er Darkroom 9 auf seiner M-E (Typ 220) erfolgreich installiert und verwendet hat. Die M9-P und die M-E (Typ 220) haben fast dieselbe Hardware wie die M9 und verwenden dieselbe Firmware-Datei von Leica für 1.216. Im Simulator der gemeinsamen Plattform waren Update, Start und Wiederherstellung erfolgreich. Installation und Wiederherstellung können fehlschlagen. Diese Einschätzung gilt nicht für die M-E (Typ 240). Die M Monochrom wird nicht unterstützt.
 
@@ -151,9 +152,9 @@ Film beenden, Simulation und Leica-Objektiverkennung ausschalten. Unter „Objek
 
 | v3.32 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.32-Firmware.zip | `65c943171e7d779ca2b2a318714fd5d752a3c11413a3be610f40bb12bbd8240a` |
+| Darkroom-9-v3.32-Firmware.zip | `fe9ff4591dbb7605bedf9ba7ac0adbc3f25aea05ff3bed48611010007afcb142` |
 | M9-3_320.UPD | `f1503e273772f1d98ff1d985396ef472431f3e70ce2a92fd0c0dda0faef1b1e6` |
-| Darkroom-9-v3.32-Manuals.zip | `75b1a308f3b39083ba42192e69ba559bf68b94dad38ce05c39cdd625a1b9f41f` |
+| Darkroom-9-v3.32-Manuals.zip | `5c84cf9d22bcaf93c2b8022c90f274ff61d3b57b673b5514a7f98a0ee9a1d0c5` |
 | Ed25519 · raw public key | `28c0c8e45188f5ce34a236287315cfbeb42b923f080352dc7dc77400d18990ea` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
@@ -187,7 +188,9 @@ Verwenden Sie an der Kamera die neueste stabile Firmware und das dazugehörige H
 
 ### [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32)
 
-- Mit v3.32 bleibt die Filmsimulation beim Vergrößern und Verschieben des Bildausschnitts sichtbar, während die M9 noch speichert.
+Für Leica M9, M9-P und M-E (Typ 220) · Alle drei Modelle verwenden dieselbe Firmwaredatei.
+
+- Mit v3.32 bleibt die Filmsimulation beim Vergrößern und Verschieben des Bildausschnitts sichtbar, während die Kamera noch speichert.
 - Solange die Schreibanzeige leuchtet, kann die kleine Vorschau bei starker Vergrößerung unscharf wirken. Zur Schärfekontrolle warten Sie, bis die Anzeige erlischt. Wechseln Sie dann zum nächsten Bild und zurück, um das gespeicherte JPEG zu vergrößern.
 - Die Änderung gilt für alle 60 Filme bei JPEG und DNG + JPEG. Bei reinen DNG-Aufnahmen oder ausgeschalteter Filmsimulation bleibt die Wiedergabe unverändert. Die Filmprofile und die gespeicherten Bilder bleiben gleich.
 

@@ -6,9 +6,15 @@
 
 ## [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32) · 1 January 2027
 
+### For Leica M9, M9-P and M-E (Typ 220)
+
+All three models use the same firmware file. The v3.32 documentation now covers all three models. The signed `M9-3_320.UPD` is unchanged. If you already have v3.32 installed, you can keep it.
+
+An M9-P owner confirmed the v3.30 update. An M-E (Typ 220) owner confirmed installation and use. M Monochrom and M-E (Typ 240) are unsupported.
+
 ### Film simulation during playback
 
-- With a film selected, zooming in could show the unprocessed image until you zoomed out again. The M9 now uses the processed preview for that frame. With Kodak Tri-X 400, for example, the picture stays black and white as you move around it.
+- With a film selected, zooming in could show the unprocessed image until you zoomed out again. The camera now uses the processed preview for that frame. With Kodak Tri-X 400, for example, the picture stays black and white as you move around it.
 - While the card light is on, the smaller preview may look soft at high magnification. For fine detail, wait for the light to go out, switch to another photo and reopen the saved JPEG.
 - This fix applies to JPEG and DNG + JPEG playback across all 60 films. DNG-only playback and photos taken with film simulation off use the camera’s usual display. The saved files and film recipes are unchanged.
 

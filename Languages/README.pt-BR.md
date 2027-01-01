@@ -1,6 +1,6 @@
 # Darkroom 9
 
-**Firmware personalizado para Leica M9** · Y.Zhang
+**Firmware personalizado para Leica M9, M9-P e M-E (Typ 220)** · Y.Zhang
 
 [English](../README.md) · [简体中文](../README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Русский](README.ru.md) · [한국어](README.ko.md) · **Português (Brasil)**
 
@@ -16,17 +16,17 @@ Para a câmera, baixe a versão estável mais recente e o manual correspondente.
 
 Gratuito para uso pessoal e não comercial.
 
-## 60 simulações de filme direto na Leica M9
+## 60 simulações de filme para Leica M9, M9-P e M-E (Typ 220)
 
-Na v3.32, o efeito do filme continua visível ao ampliar a foto e mover a área ampliada enquanto a M9 grava no cartão.
+Na v3.32, o efeito do filme continua visível ao ampliar a foto e mover a área ampliada enquanto a câmera grava no cartão.
 
-**Y.Zhang testou a v3.32 em uma Leica M9 colorida original. Todos os testes passaram. Você pode atualizar diretamente da versão Leica 1.216 e voltar a ela com o arquivo oficial da Leica.**
+**Os três modelos usam o mesmo arquivo de firmware.** Y.Zhang testou a v3.32 em uma Leica M9 colorida original. Todos os testes passaram. Você pode atualizar diretamente da versão Leica 1.216 e voltar a ela com o arquivo oficial da Leica.
 
 A tela de atualização mostra 3.320. Depois de reiniciar, o menu do firmware e os metadados das fotos mostram 3.32.
 
 ## Novidades da v3.32
 
-Antes, ao ampliar uma foto logo após o disparo, o efeito podia desaparecer até a volta à imagem inteira. Agora a M9 usa a prévia processada daquela foto. Uma imagem feita com Kodak Tri-X 400 continua em preto e branco mesmo ao mover a área ampliada.
+Antes, ao ampliar uma foto logo após o disparo, o efeito podia desaparecer até a volta à imagem inteira. Agora a câmera usa a prévia processada daquela foto. Uma imagem feita com Kodak Tri-X 400 continua em preto e branco mesmo ao mover a área ampliada.
 
 <p align="center">
 <img width="300" alt="v3.31 · Simulador da M9 · Kodak Tri-X 400" src="../docs/playback-v3.31-tri-x.png">
@@ -65,7 +65,7 @@ A correção vale para os 60 filmes em JPEG e DNG + JPEG. A reprodução em DNG 
 | Kodak Tri-X 400 | +35,9% |
 | RICOH GR Moriyama | +36,6% |
 
-Ao trocar de filme ou carregar um rolo, a câmera começa com AWB de filme (F-AWB). Pressione SET e escolha o balanço de branco no canto superior direito. Sem filme, vale o ajuste da M9, normalmente AWB.
+Ao trocar de filme ou carregar um rolo, a câmera começa com AWB de filme (F-AWB). Pressione SET e escolha o balanço de branco no canto superior direito. Sem filme, vale o ajuste da câmera, normalmente AWB.
 
 ### Cadastro manual de lente
 
@@ -97,7 +97,7 @@ v3.32 · [Instalação e uso (PDF)](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Dar
 
 ### v3.32 · Versão estável atual
 
-Os tons de pele suaves do Portra 400, os pretos densos e o grão forte do Tri-X 400, o halo vermelho do CineStill 800T. A M9 já grava esses efeitos no JPEG.
+Os tons de pele suaves do Portra 400, os pretos densos e o grão forte do Tri-X 400, o halo vermelho do CineStill 800T. A câmera já grava esses efeitos no JPEG.
 
 **Cada filme tem sua receita.** Ajustei a cor, o contraste, o balanço de branco e o ganho HDR de cada um dos 60 perfis, das sombras à transição nas altas luzes. O tamanho e a intensidade do grão foram calibrados separadamente.
 
@@ -132,10 +132,11 @@ Y.Zhang testou a v3.32 em uma Leica M9 colorida original. Todos os testes passar
 
 | Câmera | Compatibilidade do firmware | Teste em câmera |
 |---|---|---|
-| Leica M9 colorida original | Compatível · v3.32 | Atualização direta e restauração confirmadas |
-| Leica M9-P | Atualização para a v3.30 concluída com sucesso | Confirmada por um usuário na própria câmera |
-| Leica M-E (Typ 220) | Instalação e uso bem-sucedidos | Confirmação de um usuário na própria câmera |
+| Leica M9 colorida original | Compatível | O autor testou a atualização direta para a v3.32 e a restauração |
+| Leica M9-P | Compatível | Um usuário confirmou a atualização para a v3.30 |
+| Leica M-E (Typ 220) | Compatível | Um usuário confirmou a instalação e o funcionamento |
 | Leica M Monochrom | Incompatível | — |
+| Leica M-E (Typ 240) | Incompatível | — |
 
 Um usuário confirmou que atualizou sua M9-P para o Darkroom 9 v3.30 com sucesso. Outro usuário relatou que conseguiu instalar e usar o Darkroom 9 na sua M-E (Typ 220). A M9-P e a M-E (Typ 220) têm hardware quase idêntico ao da M9 e usam exatamente o mesmo arquivo de firmware Leica 1.216. A atualização, a inicialização e a restauração funcionaram no simulador da plataforma comum. A instalação e a restauração podem falhar. Esta avaliação não inclui a M-E (Typ 240). A M Monochrom não é compatível.
 
@@ -167,9 +168,9 @@ Termine o rolo e desative a simulação e a detecção de lente da Leica. Em “
 
 | v3.32 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.32-Firmware.zip | `65c943171e7d779ca2b2a318714fd5d752a3c11413a3be610f40bb12bbd8240a` |
+| Darkroom-9-v3.32-Firmware.zip | `fe9ff4591dbb7605bedf9ba7ac0adbc3f25aea05ff3bed48611010007afcb142` |
 | M9-3_320.UPD | `f1503e273772f1d98ff1d985396ef472431f3e70ce2a92fd0c0dda0faef1b1e6` |
-| Darkroom-9-v3.32-Manuals.zip | `75b1a308f3b39083ba42192e69ba559bf68b94dad38ce05c39cdd625a1b9f41f` |
+| Darkroom-9-v3.32-Manuals.zip | `5c84cf9d22bcaf93c2b8022c90f274ff61d3b57b673b5514a7f98a0ee9a1d0c5` |
 | Ed25519 · raw public key | `28c0c8e45188f5ce34a236287315cfbeb42b923f080352dc7dc77400d18990ea` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
@@ -203,7 +204,9 @@ Para a câmera, baixe a versão estável mais recente e o manual correspondente.
 
 ### [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32)
 
-- Na v3.32, o efeito do filme continua visível ao ampliar a foto e mover a área ampliada enquanto a M9 grava no cartão.
+Para Leica M9, M9-P e M-E (Typ 220) · Os três modelos usam o mesmo arquivo de firmware.
+
+- Na v3.32, o efeito do filme continua visível ao ampliar a foto e mover a área ampliada enquanto a câmera grava no cartão.
 - Enquanto a luz de gravação estiver acesa, a prévia pequena pode parecer pouco nítida ao ampliar. Para conferir o foco, espere a luz apagar, passe para outra foto e volte ao JPEG salvo.
 - A correção vale para os 60 filmes em JPEG e DNG + JPEG. A reprodução em DNG puro ou com a simulação desligada continua igual. Os perfis de filme e as imagens salvas não mudam.
 
