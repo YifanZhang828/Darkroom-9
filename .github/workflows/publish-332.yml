@@ -1,0 +1,38 @@
+name: Attach the verified Darkroom 9 v3.32 archives
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  attach:
+    if: github.repository == 'YifanZhang828/Darkroom-9' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check the release draft and upload the three verified assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          draft="repos/$GH_REPO/releases/506086682"
+          gh api "$draft" > draft.json
+          jq -e '.draft and .tag_name == "v3.32" and (.prerelease == false)' draft.json
+          fetch() {
+            local path=$1 checksum=$2 name
+            name=$(basename "$path")
+            curl --fail --silent --show-error --location --retry 4 "https://raw.githubusercontent.com/$GH_REPO/$GITHUB_SHA/$path" -o "$name"
+            echo "$checksum  $name" | sha256sum --check -
+          }
+          fetch "Firmware/Darkroom-9-v3.32-Firmware.zip" "65c943171e7d779ca2b2a318714fd5d752a3c11413a3be610f40bb12bbd8240a"
+          fetch "Manuals/Darkroom-9-v3.32-Manuals.zip" "75b1a308f3b39083ba42192e69ba559bf68b94dad38ce05c39cdd625a1b9f41f"
+          fetch "Firmware/Darkroom-9-v3.32-SHA256SUMS.txt" "8f1b1a130aeda8f515ac00e8dd3d8634f1b8487a51433fcf39a3d40049ce97ed"
+          sha256sum --check Darkroom-9-v3.32-SHA256SUMS.txt
+          for file in Darkroom-9-v3.32-{Firmware.zip,Manuals.zip,SHA256SUMS.txt}; do
+            digest="sha256:$(sha256sum "$file" | cut -d' ' -f1)"
+            if ! jq -e --arg n "$file" '.assets | any(.name == $n)' draft.json > /dev/null; then
+              gh release upload v3.32 "$file"
+            fi
+            gh api "$draft" | jq -e --arg n "$file" --arg d "$digest" '.draft and .tag_name == "v3.32" and (.assets | any(.name == $n and .state == "uploaded" and .digest == $d))'
+          done
