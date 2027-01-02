@@ -4,6 +4,20 @@
 
 [English](https://yifanzhang828.github.io/Darkroom-9/#versions) · [简体中文](https://yifanzhang828.github.io/Darkroom-9/zh-CN.html#versions) · [繁體中文](https://yifanzhang828.github.io/Darkroom-9/zh-TW.html#versions) · [日本語](https://yifanzhang828.github.io/Darkroom-9/ja.html#versions) · [Deutsch](https://yifanzhang828.github.io/Darkroom-9/de.html#versions) · [Français](https://yifanzhang828.github.io/Darkroom-9/fr.html#versions) · [Italiano](https://yifanzhang828.github.io/Darkroom-9/it.html#versions) · [Español](https://yifanzhang828.github.io/Darkroom-9/es.html#versions) · [Русский](https://yifanzhang828.github.io/Darkroom-9/ru.html#versions) · [한국어](https://yifanzhang828.github.io/Darkroom-9/ko.html#versions) · [Português (Brasil)](https://yifanzhang828.github.io/Darkroom-9/pt-BR.html#versions)
 
+## [v3.41](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.41) · Date imprint
+
+In Date back, choose '26 12 27 at the end of the format list for a larger two-digit year, month and day without time or zone. All 15 earlier formats remain available. A narrower glow leaves more detail between the digits. The fix also removes the orange band that could appear behind long dates.
+
+**Tested on a Leica M9**
+
+M9-3_410.UPD
+
+v3.41 · 日期后背
+
+在日期后背的格式列表末尾选择 '26 12 27，以大号数字显示两位年份、月份和日期，不印时间和时区。原有 15 种格式全部保留。 收窄数字周围的光晕，保留笔画间的背景细节，修复长日期背后可能出现的橙色横条。
+
+**徕卡 M9 实机测试通过**
+
 ## [Darkroom 9 v3.40](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.40)
 
 ### v3.40 · Three shooting modes
