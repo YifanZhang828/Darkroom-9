@@ -6,30 +6,30 @@
 
 **El mejor firmware alternativo para Leica M9, M9-P y M-E (Typ 220) y el más completo hasta la fecha.**
 
-## v3.41 · Impresión de fecha
+## v3.42 · Impresión de fecha
 
-Al final de la lista, elige '26 12 27 para imprimir año, mes y día en grande, con dos cifras cada uno, sin hora ni zona horaria. Se mantienen los 15 formatos anteriores. Se ha reducido el halo de las cifras y eliminado la franja naranja que podía aparecer detrás de las fechas largas.
+Las cifras vuelven a tener el halo de Lite V1.10. Se mantiene la corrección de la franja naranja en las fechas largas. Al final de la lista, elige '26 12 27 para imprimir año, mes y día en grande, con dos cifras cada uno, sin hora ni zona horaria. Se mantienen los 15 formatos anteriores.
 
-**Probado en una Leica M9**
+**Probado en el simulador de la M9**
 
 
 ## [↓ Descarga recomendada · Última versión estable](https://github.com/YifanZhang828/Darkroom-9/releases/latest)
 
 Para la cámara, descarga la última versión estable y el manual correspondiente. · [Sitio del proyecto](https://yifanzhang828.github.io/Darkroom-9/es.html)
 
-**[↓ Descargar firmware v3.41](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.41/Darkroom-9-v3.41-Firmware.zip)** · [Verificación de archivos](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.41/Darkroom-9-v3.41-SHA256SUMS.txt) · [Todos los manuales (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.41/Darkroom-9-v3.41-Manuals.zip)
+**[↓ Descargar firmware v3.42](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.42/Darkroom-9-v3.42-Firmware.zip)** · [Verificación de archivos](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.42/Darkroom-9-v3.42-SHA256SUMS.txt) · [Todos los manuales (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.42/Darkroom-9-v3.42-Manuals.zip)
 
-![v3.41 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.41/Darkroom-9-v3.41-Firmware.zip?label=v3.41%20downloads)
+![v3.42 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.42/Darkroom-9-v3.42-Firmware.zip?label=v3.42%20downloads)
 
-v3.41 · Tres modos de cámara · S / DR9　 C / M9　 Temporizador / M9-D
+v3.42 · Tres modos de cámara · S / DR9　 C / M9　 Temporizador / M9-D
 
 **Los tres modelos usan el mismo archivo de firmware.** Y.Zhang probó la v3.41 en una Leica M9 original en color. Todas las pruebas fueron satisfactorias. Se puede actualizar directamente desde Leica 1.216 y restaurar esa versión con el archivo oficial de Leica.
 
-El aviso de actualización muestra 3.410. Tras reiniciar, el menú del firmware y los metadatos de las fotos muestran 3.41.
+El aviso de actualización muestra 3.420. Tras reiniciar, el menú del firmware y los metadatos de las fotos muestran 3.42.
 
 ### [Manuales](#manuales) · [Historial de versiones](#version-history)
 
-## v3.41 · Tres modos de cámara
+## v3.42 · Tres modos de cámara
 
 Selecciona el modo con el interruptor principal. Suelta el disparador y espera a que se apague la luz de escritura antes de cambiar.
 
@@ -113,9 +113,9 @@ Abre Check-Photo.html en la carpeta extraída para comparar el JPEG y el DNG ori
 **INFO · Meter / EV**  
 En M, el exposímetro muestra la desviación hasta ±2 EV. A la izquierda indica subexposición, en el centro coincide con la medición y a la derecha indica sobreexposición. «--» significa que no hay una lectura válida. En A se muestra la compensación de exposición.
 
-v3.41 · [Instalación y uso (PDF)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.41-Installation-and-Use-es.pdf) · [Comparativa de funciones (PDF)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.41-Feature-Comparison-es.pdf)
+v3.42 · [Instalación y uso (PDF)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.42-Installation-and-Use-es.pdf) · [Comparativa de funciones (PDF)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.42-Feature-Comparison-es.pdf)
 
-## v3.41 · 60 simulaciones de película para Leica M9, M9-P y M-E (Typ 220)
+## v3.42 · 60 simulaciones de película para Leica M9, M9-P y M-E (Typ 220)
 
 Los tonos de piel suaves de Portra 400, los negros profundos y el grano grueso de Tri-X 400, el inconfundible halo rojo de CineStill 800T. La cámara captura cada uno de estos estilos directamente en JPEG.
 
@@ -157,56 +157,62 @@ Un usuario confirmó que actualizó su M9-P a Darkroom 9 v3.30 con éxito. Otro 
 
 Lee la comparativa, descomprime el ZIP, guarda una copia de tus fotos y carga la batería por completo. Sigue el manual para instalar el firmware o restaurar el de Leica.
 
-Verifica M9-3_410.UPD con una copia de confianza de Start.html en el ordenador y luego en la tarjeta. Si falla, detente. Expulsa la tarjeta de forma segura. Si el archivo M9-3_410.UPD que instalaste ya coincide con el SHA-256 de abajo, no hace falta volver a instalarlo.
+Verifica M9-3_420.UPD con una copia de confianza de Start.html en el ordenador y luego en la tarjeta. Si falla, detente. Expulsa la tarjeta de forma segura. Si el archivo M9-3_420.UPD que instalaste ya coincide con el SHA-256 de abajo, no hace falta volver a instalarlo.
 
 ### Volver a Leica 1.216
 
 Termina el carrete, desactiva la simulación y la detección de objetivos de Leica. En «EXIF objetivo», desactiva la escritura y borra la marca, la apertura y los cuatro caracteres. Selecciona 50 mm, guarda con SET, cambia al inglés y apaga la cámara.
 
-[Firmware oficial Leica 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [Instalación y uso (PDF · 12)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.41-Installation-and-Use-es.pdf)
+[Firmware oficial Leica 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [Instalación y uso (PDF · 12)](../Manuals/Espan%CC%83ol/Darkroom-9-v3.42-Installation-and-Use-es.pdf)
 
 **Haz una copia de las fotos y carga la batería por completo. Interrumpir la actualización puede causar pérdida de datos o impedir que la cámara se encienda.**
 
 <details>
 <summary>Verificación de archivos · SHA-256</summary>
 
-[Darkroom-9-v3.41-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.41/Darkroom-9-v3.41-SHA256SUMS.txt)
+[Darkroom-9-v3.42-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.42/Darkroom-9-v3.42-SHA256SUMS.txt)
 
-| v3.41 | SHA-256 |
+| v3.42 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.41-Firmware.zip | `2e76c00ec1906b66991912af8ca5366a9f96f08616972cca849c3d79d2060b0b` |
-| M9-3_410.UPD | `358f39883aa359040d62942741db6cbdf1601a2a672ac8ffbf7bca25233f47c8` |
-| Darkroom-9-v3.41-Manuals.zip | `9df01e23322bdebbf6279f0b4cbf08627be856a1dd91dad1f18605ed25b205de` |
-| Ed25519 · raw public key | `0ec3408c23435e2ef40f23317c628a55c7711871dc5180ce6d4df9dcc105c613` |
+| Darkroom-9-v3.42-Firmware.zip | `ab4e5b2eb14224034d00ff78d8b448ef5634ad3f0159829cec0e17a5b4ad2c69` |
+| M9-3_420.UPD | `703213b497b5f32fafb43b31a8e18b45665cc40bda7e9e286b93517e329114fa` |
+| Darkroom-9-v3.42-Manuals.zip | `59304496a7f0b90f91d980fe93ec1144a23e95b77b9faf547d6baaa50679a4bc` |
+| Ed25519 · raw public key | `aeb1e9e12638e96f152d8421cdc3fae72a07feb1cc1033bf41a3134c0fa61697` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
 </details>
 
 ## Manuales
 
-### v3.41 · Manuales en 11 idiomas
+### v3.42 · Manuales en 11 idiomas
 
 Para la cámara, descarga la última versión estable y el manual correspondiente.
 
 | Idioma | Instalación | Comparativa |
 |---|---|---|
-| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.41-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.41-Feature-Comparison-es.pdf) |
-| English | [Download PDF](../Manuals/English/Darkroom-9-v3.41-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.41-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.41-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.41-Feature-Comparison-zh-CN.pdf) |
-| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.41-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.41-Feature-Comparison-zh-TW.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.41-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.41-Feature-Comparison-ja.pdf) |
-| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.41-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.41-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.41-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.41-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.41-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.41-Feature-Comparison-it.pdf) |
-| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.41-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.41-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.41-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.41-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.41-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.41-Feature-Comparison-pt-BR.pdf) |
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.42-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.42-Feature-Comparison-es.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.42-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.42-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.42-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.42-Feature-Comparison-zh-CN.pdf) |
+| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.42-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.42-Feature-Comparison-zh-TW.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.42-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.42-Feature-Comparison-ja.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.42-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.42-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.42-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.42-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.42-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.42-Feature-Comparison-it.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.42-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.42-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.42-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.42-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.42-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.42-Feature-Comparison-pt-BR.pdf) |
 
-[↓ Descargar los 22 manuales · v3.41 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.41/Darkroom-9-v3.41-Manuals.zip)
+[↓ Descargar los 22 manuales · v3.42 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.42/Darkroom-9-v3.42-Manuals.zip)
 
 <a name="version-history"></a>
 
 ## Historial de versiones
+
+### [Darkroom 9 v3.42](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.42) · Impresión de fecha
+
+Las cifras vuelven a tener el halo de Lite V1.10. Se mantiene la corrección de la franja naranja en las fechas largas. Al final de la lista, elige '26 12 27 para imprimir año, mes y día en grande, con dos cifras cada uno, sin hora ni zona horaria. Se mantienen los 15 formatos anteriores.
+
+Probado en el simulador de la M9
 
 ### [Darkroom 9 v3.41](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.41) · Impresión de fecha
 

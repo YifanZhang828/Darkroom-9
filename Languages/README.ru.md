@@ -6,30 +6,30 @@
 
 **Лучшая и самая функциональная альтернативная прошивка для Leica M9, M9-P и M-E (Typ 220) на сегодня.**
 
-## v3.41 · Впечатывание даты
+## v3.42 · Впечатывание даты
 
-Выберите '26 12 27 в конце списка форматов. Год, месяц и день печатаются крупно, по две цифры, без времени и часового пояса. Все 15 прежних форматов сохранены. Свечение вокруг цифр стало слабее. Устранена оранжевая полоса, которая могла появляться за длинной датой.
+Свечение цифр теперь такое же, как в Lite V1.10. Исправление оранжевой полосы под длинной датой сохранено. Выберите '26 12 27 в конце списка форматов. Год, месяц и день печатаются крупно, по две цифры, без времени и часового пояса. Все 15 прежних форматов сохранены.
 
-**Проверено на Leica M9**
+**Проверено на симуляторе M9**
 
 
 ## [↓ Рекомендуем скачать последнюю стабильную версию](https://github.com/YifanZhang828/Darkroom-9/releases/latest)
 
 Для камеры используйте последнюю стабильную прошивку и соответствующее руководство. · [Сайт проекта](https://yifanzhang828.github.io/Darkroom-9/ru.html)
 
-**[↓ Скачать прошивку v3.41](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.41/Darkroom-9-v3.41-Firmware.zip)** · [Проверка файлов](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.41/Darkroom-9-v3.41-SHA256SUMS.txt) · [Все руководства (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.41/Darkroom-9-v3.41-Manuals.zip)
+**[↓ Скачать прошивку v3.42](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.42/Darkroom-9-v3.42-Firmware.zip)** · [Проверка файлов](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.42/Darkroom-9-v3.42-SHA256SUMS.txt) · [Все руководства (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.42/Darkroom-9-v3.42-Manuals.zip)
 
-![v3.41 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.41/Darkroom-9-v3.41-Firmware.zip?label=v3.41%20downloads)
+![v3.42 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.42/Darkroom-9-v3.42-Firmware.zip?label=v3.42%20downloads)
 
-v3.41 · Три режима камеры · S / DR9　 C / M9　 Таймер / M9-D
+v3.42 · Три режима камеры · S / DR9　 C / M9　 Таймер / M9-D
 
 **Для всех трёх моделей используется один файл прошивки.** Y.Zhang проверил v3.41 на оригинальной цветной Leica M9. Все испытания прошли успешно. Можно обновиться сразу с версии Leica 1.216 и вернуться к ней с помощью официального файла Leica.
 
-При обновлении отображается 3.410. После перезапуска в меню прошивки и метаданных снимков указано 3.41.
+При обновлении отображается 3.420. После перезапуска в меню прошивки и метаданных снимков указано 3.42.
 
 ### [Руководства](#руководства) · [История версий](#version-history)
 
-## v3.41 · Три режима камеры
+## v3.42 · Три режима камеры
 
 Режим выбирается выключателем питания. Перед переключением отпустите кнопку спуска и дождитесь, пока погаснет индикатор записи.
 
@@ -113,9 +113,9 @@ v3.41 · Три режима камеры · S / DR9　 C / M9　 Таймер /
 **INFO · Meter / EV**  
 В режиме M шкала показывает отклонение до ±2 EV. Слева — недодержка, по центру — соответствие замеру, справа — передержка. «--» означает, что достоверных данных нет. В режиме A шкала показывает экспокоррекцию.
 
-v3.41 · [Установка и использование (PDF)](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.41-Installation-and-Use-ru.pdf) · [Сравнение функций (PDF)](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.41-Feature-Comparison-ru.pdf)
+v3.42 · [Установка и использование (PDF)](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.42-Installation-and-Use-ru.pdf) · [Сравнение функций (PDF)](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.42-Feature-Comparison-ru.pdf)
 
-## v3.41 · 60 профилей плёнки для Leica M9, M9-P и M-E (Typ 220)
+## v3.42 · 60 профилей плёнки для Leica M9, M9-P и M-E (Typ 220)
 
 Мягкие оттенки кожи Portra 400, глубокий чёрный и крупное зерно Tri-X 400, узнаваемый красный ореол CineStill 800T. Камера передаёт характер каждой плёнки сразу в JPEG.
 
@@ -157,56 +157,62 @@ Y.Zhang проверил v3.41 на оригинальной цветной Leic
 
 Прочтите сравнение функций, распакуйте ZIP, сохраните копию снимков и полностью зарядите аккумулятор. В руководстве описаны установка и возврат к прошивке Leica.
 
-Проверьте M9-3_410.UPD в надёжной копии Start.html сначала на компьютере, затем на карте. В случае ошибки остановитесь. Безопасно извлеките карту. Если SHA-256 уже установленного файла M9-3_410.UPD совпадает со значением ниже, повторная установка не требуется.
+Проверьте M9-3_420.UPD в надёжной копии Start.html сначала на компьютере, затем на карте. В случае ошибки остановитесь. Безопасно извлеките карту. Если SHA-256 уже установленного файла M9-3_420.UPD совпадает со значением ниже, повторная установка не требуется.
 
 ### Возврат к Leica 1.216
 
 Закончите плёнку, выключите имитацию и распознавание объектива Leica. В «EXIF объектива» отключите запись, удалите марку, светосилу и все четыре символа. Задайте 50 мм, сохраните кнопкой SET, выберите английский язык и выключите камеру.
 
-[Официальная прошивка Leica 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [Установка и использование (PDF · 12)](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.41-Installation-and-Use-ru.pdf)
+[Официальная прошивка Leica 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [Установка и использование (PDF · 12)](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.42-Installation-and-Use-ru.pdf)
 
 **Скопируйте фотографии и полностью зарядите аккумулятор. Прерывание обновления грозит потерей данных или отказом камеры при включении.**
 
 <details>
 <summary>Проверка файлов · SHA-256</summary>
 
-[Darkroom-9-v3.41-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.41/Darkroom-9-v3.41-SHA256SUMS.txt)
+[Darkroom-9-v3.42-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.42/Darkroom-9-v3.42-SHA256SUMS.txt)
 
-| v3.41 | SHA-256 |
+| v3.42 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.41-Firmware.zip | `2e76c00ec1906b66991912af8ca5366a9f96f08616972cca849c3d79d2060b0b` |
-| M9-3_410.UPD | `358f39883aa359040d62942741db6cbdf1601a2a672ac8ffbf7bca25233f47c8` |
-| Darkroom-9-v3.41-Manuals.zip | `9df01e23322bdebbf6279f0b4cbf08627be856a1dd91dad1f18605ed25b205de` |
-| Ed25519 · raw public key | `0ec3408c23435e2ef40f23317c628a55c7711871dc5180ce6d4df9dcc105c613` |
+| Darkroom-9-v3.42-Firmware.zip | `ab4e5b2eb14224034d00ff78d8b448ef5634ad3f0159829cec0e17a5b4ad2c69` |
+| M9-3_420.UPD | `703213b497b5f32fafb43b31a8e18b45665cc40bda7e9e286b93517e329114fa` |
+| Darkroom-9-v3.42-Manuals.zip | `59304496a7f0b90f91d980fe93ec1144a23e95b77b9faf547d6baaa50679a4bc` |
+| Ed25519 · raw public key | `aeb1e9e12638e96f152d8421cdc3fae72a07feb1cc1033bf41a3134c0fa61697` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
 </details>
 
 ## Руководства
 
-### v3.41 · Руководства на 11 языках
+### v3.42 · Руководства на 11 языках
 
 Для камеры используйте последнюю стабильную прошивку и соответствующее руководство.
 
 | Язык | Установка | Сравнение |
 |---|---|---|
-| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.41-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.41-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.41-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.41-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.41-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.41-Feature-Comparison-pt-BR.pdf) |
-| English | [Download PDF](../Manuals/English/Darkroom-9-v3.41-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.41-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.41-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.41-Feature-Comparison-zh-CN.pdf) |
-| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.41-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.41-Feature-Comparison-zh-TW.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.41-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.41-Feature-Comparison-ja.pdf) |
-| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.41-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.41-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.41-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.41-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.41-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.41-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.41-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.41-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.42-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.42-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.42-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.42-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.42-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.42-Feature-Comparison-pt-BR.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.42-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.42-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.42-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.42-Feature-Comparison-zh-CN.pdf) |
+| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.42-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.42-Feature-Comparison-zh-TW.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.42-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.42-Feature-Comparison-ja.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.42-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.42-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.42-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.42-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.42-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.42-Feature-Comparison-it.pdf) |
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.42-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.42-Feature-Comparison-es.pdf) |
 
-[↓ Скачать все 22 руководства · v3.41 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.41/Darkroom-9-v3.41-Manuals.zip)
+[↓ Скачать все 22 руководства · v3.42 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.42/Darkroom-9-v3.42-Manuals.zip)
 
 <a name="version-history"></a>
 
 ## История версий
+
+### [Darkroom 9 v3.42](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.42) · Впечатывание даты
+
+Свечение цифр теперь такое же, как в Lite V1.10. Исправление оранжевой полосы под длинной датой сохранено. Выберите '26 12 27 в конце списка форматов. Год, месяц и день печатаются крупно, по две цифры, без времени и часового пояса. Все 15 прежних форматов сохранены.
+
+Проверено на симуляторе M9
 
 ### [Darkroom 9 v3.41](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.41) · Впечатывание даты
 
