@@ -4,6 +4,21 @@
 
 [English](https://yifanzhang828.github.io/Darkroom-9/#versions) · [简体中文](https://yifanzhang828.github.io/Darkroom-9/zh-CN.html#versions) · [繁體中文](https://yifanzhang828.github.io/Darkroom-9/zh-TW.html#versions) · [日本語](https://yifanzhang828.github.io/Darkroom-9/ja.html#versions) · [Deutsch](https://yifanzhang828.github.io/Darkroom-9/de.html#versions) · [Français](https://yifanzhang828.github.io/Darkroom-9/fr.html#versions) · [Italiano](https://yifanzhang828.github.io/Darkroom-9/it.html#versions) · [Español](https://yifanzhang828.github.io/Darkroom-9/es.html#versions) · [Русский](https://yifanzhang828.github.io/Darkroom-9/ru.html#versions) · [한국어](https://yifanzhang828.github.io/Darkroom-9/ko.html#versions) · [Português (Brasil)](https://yifanzhang828.github.io/Darkroom-9/pt-BR.html#versions)
 
+## [Darkroom 9 v3.40](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.40)
+
+### v3.40 · Three shooting modes
+
+The power switch selects the camera mode. Release the shutter button and wait for the card light to go out before switching.
+
+- **S  /  Darkroom 9** — Return to S to resume your unfinished roll at the same frame. In film simulation and film camera modes, manual white balance shift now works with all four settings, including fixed film WB.
+- **C  /  M9** — The menu uses Leica 1.216 styling and playback works normally. Both M9 modes bypass film effects, extra WB shift and roll limits. Neither advances your roll.
+- **Timer  /  M9-D** — Automatic review and playback are off. PLAY briefly shows “M9-D PLAY OFF”, then returns to INFO. Switch to C to review photos.
+- **MENU  /  Drive mode** — Choose single, continuous or a 2 s or 12 s timer in MENU. In S, open Shooting. In both M9 modes, use row 4. All three share the setting. A cold start selects single.
+
+All modes run within Darkroom 9. Switching modes does not reinstall Leica firmware.
+
+Y.Zhang tested v3.40 on an original colour Leica M9. All checks passed. Update prompt 3.400, installed version 3.40.
+
 ## [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32) · 1 January 2027
 
 ### For Leica M9, M9-P and M-E (Typ 220)

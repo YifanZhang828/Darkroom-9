@@ -10,21 +10,34 @@
 
 Para a câmera, baixe a versão estável mais recente e o manual correspondente.
 
-**[↓ Baixar firmware v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Firmware.zip)** · [Verificar os arquivos](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-SHA256SUMS.txt) · [Todos os manuais (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Manuals.zip)
+**[↓ Baixar firmware v3.40](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-Firmware.zip)** · [Verificar os arquivos](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-SHA256SUMS.txt) · [Todos os manuais (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-Manuals.zip)
 
-![v3.32 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.32/Darkroom-9-v3.32-Firmware.zip?label=v3.32%20downloads)
+![v3.40 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.40/Darkroom-9-v3.40-Firmware.zip?label=v3.40%20downloads)
 
 Gratuito para uso pessoal e não comercial.
 
 ## 60 simulações de filme para Leica M9, M9-P e M-E (Typ 220)
 
-Na v3.32, o efeito do filme continua visível ao ampliar a foto e mover a área ampliada enquanto a câmera grava no cartão.
+v3.40 · Três modos de câmera · S / DR9　 C / M9　 Temporizador / M9-D
 
-**Os três modelos usam o mesmo arquivo de firmware.** Y.Zhang testou a v3.32 em uma Leica M9 colorida original. Todos os testes passaram. Você pode atualizar diretamente da versão Leica 1.216 e voltar a ela com o arquivo oficial da Leica.
+**Os três modelos usam o mesmo arquivo de firmware.** Y.Zhang testou a v3.40 em uma Leica M9 colorida original. Todos os testes passaram. Você pode atualizar diretamente da versão Leica 1.216 e voltar a ela com o arquivo oficial da Leica.
 
-A tela de atualização mostra 3.320. Depois de reiniciar, o menu do firmware e os metadados das fotos mostram 3.32.
+A tela de atualização mostra 3.400. Depois de reiniciar, o menu do firmware e os metadados das fotos mostram 3.40.
 
-## Novidades da v3.32
+## v3.40 · Três modos de câmera
+
+Use a chave de energia para selecionar o modo. Solte o disparador e espere a luz de gravação apagar antes de mudar.
+
+- **S  /  Darkroom 9** — Volte a S para continuar o rolo com a mesma contagem. Na simulação de filme e no modo de câmera analógica, o ajuste manual do balanço de branco funciona nas quatro opções, inclusive no valor fixo do filme.
+- **C  /  M9** — Menu no estilo Leica 1.216 e reprodução normal. Os dois modos M9 desativam efeitos de filme, ajuste adicional de WB e restrições de carregamento do rolo. O contador não avança.
+- **Temporizador  /  M9-D** — Sem revisão automática ou reprodução. PLAY mostra “M9-D PLAY OFF” por um instante e volta a INFO. Mude para C para ver as fotos.
+- **MENU  /  Modo de disparo** — No MENU, escolha disparo único, contínuo ou temporizador de 2 ou 12 s. Em S, abra o menu de captura. Nos modos M9, use a quarta linha. O ajuste vale para todos os modos. Ao ligar a câmera após desligá-la completamente, o padrão é disparo único.
+
+Os três modos funcionam dentro do Darkroom 9. Mudar de modo não reinstala o firmware Leica.
+
+
+<details>
+<summary>Novidades da v3.32</summary>
 
 Antes, ao ampliar uma foto logo após o disparo, o efeito podia desaparecer até a volta à imagem inteira. Agora a câmera usa a prévia processada daquela foto. Uma imagem feita com Kodak Tri-X 400 continua em preto e branco mesmo ao mover a área ampliada.
 
@@ -36,6 +49,8 @@ Antes, ao ampliar uma foto logo após o disparo, o efeito podia desaparecer até
 Enquanto a luz de gravação estiver acesa, a prévia pequena pode parecer pouco nítida ao ampliar. Para conferir o foco, espere a luz apagar, passe para outra foto e volte ao JPEG salvo.
 
 A correção vale para os 60 filmes em JPEG e DNG + JPEG. A reprodução em DNG puro ou com a simulação desligada continua igual. Os perfis de filme e as imagens salvas não mudam.
+
+</details>
 
 <a name="v331-speed"></a>
 
@@ -93,9 +108,9 @@ Abra Check-Photo.html na pasta extraída para comparar o JPEG e o DNG originais 
 **INFO · Meter / EV**  
 Em M, a escala mostra a diferença de até ±2 EV. À esquerda há subexposição, no centro a exposição coincide com a medição e à direita há superexposição. “--” indica que não há leitura válida. Em A, a escala mostra a compensação de exposição.
 
-v3.32 · [Instalação e uso (PDF)](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.32-Installation-and-Use-pt-BR.pdf) · [Comparativo de recursos (PDF)](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.32-Feature-Comparison-pt-BR.pdf)
+v3.40 · [Instalação e uso (PDF)](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.40-Installation-and-Use-pt-BR.pdf) · [Comparativo de recursos (PDF)](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.40-Feature-Comparison-pt-BR.pdf)
 
-### v3.32 · Versão estável atual
+### v3.40 · Versão estável atual
 
 Os tons de pele suaves do Portra 400, os pretos densos e o grão forte do Tri-X 400, o halo vermelho do CineStill 800T. A câmera já grava esses efeitos no JPEG.
 
@@ -128,11 +143,11 @@ Para manter o tom de 3200 K sob a luz dos postes, selecione “WB fixo do filme�
 
 ## Compatibilidade
 
-Y.Zhang testou a v3.32 em uma Leica M9 colorida original. Todos os testes passaram. Você pode atualizar diretamente da versão Leica 1.216 e voltar a ela com o arquivo oficial da Leica.
+Y.Zhang testou a v3.40 em uma Leica M9 colorida original. Todos os testes passaram. Você pode atualizar diretamente da versão Leica 1.216 e voltar a ela com o arquivo oficial da Leica.
 
 | Câmera | Compatibilidade do firmware | Teste em câmera |
 |---|---|---|
-| Leica M9 colorida original | Compatível | O autor testou a atualização direta para a v3.32 e a restauração |
+| Leica M9 colorida original | Compatível | O autor testou a v3.40 na câmera |
 | Leica M9-P | Compatível | Um usuário confirmou a atualização para a v3.30 |
 | Leica M-E (Typ 220) | Compatível | Um usuário confirmou a instalação e o funcionamento |
 | Leica M Monochrom | Incompatível | — |
@@ -144,63 +159,76 @@ Um usuário confirmou que atualizou sua M9-P para o Darkroom 9 v3.30 com sucesso
 
 ## Instalação
 
-1. Baixe o [pacote de firmware](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Firmware.zip).
+1. Baixe o [pacote de firmware](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-Firmware.zip).
 2. Descompacte o arquivo ZIP no computador.
 3. Leia o guia de instalação no idioma de sua preferência.
 4. Faça uma cópia das fotos e carregue a bateria por completo antes de atualizar.
 
 O guia também explica como restaurar o firmware original da Leica.
 
-Verifique M9-3_320.UPD em uma cópia confiável de Start.html, primeiro no computador e depois no cartão. Se houver falha, pare. Ejete o cartão com segurança. Se o arquivo M9-3_320.UPD já instalado tiver o SHA-256 indicado abaixo, não é preciso reinstalá-lo.
+Verifique M9-3_400.UPD em uma cópia confiável de Start.html, primeiro no computador e depois no cartão. Se houver falha, pare. Ejete o cartão com segurança. Se o arquivo M9-3_400.UPD já instalado tiver o SHA-256 indicado abaixo, não é preciso reinstalá-lo.
 
 ### Restaurar a Leica 1.216
 
 Termine o rolo e desative a simulação e a detecção de lente da Leica. Em “EXIF da lente”, desative a gravação e limpe a marca, a abertura e os quatro caracteres. Selecione 50 mm, salve com SET, mude para inglês e desligue a câmera.
 
-[Firmware oficial Leica 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [Instalação e uso (PDF · 12)](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.32-Installation-and-Use-pt-BR.pdf)
+[Firmware oficial Leica 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [Instalação e uso (PDF · 12)](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.40-Installation-and-Use-pt-BR.pdf)
 
 **Faça backup das fotos e carregue a bateria por completo. Uma interrupção pode causar perda de dados ou impedir que a câmera ligue.**
 
 <details>
 <summary>Verificar os arquivos · SHA-256</summary>
 
-[Darkroom-9-v3.32-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-SHA256SUMS.txt)
+[Darkroom-9-v3.40-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-SHA256SUMS.txt)
 
-| v3.32 | SHA-256 |
+| v3.40 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.32-Firmware.zip | `fe9ff4591dbb7605bedf9ba7ac0adbc3f25aea05ff3bed48611010007afcb142` |
-| M9-3_320.UPD | `f1503e273772f1d98ff1d985396ef472431f3e70ce2a92fd0c0dda0faef1b1e6` |
-| Darkroom-9-v3.32-Manuals.zip | `5c84cf9d22bcaf93c2b8022c90f274ff61d3b57b673b5514a7f98a0ee9a1d0c5` |
-| Ed25519 · raw public key | `28c0c8e45188f5ce34a236287315cfbeb42b923f080352dc7dc77400d18990ea` |
+| Darkroom-9-v3.40-Firmware.zip | `3f6e53ac6063b6d39d2556fee131807d62ce51ce0f5de7fe2e0a50f8e28b4ca4` |
+| M9-3_400.UPD | `c2501d888db8fd4d0f80df85387acc20a2e2b682cf162113769c7422e366a426` |
+| Darkroom-9-v3.40-Manuals.zip | `23c9545b04fa5a9a02d24ae4e831635d5d21e85641603ffecbb0551ddac0b189` |
+| Ed25519 · raw public key | `56c77e652c83731641898b6e460d25e186a4aa163869b5f1b49102d3aa756afc` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
 </details>
 
 ## Manuais
 
-### v3.32 · Manuais em 11 idiomas
+### v3.40 · Manuais em 11 idiomas
 
 Para a câmera, baixe a versão estável mais recente e o manual correspondente.
 
 | Idioma | Instalação e uso | Comparativo de recursos |
 |---|---|---|
-| English | [Download PDF](../Manuals/English/Darkroom-9-v3.32-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.32-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Feature-Comparison-zh-CN.pdf) |
-| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Feature-Comparison-zh-TW.pdf) |
-| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.32-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.32-Feature-Comparison-ja.pdf) |
-| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.32-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.32-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.32-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.32-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.32-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.32-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.32-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.32-Feature-Comparison-es.pdf) |
-| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.32-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.32-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.32-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.32-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.32-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.32-Feature-Comparison-pt-BR.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.40-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.40-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.40-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.40-Feature-Comparison-zh-CN.pdf) |
+| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.40-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.40-Feature-Comparison-zh-TW.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.40-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.40-Feature-Comparison-ja.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.40-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.40-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.40-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.40-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.40-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.40-Feature-Comparison-it.pdf) |
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.40-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.40-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.40-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.40-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.40-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.40-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.40-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.40-Feature-Comparison-pt-BR.pdf) |
 
-[↓ Baixar os 22 manuais · v3.32 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Manuals.zip)
+[↓ Baixar os 22 manuais · v3.40 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-Manuals.zip)
 
 <a name="version-history"></a>
 
 ## Histórico de versões
+
+### [Darkroom 9 v3.40](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.40) · Três modos de câmera
+
+Use a chave de energia para selecionar o modo. Solte o disparador e espere a luz de gravação apagar antes de mudar.
+
+- **S  /  Darkroom 9** — Volte a S para continuar o rolo com a mesma contagem. Na simulação de filme e no modo de câmera analógica, o ajuste manual do balanço de branco funciona nas quatro opções, inclusive no valor fixo do filme.
+- **C  /  M9** — Menu no estilo Leica 1.216 e reprodução normal. Os dois modos M9 desativam efeitos de filme, ajuste adicional de WB e restrições de carregamento do rolo. O contador não avança.
+- **Temporizador  /  M9-D** — Sem revisão automática ou reprodução. PLAY mostra “M9-D PLAY OFF” por um instante e volta a INFO. Mude para C para ver as fotos.
+- **MENU  /  Modo de disparo** — No MENU, escolha disparo único, contínuo ou temporizador de 2 ou 12 s. Em S, abra o menu de captura. Nos modos M9, use a quarta linha. O ajuste vale para todos os modos. Ao ligar a câmera após desligá-la completamente, o padrão é disparo único.
+
+Os três modos funcionam dentro do Darkroom 9. Mudar de modo não reinstala o firmware Leica.
+
+O autor testou a v3.40 na câmera · Leica M9
 
 ### [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32)
 
@@ -248,7 +276,7 @@ Y.Zhang testou a v3.30 em uma Leica M9 colorida original. Todos os testes passar
 
 **Em quais câmeras posso usar o Darkroom 9?**
 
-Y.Zhang testou a v3.32 em uma Leica M9 colorida original. Todos os testes passaram. Você pode atualizar diretamente da versão Leica 1.216 e voltar a ela com o arquivo oficial da Leica. Um usuário confirmou que atualizou sua M9-P para o Darkroom 9 v3.30 com sucesso. Outro usuário relatou que conseguiu instalar e usar o Darkroom 9 na sua M-E (Typ 220). A M9-P e a M-E (Typ 220) têm hardware quase idêntico ao da M9 e usam exatamente o mesmo arquivo de firmware Leica 1.216. A atualização, a inicialização e a restauração funcionaram no simulador da plataforma comum. A instalação e a restauração podem falhar. Esta avaliação não inclui a M-E (Typ 240). A M Monochrom não é compatível.
+Y.Zhang testou a v3.40 em uma Leica M9 colorida original. Todos os testes passaram. Você pode atualizar diretamente da versão Leica 1.216 e voltar a ela com o arquivo oficial da Leica. Um usuário confirmou que atualizou sua M9-P para o Darkroom 9 v3.30 com sucesso. Outro usuário relatou que conseguiu instalar e usar o Darkroom 9 na sua M-E (Typ 220). A M9-P e a M-E (Typ 220) têm hardware quase idêntico ao da M9 e usam exatamente o mesmo arquivo de firmware Leica 1.216. A atualização, a inicialização e a restauração funcionaram no simulador da plataforma comum. A instalação e a restauração podem falhar. Esta avaliação não inclui a M-E (Typ 240). A M Monochrom não é compatível.
 
 **O Darkroom 9 é gratuito?**
 
@@ -256,7 +284,7 @@ Sim, para uso pessoal e não comercial. Y.Zhang desenvolveu o projeto de forma i
 
 **Qual arquivo ZIP devo baixar?**
 
-Descompacte [Darkroom-9-v3.32-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Firmware.zip) e abra Start.html. Leia o guia de instalação antes de atualizar. Ele também explica como restaurar o firmware Leica.
+Descompacte [Darkroom-9-v3.40-Firmware.zip](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-Firmware.zip) e abra Start.html. Leia o guia de instalação antes de atualizar. Ele também explica como restaurar o firmware Leica.
 
 **Posso trocar de filme entre as fotos?**
 
@@ -274,7 +302,7 @@ Agradeço a [LiJianle](https://github.com/LiJianle) pelo Leica M9 Pro Max v1.3, 
 
 ## Aviso de responsabilidade
 
-Testei a v3.32 na minha Leica M9. A experiência pode variar de uma câmera para outra.
+Testei a v3.40 na minha Leica M9. A experiência pode variar de uma câmera para outra.
 
 A instalação pode causar perda de dados ou impedir a inicialização da câmera. Você assume os riscos de instalação e uso. Nos limites permitidos por lei, não me responsabilizo por danos ou perda de dados.
 

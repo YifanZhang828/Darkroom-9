@@ -10,19 +10,32 @@
 
 実機には最新の正式版と、同じバージョンのマニュアルをお使いください。 · [日本語サイト](https://yifanzhang828.github.io/Darkroom-9/ja.html)
 
-**[↓ ファームウェアをダウンロード v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Firmware.zip)** · [ファイルの照合](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-SHA256SUMS.txt) · [全マニュアル (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Manuals.zip)
+**[↓ ファームウェアをダウンロード v3.40](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-Firmware.zip)** · [ファイルの照合](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-SHA256SUMS.txt) · [全マニュアル (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-Manuals.zip)
 
-![v3.32 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.32/Darkroom-9-v3.32-Firmware.zip?label=v3.32%20downloads)
+![v3.40 downloads](https://img.shields.io/github/downloads/YifanZhang828/Darkroom-9/v3.40/Darkroom-9-v3.40-Firmware.zip?label=v3.40%20downloads)
 
-v3.32では、カードへの書き込み中に再生画面を拡大すると、フィルムの効果が消えることがある不具合を修正しました。
+v3.40 · 3つのカメラモード · S / DR9　 C / M9　 セルフタイマー / M9-D
 
-**3機種とも同じファームウェアファイルを使用します。** 開発者の Y.Zhang が初代のカラー版 Leica M9 で v3.32 を実機テストし、全項目で動作を確認しました。純正 1.216 から直接更新でき、ライカ純正の 1.216 を使って元に戻せます。
+**3機種とも同じファームウェアファイルを使用します。** 開発者の Y.Zhang が初代のカラー版 Leica M9 で v3.40 を実機テストし、全項目で動作を確認しました。純正 1.216 から直接更新でき、ライカ純正の 1.216 を使って元に戻せます。
 
-更新時の確認画面には 3.320 と表示されます。再起動後のファームウェア情報と写真のメタデータには 3.32 と表示されます。
+更新時の確認画面には 3.400 と表示されます。再起動後のファームウェア情報と写真のメタデータには 3.40 と表示されます。
 
 ### [マニュアル](#マニュアル) · [更新履歴](#version-history)
 
-## v3.32 の新機能
+## v3.40 · 3つのカメラモード
+
+電源レバーで切り替えます。シャッターから指を離し、書き込みランプが消えてから操作してください。
+
+- **S  /  Darkroom 9** — S に戻すと撮影途中のフィルムを同じ枚数から再開できます。フィルムシミュレーションとフィルムカメラモードでは、フィルム固定を含む4種類のホワイトバランスすべてで微調整ができます。
+- **C  /  M9** — メニューの配色と選択枠はライカ 1.216 風で、通常どおり再生できます。両方の M9 モードでフィルム効果、追加の WB 微調整、装填の制限が無効になり、残り枚数も減りません。
+- **セルフタイマー  /  M9-D** — 自動レビューと再生を停止します。PLAY を押すと「M9-D PLAY OFF」と短く表示して INFO に戻ります。再生は C で行えます。
+- **MENU  /  撮影方法** — MENU で単写、連写、セルフタイマー（2秒・12秒）を選びます。S では撮影メニュー、両 M9 モードではメインメニューの4行目です。設定は共通で、電源を入れ直すと単写に戻ります。
+
+すべて Darkroom 9 内のモードです。切り替えても純正ファームウェアは再インストールされません。
+
+
+<details>
+<summary>v3.32 の新機能</summary>
 
 撮影直後に拡大すると、全体表示に戻すまでフィルムの効果が消えることがありました。拡大中も表示位置を動かすときも、そのコマの仕上がりを反映したプレビューを使います。Kodak Tri-X 400 で撮った写真は、拡大してもモノクロのままです。
 
@@ -34,6 +47,8 @@ v3.32では、カードへの書き込み中に再生画面を拡大すると、
 書き込みランプの点灯中は小さなプレビューを拡大するため、細部がぼやけて見えることがあります。ピントを確認するときは、ランプが消えてから別のコマに送り、元のコマに戻って保存済みの JPEG を拡大してください。
 
 全60種類のフィルムで、JPEG と DNG + JPEG の再生に対応します。DNG のみで撮影した場合やフィルムをオフにした場合の再生方法、フィルムの設定、保存される画像は従来どおりです。
+
+</details>
 
 <a name="v331-speed"></a>
 
@@ -91,9 +106,9 @@ v3.32では、カードへの書き込み中に再生画面を拡大すると、
 **INFO · Meter / EV**  
 Mでは「測光」に露出のずれを±2 EVの範囲で表示します。赤い印が左なら露出不足、中央なら測光値どおり、右なら露出過多です。「--」は測光値を取得できない状態です。Aでは露出補正量を表示します。
 
-v3.32 · [インストールと使い方 (PDF)](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.32-Installation-and-Use-ja.pdf) · [機能比較 (PDF)](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.32-Feature-Comparison-ja.pdf)
+v3.40 · [インストールと使い方 (PDF)](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.40-Installation-and-Use-ja.pdf) · [機能比較 (PDF)](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.40-Feature-Comparison-ja.pdf)
 
-## v3.32 · ライカ M9・M9-P・M-E（Typ 220）で楽しむ60種類のフィルムシミュレーション
+## v3.40 · ライカ M9・M9-P・M-E（Typ 220）で楽しむ60種類のフィルムシミュレーション
 
 Portra 400の柔らかな肌色、Tri-X 400の深い黒と粗い粒子、CineStill 800Tの赤いハレーション。カメラの撮って出しJPEGで楽しめます。
 
@@ -121,11 +136,11 @@ Portra 400の柔らかな肌色、Tri-X 400の深い黒と粗い粒子、CineSti
 
 ## 対応機種とインストール
 
-開発者の Y.Zhang が初代のカラー版 Leica M9 で v3.32 を実機テストし、全項目で動作を確認しました。純正 1.216 から直接更新でき、ライカ純正の 1.216 を使って元に戻せます。
+開発者の Y.Zhang が初代のカラー版 Leica M9 で v3.40 を実機テストし、全項目で動作を確認しました。純正 1.216 から直接更新でき、ライカ純正の 1.216 を使って元に戻せます。
 
 | 機種 | ファームウェアの対応状況 | 実機テスト |
 |---|---|---|
-| Leica M9（初代カラー版） | 対応 | 開発者が v3.32 への直接更新と復元を実機で確認 |
+| Leica M9（初代カラー版） | 対応 | 開発者が v3.40 を実機で確認 |
 | Leica M9-P | 対応 | ユーザーが v3.30 への更新に成功 |
 | Leica M-E (Typ 220) | 対応 | ユーザーがインストールと動作を確認 |
 | Leica M Monochrom | 非対応 | — |
@@ -137,56 +152,69 @@ M9-P のユーザーから、実機で Darkroom 9 v3.30 への更新に成功し
 
 機能比較を読み、ZIP を展開して写真をバックアップし、バッテリーを満充電にしてください。インストールと純正ファームウェアへの復元は手順書に従ってください。
 
-展開後に信頼できる Start.html でパソコンとカードの M9-3_320.UPD を順に照合します。不一致なら中止します。一致を確認してカードを安全に取り出します。 インストール済みの M9-3_320.UPD が下記の SHA-256 と一致する場合、再インストールは不要です。
+展開後に信頼できる Start.html でパソコンとカードの M9-3_400.UPD を順に照合します。不一致なら中止します。一致を確認してカードを安全に取り出します。 インストール済みの M9-3_400.UPD が下記の SHA-256 と一致する場合、再インストールは不要です。
 
 ### 純正 1.216 に戻す
 
 フィルムを撮り切り、シミュレーションと純正のレンズ検出をオフにします。「レンズEXIF」で記録をオフにし、メーカー、開放 F 値、コード 4 文字を消去します。50 mm に設定し SET で保存後、表示を英語にして電源を切ります。
 
-[ライカ純正ファームウェア 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [インストールと使い方 (PDF · 12)](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.32-Installation-and-Use-ja.pdf)
+[ライカ純正ファームウェア 1.216 · M9-1_216.UPD](https://leica-camera.com/sites/default/files/m9-1_216.upd) · [インストールと使い方 (PDF · 12)](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.40-Installation-and-Use-ja.pdf)
 
 **更新前に写真をバックアップし、バッテリーを満充電にしてください。更新が中断すると、データが失われたりカメラが起動しなくなったりするおそれがあります。**
 
 <details>
 <summary>ファイルの照合 · SHA-256</summary>
 
-[Darkroom-9-v3.32-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-SHA256SUMS.txt)
+[Darkroom-9-v3.40-SHA256SUMS.txt](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-SHA256SUMS.txt)
 
-| v3.32 | SHA-256 |
+| v3.40 | SHA-256 |
 | --- | --- |
-| Darkroom-9-v3.32-Firmware.zip | `fe9ff4591dbb7605bedf9ba7ac0adbc3f25aea05ff3bed48611010007afcb142` |
-| M9-3_320.UPD | `f1503e273772f1d98ff1d985396ef472431f3e70ce2a92fd0c0dda0faef1b1e6` |
-| Darkroom-9-v3.32-Manuals.zip | `5c84cf9d22bcaf93c2b8022c90f274ff61d3b57b673b5514a7f98a0ee9a1d0c5` |
-| Ed25519 · raw public key | `28c0c8e45188f5ce34a236287315cfbeb42b923f080352dc7dc77400d18990ea` |
+| Darkroom-9-v3.40-Firmware.zip | `3f6e53ac6063b6d39d2556fee131807d62ce51ce0f5de7fe2e0a50f8e28b4ca4` |
+| M9-3_400.UPD | `c2501d888db8fd4d0f80df85387acc20a2e2b682cf162113769c7422e366a426` |
+| Darkroom-9-v3.40-Manuals.zip | `23c9545b04fa5a9a02d24ae4e831635d5d21e85641603ffecbb0551ddac0b189` |
+| Ed25519 · raw public key | `56c77e652c83731641898b6e460d25e186a4aa163869b5f1b49102d3aa756afc` |
 | Leica M9-1_216.UPD | `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
 </details>
 
 ## マニュアル
 
-### v3.32 · 11言語のマニュアル
+### v3.40 · 11言語のマニュアル
 
 実機には最新の正式版と、同じバージョンのマニュアルをお使いください。
 
 | 言語 | インストールと使い方 | 機能比較 |
 |---|---|---|
-| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.32-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.32-Feature-Comparison-ja.pdf) |
-| English | [Download PDF](../Manuals/English/Darkroom-9-v3.32-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.32-Feature-Comparison-en.pdf) |
-| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Feature-Comparison-zh-CN.pdf) |
-| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.32-Feature-Comparison-zh-TW.pdf) |
-| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.32-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.32-Feature-Comparison-de.pdf) |
-| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.32-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.32-Feature-Comparison-fr.pdf) |
-| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.32-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.32-Feature-Comparison-it.pdf) |
-| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.32-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.32-Feature-Comparison-es.pdf) |
-| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.32-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.32-Feature-Comparison-ru.pdf) |
-| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.32-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.32-Feature-Comparison-ko.pdf) |
-| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.32-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.32-Feature-Comparison-pt-BR.pdf) |
+| 日本語 | [インストールと使い方](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.40-Installation-and-Use-ja.pdf) | [機能比較](../Manuals/%E6%97%A5%E6%9C%AC%E8%AA%9E/Darkroom-9-v3.40-Feature-Comparison-ja.pdf) |
+| English | [Download PDF](../Manuals/English/Darkroom-9-v3.40-Installation-and-Use-en.pdf) | [Download PDF](../Manuals/English/Darkroom-9-v3.40-Feature-Comparison-en.pdf) |
+| 简体中文 | [安装与使用手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.40-Installation-and-Use-zh-CN.pdf) | [功能对照手册](../Manuals/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87/Darkroom-9-v3.40-Feature-Comparison-zh-CN.pdf) |
+| 繁體中文 | [安裝與使用手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.40-Installation-and-Use-zh-TW.pdf) | [功能對照手冊](../Manuals/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/Darkroom-9-v3.40-Feature-Comparison-zh-TW.pdf) |
+| Deutsch | [Installation und Bedienung](../Manuals/Deutsch/Darkroom-9-v3.40-Installation-and-Use-de.pdf) | [Funktionsvergleich](../Manuals/Deutsch/Darkroom-9-v3.40-Feature-Comparison-de.pdf) |
+| Français | [Installation et utilisation](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.40-Installation-and-Use-fr.pdf) | [Comparatif des fonctions](../Manuals/Franc%CC%A7ais/Darkroom-9-v3.40-Feature-Comparison-fr.pdf) |
+| Italiano | [Installazione e uso](../Manuals/Italiano/Darkroom-9-v3.40-Installation-and-Use-it.pdf) | [Confronto delle funzioni](../Manuals/Italiano/Darkroom-9-v3.40-Feature-Comparison-it.pdf) |
+| Español | [Instalación y uso](../Manuals/Espan%CC%83ol/Darkroom-9-v3.40-Installation-and-Use-es.pdf) | [Comparativa de funciones](../Manuals/Espan%CC%83ol/Darkroom-9-v3.40-Feature-Comparison-es.pdf) |
+| Русский | [Установка и использование](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.40-Installation-and-Use-ru.pdf) | [Сравнение функций](../Manuals/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B8%CC%86/Darkroom-9-v3.40-Feature-Comparison-ru.pdf) |
+| 한국어 | [설치 및 사용 설명서](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.40-Installation-and-Use-ko.pdf) | [기능 비교표](../Manuals/%ED%95%9C%EA%B5%AD%EC%96%B4/Darkroom-9-v3.40-Feature-Comparison-ko.pdf) |
+| Português (Brasil) | [Instalação e uso](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.40-Installation-and-Use-pt-BR.pdf) | [Comparativo de recursos](../Manuals/Portugu%C3%AAs%20%28Brasil%29/Darkroom-9-v3.40-Feature-Comparison-pt-BR.pdf) |
 
-[↓ 全22冊をまとめてダウンロード · v3.32 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.32/Darkroom-9-v3.32-Manuals.zip)
+[↓ 全22冊をまとめてダウンロード · v3.40 (ZIP)](https://github.com/YifanZhang828/Darkroom-9/releases/download/v3.40/Darkroom-9-v3.40-Manuals.zip)
 
 <a name="version-history"></a>
 
 ## 更新履歴
+
+### [Darkroom 9 v3.40](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.40) · 3つのカメラモード
+
+電源レバーで切り替えます。シャッターから指を離し、書き込みランプが消えてから操作してください。
+
+- **S  /  Darkroom 9** — S に戻すと撮影途中のフィルムを同じ枚数から再開できます。フィルムシミュレーションとフィルムカメラモードでは、フィルム固定を含む4種類のホワイトバランスすべてで微調整ができます。
+- **C  /  M9** — メニューの配色と選択枠はライカ 1.216 風で、通常どおり再生できます。両方の M9 モードでフィルム効果、追加の WB 微調整、装填の制限が無効になり、残り枚数も減りません。
+- **セルフタイマー  /  M9-D** — 自動レビューと再生を停止します。PLAY を押すと「M9-D PLAY OFF」と短く表示して INFO に戻ります。再生は C で行えます。
+- **MENU  /  撮影方法** — MENU で単写、連写、セルフタイマー（2秒・12秒）を選びます。S では撮影メニュー、両 M9 モードではメインメニューの4行目です。設定は共通で、電源を入れ直すと単写に戻ります。
+
+すべて Darkroom 9 内のモードです。切り替えても純正ファームウェアは再インストールされません。
+
+開発者が v3.40 を実機で確認 · Leica M9
 
 ### [Darkroom 9 v3.32](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.32)
 
