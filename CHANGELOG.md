@@ -4,6 +4,24 @@
 
 [English](https://yifanzhang828.github.io/Darkroom-9/#versions) · [简体中文](https://yifanzhang828.github.io/Darkroom-9/zh-CN.html#versions) · [繁體中文](https://yifanzhang828.github.io/Darkroom-9/zh-TW.html#versions) · [日本語](https://yifanzhang828.github.io/Darkroom-9/ja.html#versions) · [Deutsch](https://yifanzhang828.github.io/Darkroom-9/de.html#versions) · [Français](https://yifanzhang828.github.io/Darkroom-9/fr.html#versions) · [Italiano](https://yifanzhang828.github.io/Darkroom-9/it.html#versions) · [Español](https://yifanzhang828.github.io/Darkroom-9/es.html#versions) · [Русский](https://yifanzhang828.github.io/Darkroom-9/ru.html#versions) · [한국어](https://yifanzhang828.github.io/Darkroom-9/ko.html#versions) · [Português (Brasil)](https://yifanzhang828.github.io/Darkroom-9/pt-BR.html#versions)
 
+## [v3.43](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.43) · Softer film tones · v3.42 → v3.43
+
+Shadows retain more texture, midtone contrast is gentler and highlights roll off more gradually. Strong colours are more restrained. Each film keeps its own palette. All 60 looks change in both film simulation and film camera modes. HDF uses fewer calculations. DNG raw pixels are unchanged.
+
+**Tested on a Leica M9 by Y.Zhang**
+
+Automatic HDR headroom now follows the new film curves. The date imprint and controls are unchanged.
+
+自动 HDR 高光余量随新曲线重新调整。日期后背效果和操作保持不变。
+
+M9-3_430.UPD
+
+v3.43 · 胶片影调更柔和
+
+暗部保留更多纹理，中间调反差降低，亮部过渡更自然。鲜艳颜色适当收敛，保留每款胶片的色彩特点。 胶片模拟和胶片机模式的 60 款胶片全部重调。HDF 高光柔化减少了计算量，DNG 原始像素不变。
+
+**Y.Zhang 已在徕卡 M9 上实机测试通过**
+
 ## [v3.42](https://github.com/YifanZhang828/Darkroom-9/releases/tag/v3.42) · Date imprint
 
 The date imprint now uses the glow of Lite V1.10. Long timestamps retain the orange band fix. In Date back, choose '26 12 27 at the end of the format list for a larger two-digit year, month and day without time or zone. All 15 earlier formats remain available.
